@@ -3,6 +3,81 @@
   "keepMonths": 3,
   "episodes": [
     {
+      "id": "live-lennys-10dzvth",
+      "podcastId": "lennys",
+      "show": "Lenny's",
+      "title": "Coding is solved—now what do we do? | Simon Willison",
+      "date": "2026-11-29T13:31:32.000Z",
+      "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+      "summarised": false,
+      "notes": "Simon Willison ’s first visit to the podcast was a crowd favorite, and now he’s back for round two! Simon has been a professional software engineer for 27 years, and he says the job has changed more in the past year than in the rest of his career combined. We talk about what it actually feels like to be a working engineer today. We discuss: 1. His predictions for 2027, and how last year’s predictions held up 2. AI…"
+    },
+    {
+      "id": "live-aidaily-1szfk31",
+      "podcastId": "aidaily",
+      "show": "AI Daily",
+      "title": "The Personal Software People Are Actually Building With AI",
+      "date": "2026-11-29T12:33:46.000Z",
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Personal-Software-People-Are-Actually-Building-With-AI-e3t75sd",
+      "summarised": true,
+      "tone": "mixed",
+      "keyPoints": [
+        {
+          "title": "Butler vs. Gardener Framework from Nicholas Sherrier (Notion)",
+          "detail": "Sherrier's essay distinguishes agents that serve one person (butlers, go when the person leaves) from agents that tend a shared space (gardeners, stay when the person leaves). The host argues this is the most useful analytical frame for understanding which personal software sticks and which creates unintended problems."
+        },
+        {
+          "title": "45-Second Latency Kills a Correctly-Working CRM",
+          "detail": "Chris Scott abandoned his AI-built personal CRM not because it made errors, but because logging one contact required six sequential model round-trips adding up to 30–45 seconds — long enough to check email and lose the thread of a call. Manual entry takes four seconds."
+        },
+        {
+          "title": "Curative Cancels $600K Salesforce Contract — But Anthropic Bill Surges 600%",
+          "detail": "Curative built a replacement CRM and cancelled a $600,000/year Salesforce contract as part of a plan to cut SaaS spend by ~80%, but their Anthropic bill grew roughly 600% over the same period and they acquired a new, non-trivial maintenance burden. It's the episode's sharpest data point against naive cost-savings…"
+        },
+        {
+          "title": "Meter Security Incident: Fail-Open Auth Burns 600,000 Credits",
+          "detail": "A researcher at Meter vibe-coded an agent orchestration app, made it public, and a fail-open vulnerability silently disabled authentication. An attacker used ~600,000 donated API credits over three weeks undetected. Meter now mandates a security review before any public deployment."
+        }
+      ],
+      "synthesis": "The central argument of this episode is that AI-built personal software is real, growing, and valuable — but only under a specific set of conditions. The host walks through 14 real-world examples and finds a consistent pattern: tools built for an audience of one (a 'butler') tend to stick, while tools that drift into shared use (a 'gardener') quickly surface maintenance, coordination, and security problems that most individuals and small companies are ill-equipped to handle. This is a meaningful corrective to both the SaaSpocalypse narrative (every company will replace its SaaS stack) and the dismissive counter-narrative (nobody will actually build anything useful).",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [
+        {
+          "metric": "MIT report AI pilot failure rate",
+          "value": "95%",
+          "context": "Generative AI pilots at companies, cited at start of the narrative cycle around September 2025"
+        },
+        {
+          "metric": "Peter Yang's YouTube research subscription cost",
+          "value": "$200 a year",
+          "context": "Annual cost replaced by a Claude-built Chrome extension reportedly built in five minutes"
+        },
+        {
+          "metric": "Zara Zhang's queued custom software ideas",
+          "value": "more than 60",
+          "context": "Number of additional tool ideas she had queued at the time of her Substack post"
+        },
+        {
+          "metric": "Agency quotes for Julian's CRM build",
+          "value": "$50,000 to $100,000",
+          "context": "With a six-month minimum engagement, quoted before he decided to build himself"
+        },
+        {
+          "metric": "CRM latency per interaction (Chris Scott)",
+          "value": "30 to 45 seconds",
+          "context": "Time for a single contact-logging operation routed through the model across six sequential tool calls"
+        }
+      ],
+      "topics": [
+        "Personal AI-built software",
+        "SaaSpocalypse narrative",
+        "CRM vendors (Salesforce, Adio)",
+        "Anthropic / Claude",
+        "AI security practices"
+      ]
+    },
+    {
       "id": "live-aidaily-ntew7i",
       "podcastId": "aidaily",
       "show": "AI Daily",
