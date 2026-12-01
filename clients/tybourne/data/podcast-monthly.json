@@ -1154,9 +1154,9 @@
     "id": "2026-11",
     "label": "Nov '26",
     "longLabel": "November 2026",
-    "mtd": true,
-    "episodes": 97,
-    "summarised": 95,
+    "mtd": false,
+    "episodes": 101,
+    "summarised": 99,
     "shows": [
       "AI Daily",
       "Stratechery",
@@ -1169,9 +1169,9 @@
       "Cheeky Pint"
     ],
     "toneCounts": {
-      "mixed": 41,
-      "cautious": 21,
-      "positive": 24,
+      "cautious": 23,
+      "mixed": 42,
+      "positive": 25,
       "neutral": 4
     },
     "weeks": [
@@ -2122,6 +2122,16 @@
             "line": "Thompson demonstrates — through an enumerated list of shipped, production-quality software and hardware built solo in roughly one week — that AI has already collapsed the team-size requirement for complex, multi-platform technical work for capable individual operators."
           },
           {
+            "id": "live-stratechery-1uydeqr",
+            "show": "Stratechery",
+            "title": "The Individual Exception",
+            "date": "2026-11-24T11:00:00.000Z",
+            "url": "https://www.youtube.com/watch?v=xfYTZX8HNPc",
+            "summarised": true,
+            "tone": "positive",
+            "line": "Thompson builds a full multi-platform studio management system solo"
+          },
+          {
             "id": "live-oddlots-14ji0je",
             "show": "Odd Lots",
             "title": "What Jensen Huang's Stunning Return Means for the AI Trade",
@@ -2172,12 +2182,49 @@
             "line": "China has not 'felt the AGI' — but is running a different race"
           }
         ]
+      },
+      {
+        "id": "2026-11-30",
+        "label": "30 Nov",
+        "line": null,
+        "episodes": [
+          {
+            "id": "live-aidaily-d4p2ec",
+            "show": "AI Daily",
+            "title": "AI Acceleration Controversies",
+            "date": "2026-11-30T20:11:05.000Z",
+            "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Acceleration-Controversies-e3ta3c1",
+            "summarised": true,
+            "tone": "cautious",
+            "line": "Anthropic stock nearly busts IPO, then rebounds 11%"
+          },
+          {
+            "id": "live-stratechery-1xz3vr7",
+            "show": "Stratechery",
+            "title": "Agentic Commerce and Cart Construction",
+            "date": "2026-11-30T11:00:00.000Z",
+            "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+            "summarised": true,
+            "tone": "mixed",
+            "line": "Black Friday 2026 produced the first widely-cited agentic commerce data points — Stripe's 95% week-over-week spend surge and Shopify's 3.3x year-over-year agent-driven sales — but the author's own agent spending is captured in none of these figures, exposing a fundamental definitional gap in how 'agentic' transactions…"
+          },
+          {
+            "id": "live-oddlots-bpyz7p",
+            "show": "Odd Lots",
+            "title": "Louis-Vincent Gave on the New State of US-China Relations",
+            "date": "2026-11-30T09:00:00.000Z",
+            "url": "https://omny.fm/shows/odd-lots/louis-vincent-gave-on-the-new-state-of-us-china-relations",
+            "summarised": true,
+            "tone": "cautious",
+            "line": "Trump's equity-market reflex will always override China hawks"
+          }
+        ]
       }
     ],
     "topics": [
       {
         "name": "Anthropic",
-        "episodes": 14,
+        "episodes": 15,
         "shows": 5
       },
       {
@@ -2486,5 +2533,5 @@
     "at": "2026-11-26T03:31:23.067Z",
     "ok": true
   },
-  "mtdAt": "2026-11-29T23:45:19.954Z"
+  "mtdAt": "2026-12-01T01:13:54.998Z"
 }
