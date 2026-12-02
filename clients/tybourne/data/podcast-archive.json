@@ -3,6 +3,52 @@
   "keepMonths": 3,
   "episodes": [
     {
+      "id": "live-stratechery-1xz3vu4",
+      "podcastId": "stratechery",
+      "show": "Stratechery",
+      "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
+      "date": "2026-12-01T11:00:00.000Z",
+      "url": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
+      "summarised": true,
+      "tone": "positive",
+      "keyPoints": [
+        {
+          "title": "AI software is categorically different, not incrementally better",
+          "detail": "Thompson's headline claim is that AI-written software will be fundamentally different in kind from human-written software — not a faster or cheaper version of the same thing, but a structural replacement of the paradigm itself, akin to the PC displacing the mainframe."
+        },
+        {
+          "title": "Frontier labs are the real application-layer opportunity",
+          "detail": "Thompson argues the biggest market opportunity for frontier labs is not selling API access but being first to deliver AI-native application software — framing them as future competitors to SaaS incumbents, not just their suppliers."
+        },
+        {
+          "title": "The 'Middle Way' disruption thesis",
+          "detail": "The most dangerous competitive position is neither pure incumbent nor pure startup, but a 'middle way' player — a frontier lab or platform — that can serve both the infrastructure and application layers simultaneously, disrupting from the center of the value chain."
+        },
+        {
+          "title": "SaaS moats structurally weakened by regenerable software",
+          "detail": "If software can be generated and regenerated on demand rather than maintained and upgraded, traditional SaaS advantages — switching costs and installed-base lock-in — are structurally undermined, with value shifting to whoever controls the generation layer."
+        }
+      ],
+      "synthesis": "The central argument of this episode is that AI-written software will be categorically different from human-written software — not just faster or cheaper to produce, but structurally distinct in ways that reshape the entire software industry. Ben Thompson contends that the frontier labs (OpenAI, Anthropic, Google DeepMind, etc.) are not merely tools enabling incremental productivity gains for existing software vendors; they are themselves the most likely first movers to deliver this new paradigm, because they sit closest to the capability curve and can iterate on their own models as the substrate.",
+      "whatChanged": "Thompson asserts that the frontier AI labs are now positioned to become the first movers in delivering a categorically new class of AI-written software — shifting their strategic identity from API/infrastructure providers to application-layer competitors against existing SaaS incumbents.",
+      "whyItMatters": "If the generation layer (the model + interface) becomes the primary source of software value, the switching-cost and installed-base moats that underpin SaaS valuations erode structurally, compressing multiples for incumbents while expanding the addressable market for frontier labs that move into applications.",
+      "beneficiaries": [
+        "Frontier AI labs (OpenAI, Anthropic, Google DeepMind)",
+        "eero (Amazon)"
+      ],
+      "atRisk": [
+        "Existing SaaS incumbents"
+      ],
+      "numbers": [],
+      "topics": [
+        "AI-native software",
+        "Frontier AI labs",
+        "SaaS incumbents",
+        "eero enterprise",
+        "Middle Way disruption strategy"
+      ]
+    },
+    {
       "id": "live-aidaily-d4p2ec",
       "podcastId": "aidaily",
       "show": "AI Daily",
@@ -7207,136 +7253,6 @@
         "AI safety",
         "Monetization strategy",
         "Chinese AI labs"
-      ]
-    },
-    {
-      "id": "live-iltb-1l0rkdn",
-      "podcastId": "iltb",
-      "show": "Invest Like the Best",
-      "title": "Noah Shinn - Building Instinct: The Personal Agent - [Invest Like the Best, EP.493]",
-      "date": "2026-09-28T12:05:00.000Z",
-      "url": "https://colossus.com/episode/instinct-the-personal-agent/",
-      "summarised": true,
-      "tone": "positive",
-      "keyPoints": [
-        {
-          "title": "Instinct personal assistant platform",
-          "detail": "Instinct acts as a personal assistant with its own phone and computer, able to perform almost any online task via text, call, or email on behalf of users. Its ability to interact like a human agent is key to its rapid organic adoption."
-        },
-        {
-          "title": "Rapid organic growth without marketing",
-          "detail": "Instinct is growing roughly 10% day over day without marketing spend, highlighting the strong market demand for personal agent services and effective product/market fit early in its invite-only life."
-        },
-        {
-          "title": "Trust-building crucial for delegation",
-          "detail": "Noah explains how users gradually build trust to allow Instinct access to sensitive areas like credit cards and inboxes, with trust framed as fragile and critical to instilling safe delegation."
-        },
-        {
-          "title": "Rejection of ad revenue and alignment of incentives",
-          "detail": "Instinct rejects ad-supported models to avoid any incentive for agents to influence users against their interests, opting instead for a take rate on $1B+ annual transactions—a business model designed to align with user benefit."
-        }
-      ],
-      "synthesis": "Noah Shinn, founder of Instinct, discusses building a personal agent platform that users interact with as if texting or emailing a human assistant. Instinct has its own phone and computer capabilities and can perform virtually any online task on behalf of the user. Despite being invite-only for about a year, it is growing around 10% daily without marketing, driven by organic trust and utility. This rapid growth is supported by a trusted network allowing agents from different users to coordinate directly, enabling complex, multi-party tasks.",
-      "whatChanged": "Instinct growing approximately 10% daily organically with a trusted personal assistant capable of performing nearly any online task, handling over $1 billion annually via a take rate business model.",
-      "whyItMatters": "This growth demonstrates strong user demand and trust in agent-based personal assistants, signaling a disruptive shift in how consumers interact with digital services and compelling industries like travel and food delivery to adapt their customer engagement models for this new interface.",
-      "beneficiaries": [
-        "Instinct"
-      ],
-      "atRisk": [],
-      "numbers": [
-        {
-          "metric": "Instinct daily growth rate",
-          "value": "10% day over day",
-          "context": "Organic growth without marketing, about one year after launch"
-        },
-        {
-          "metric": "Annual platform transaction volume",
-          "value": "more than $1 billion a year",
-          "context": "Dollar volume flowing through Instinct's platform subject to take rate model"
-        },
-        {
-          "metric": "Founder time allocation",
-          "value": "40% of time",
-          "context": "Noah Shinn spends on compute infrastructure and scaling challenges"
-        }
-      ],
-      "topics": [
-        "Instinct",
-        "User trust",
-        "Business model",
-        "Travel and food delivery",
-        "Software future"
-      ]
-    },
-    {
-      "id": "live-acquired-1dlb9w0",
-      "podcastId": "acquired",
-      "show": "Acquired",
-      "title": "The Home Depot",
-      "date": "2026-09-14T03:35:03.000Z",
-      "url": "https://www.acquired.fm/episodes/home-depot",
-      "summarised": true,
-      "tone": "mixed",
-      "keyPoints": [
-        {
-          "title": "Home Depot outperforms Apple since IPO with 25% compounding returns",
-          "detail": "A $1,000 investment at Home Depot's 1981 IPO would be worth about $17 million today, beating Apple and making it the top S&P 500 performer over 45 years, highlighting the company's extraordinary long-term growth."
-        },
-        {
-          "title": "Founders fired from Handy Dan lay groundwork for Home Depot",
-          "detail": "Bernie Marcus and Arthur Blank were fired after new management took over Handy Dan, catalyzing their founding of Home Depot with the help of investor Ken Langone who backed them financially and strategically, igniting the company's creation."
-        },
-        {
-          "title": "Home Depot’s innovative big-box warehouse format with massive SKU count",
-          "detail": "Home Depot pioneered large stores (around 60,000 square feet) stocking 25,000 SKUs, creating a one-stop shop experience that allowed customers to buy everything for a project in one visit with lower prices and expert service."
-        },
-        {
-          "title": "Equity participation creates employee motivation and wealth",
-          "detail": "Home Depot offered stock options and discounted stock purchase programs to associates, linking their performance to company growth and creating thousands of millionaires among early employees, reinforcing culture and growth."
-        }
-      ],
-      "synthesis": "Home Depot's rise from a struggling hardware store division into a $350 billion market cap retail giant is credited to a small group of founding leaders, notably Bernie Marcus, Arthur Blank, Ken Langone, and merchandising genius Pat Farrah, who combined retail savvy, financial acumen, investment banking prowess, and creative merchandising. After Bernie and Arthur were fired from their prior roles at Handy Dan, Ken Langone's investment and insider knowledge catalyzed the formation of Home Depot in 1979 with an innovative big-box warehouse concept inspired by warehouse clubs like Price Club but tailored for home improvement with massive SKU count and superb in-store expertise.",
-      "whatChanged": "Ken Langone’s strategic investment in Handy Dan led to the firing of founders Bernie Marcus and Arthur Blank, who then founded Home Depot with a revolutionary warehouse retail model, launching a new era in home improvement retail.",
-      "whyItMatters": "This pivotal event enabled a small team with complementary skills to build a scalable and differentiated retail platform with massive SKU breadth, expert service, and employee equity, generating exceptional long-term returns and market dominance.",
-      "beneficiaries": [
-        "Home Depot (HD)"
-      ],
-      "atRisk": [
-        "Handy Dan / Daylin Corp",
-        "Competitor hardware stores"
-      ],
-      "numbers": [
-        {
-          "metric": "Home Depot market cap",
-          "value": "$350 billion",
-          "context": "as of Fall 2026, largest specialty retailer globally"
-        },
-        {
-          "metric": "Years Home Depot compounded 25% annually",
-          "value": "45 years",
-          "context": "from IPO in 1981 to 2026"
-        },
-        {
-          "metric": "Employees",
-          "value": "470,000",
-          "context": "larger than any US tech company except Amazon"
-        },
-        {
-          "metric": "Initial Home Depot investment return",
-          "value": "$17 million",
-          "context": "$1,000 invested at IPO in 1981"
-        },
-        {
-          "metric": "Home Depot annual revenue (1979)",
-          "value": "$7 million",
-          "context": "across first two stores over initial 6 months"
-        }
-      ],
-      "topics": [
-        "Home Depot",
-        "Founders (Bernie Marcus, Arthur Blank, Ken Langone)",
-        "Bob Nardelli",
-        "Retail Industry"
       ]
     }
   ]
