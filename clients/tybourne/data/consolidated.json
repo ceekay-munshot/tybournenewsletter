@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:23:34.240Z",
+  "generatedAt": "2026-12-03T08:17:41.257Z",
   "client": {
     "id": "tybourne",
     "name": "Tybourne Global Holdings",
@@ -12620,9 +12620,53 @@
       "changeAbs": 0,
       "direction": "flat",
       "changeDisplay": "pts",
-      "asOf": "2026-12-02T01:20:02.379Z",
+      "asOf": "2026-12-03T06:27:31.496Z",
       "isStale": false,
       "breakdown": [
+        {
+          "label": "Customer Satisfaction",
+          "thisValue": 3.35,
+          "lastValue": 3.14,
+          "changePct": null,
+          "changeAbs": 0.21,
+          "changeDisplay": "pts",
+          "direction": "up",
+          "bigMove": true,
+          "prevValue": 3.08,
+          "prevChangePct": null,
+          "prevChangeAbs": 0.06,
+          "prevDirection": "up",
+          "series": [
+            {
+              "label": "Sep '26",
+              "value": 2.59,
+              "changePct": null,
+              "changeAbs": -0.86,
+              "direction": "down"
+            },
+            {
+              "label": "Oct '26",
+              "value": 3.08,
+              "changePct": null,
+              "changeAbs": 0.49,
+              "direction": "up"
+            },
+            {
+              "label": "Nov '26",
+              "value": 3.14,
+              "changePct": null,
+              "changeAbs": 0.06,
+              "direction": "up"
+            },
+            {
+              "label": "Dec '26",
+              "value": 3.35,
+              "changePct": null,
+              "changeAbs": 0.21,
+              "direction": "up"
+            }
+          ]
+        },
         {
           "label": "SAP RPT1",
           "thisValue": 3.7,
@@ -12668,50 +12712,6 @@
           ]
         },
         {
-          "label": "Customer Satisfaction",
-          "thisValue": 3.3,
-          "lastValue": 3.14,
-          "changePct": null,
-          "changeAbs": 0.16,
-          "changeDisplay": "pts",
-          "direction": "up",
-          "bigMove": false,
-          "prevValue": 3.08,
-          "prevChangePct": null,
-          "prevChangeAbs": 0.06,
-          "prevDirection": "up",
-          "series": [
-            {
-              "label": "Sep '26",
-              "value": 2.56,
-              "changePct": null,
-              "changeAbs": -1.14,
-              "direction": "down"
-            },
-            {
-              "label": "Oct '26",
-              "value": 3.08,
-              "changePct": null,
-              "changeAbs": 0.52,
-              "direction": "up"
-            },
-            {
-              "label": "Nov '26",
-              "value": 3.14,
-              "changePct": null,
-              "changeAbs": 0.06,
-              "direction": "up"
-            },
-            {
-              "label": "Dec '26",
-              "value": 3.3,
-              "changePct": null,
-              "changeAbs": 0.16,
-              "direction": "up"
-            }
-          ]
-        },
-        {
           "label": "Partner Opinions",
           "thisValue": 3.6,
           "lastValue": 3.45,
@@ -12727,17 +12727,17 @@
           "series": [
             {
               "label": "Sep '26",
-              "value": 3.32,
+              "value": 3.34,
               "changePct": null,
-              "changeAbs": -0.56,
+              "changeAbs": -0.46,
               "direction": "down"
             },
             {
               "label": "Oct '26",
               "value": 3.33,
               "changePct": null,
-              "changeAbs": 0.01,
-              "direction": "up"
+              "changeAbs": -0.01,
+              "direction": "down"
             },
             {
               "label": "Nov '26",
@@ -12773,7 +12773,7 @@
               "label": "Sep '26",
               "value": 2.91,
               "changePct": null,
-              "changeAbs": -0.42,
+              "changeAbs": -0.37,
               "direction": "down"
             },
             {
@@ -12815,16 +12815,16 @@
           "series": [
             {
               "label": "Sep '26",
-              "value": 2.69,
+              "value": 2.71,
               "changePct": null,
-              "changeAbs": 0.34,
+              "changeAbs": 0.33,
               "direction": "up"
             },
             {
               "label": "Oct '26",
               "value": 2.86,
               "changePct": null,
-              "changeAbs": 0.17,
+              "changeAbs": 0.15,
               "direction": "up"
             },
             {
@@ -12859,16 +12859,16 @@
           "series": [
             {
               "label": "Sep '26",
-              "value": 2.29,
+              "value": 2.32,
               "changePct": null,
-              "changeAbs": 0.09,
+              "changeAbs": 0.27,
               "direction": "up"
             },
             {
               "label": "Oct '26",
               "value": 2.7,
               "changePct": null,
-              "changeAbs": 0.41,
+              "changeAbs": 0.38,
               "direction": "up"
             },
             {
@@ -12888,6 +12888,50 @@
           ]
         },
         {
+          "label": "Business Data Cloud",
+          "thisValue": 2.95,
+          "lastValue": 3.03,
+          "changePct": null,
+          "changeAbs": -0.08,
+          "changeDisplay": "pts",
+          "direction": "down",
+          "bigMove": false,
+          "prevValue": 2.75,
+          "prevChangePct": null,
+          "prevChangeAbs": 0.28,
+          "prevDirection": "up",
+          "series": [
+            {
+              "label": "Sep '26",
+              "value": 2.46,
+              "changePct": null,
+              "changeAbs": -0.37,
+              "direction": "down"
+            },
+            {
+              "label": "Oct '26",
+              "value": 2.75,
+              "changePct": null,
+              "changeAbs": 0.29,
+              "direction": "up"
+            },
+            {
+              "label": "Nov '26",
+              "value": 3.03,
+              "changePct": null,
+              "changeAbs": 0.28,
+              "direction": "up"
+            },
+            {
+              "label": "Dec '26",
+              "value": 2.95,
+              "changePct": null,
+              "changeAbs": -0.08,
+              "direction": "down"
+            }
+          ]
+        },
+        {
           "label": "Risks & Gaps",
           "thisValue": 2.1,
           "lastValue": 2.15,
@@ -12903,16 +12947,16 @@
           "series": [
             {
               "label": "Sep '26",
-              "value": 2.04,
+              "value": 2.06,
               "changePct": null,
-              "changeAbs": 0.29,
+              "changeAbs": 0.41,
               "direction": "up"
             },
             {
               "label": "Oct '26",
               "value": 2.15,
               "changePct": null,
-              "changeAbs": 0.11,
+              "changeAbs": 0.09,
               "direction": "up"
             },
             {
@@ -12927,50 +12971,6 @@
               "value": 2.1,
               "changePct": null,
               "changeAbs": -0.05,
-              "direction": "down"
-            }
-          ]
-        },
-        {
-          "label": "Business Data Cloud",
-          "thisValue": 3,
-          "lastValue": 3.03,
-          "changePct": null,
-          "changeAbs": -0.03,
-          "changeDisplay": "pts",
-          "direction": "down",
-          "bigMove": false,
-          "prevValue": 2.75,
-          "prevChangePct": null,
-          "prevChangeAbs": 0.28,
-          "prevDirection": "up",
-          "series": [
-            {
-              "label": "Sep '26",
-              "value": 2.45,
-              "changePct": null,
-              "changeAbs": -0.4,
-              "direction": "down"
-            },
-            {
-              "label": "Oct '26",
-              "value": 2.75,
-              "changePct": null,
-              "changeAbs": 0.3,
-              "direction": "up"
-            },
-            {
-              "label": "Nov '26",
-              "value": 3.03,
-              "changePct": null,
-              "changeAbs": 0.28,
-              "direction": "up"
-            },
-            {
-              "label": "Dec '26",
-              "value": 3,
-              "changePct": null,
-              "changeAbs": -0.03,
               "direction": "down"
             }
           ]
@@ -12993,7 +12993,7 @@
               "label": "Sep '26",
               "value": 2.44,
               "changePct": null,
-              "changeAbs": -0.14,
+              "changeAbs": -0.09,
               "direction": "down"
             },
             {
@@ -13046,6 +13046,94 @@
           "prevDirection": "flat",
           "breakdown": [
             {
+              "label": "Customer Satisfaction",
+              "thisValue": 3.33,
+              "lastValue": 3.21,
+              "changePct": null,
+              "changeAbs": 0.12,
+              "changeDisplay": "pts",
+              "direction": "up",
+              "bigMove": false,
+              "prevValue": 3.06,
+              "prevChangePct": null,
+              "prevChangeAbs": 0.15,
+              "prevDirection": "up",
+              "series": [
+                {
+                  "label": "wk 9 Nov",
+                  "value": 3.09,
+                  "changePct": null,
+                  "changeAbs": -0.08,
+                  "direction": "down"
+                },
+                {
+                  "label": "wk 16 Nov",
+                  "value": 3.06,
+                  "changePct": null,
+                  "changeAbs": -0.03,
+                  "direction": "down"
+                },
+                {
+                  "label": "wk 23 Nov",
+                  "value": 3.21,
+                  "changePct": null,
+                  "changeAbs": 0.15,
+                  "direction": "up"
+                },
+                {
+                  "label": "wk 30 Nov",
+                  "value": 3.33,
+                  "changePct": null,
+                  "changeAbs": 0.12,
+                  "direction": "up"
+                }
+              ]
+            },
+            {
+              "label": "Business Data Cloud",
+              "thisValue": 3,
+              "lastValue": 3.1,
+              "changePct": null,
+              "changeAbs": -0.1,
+              "changeDisplay": "pts",
+              "direction": "down",
+              "bigMove": false,
+              "prevValue": 3.07,
+              "prevChangePct": null,
+              "prevChangeAbs": 0.03,
+              "prevDirection": "up",
+              "series": [
+                {
+                  "label": "wk 9 Nov",
+                  "value": 3,
+                  "changePct": null,
+                  "changeAbs": 0.06,
+                  "direction": "up"
+                },
+                {
+                  "label": "wk 16 Nov",
+                  "value": 3.07,
+                  "changePct": null,
+                  "changeAbs": 0.07,
+                  "direction": "up"
+                },
+                {
+                  "label": "wk 23 Nov",
+                  "value": 3.1,
+                  "changePct": null,
+                  "changeAbs": 0.03,
+                  "direction": "up"
+                },
+                {
+                  "label": "wk 30 Nov",
+                  "value": 3,
+                  "changePct": null,
+                  "changeAbs": -0.1,
+                  "direction": "down"
+                }
+              ]
+            },
+            {
               "label": "S/4HANA AI Features",
               "thisValue": 3,
               "lastValue": 2.9,
@@ -13090,45 +13178,133 @@
               ]
             },
             {
-              "label": "Customer Satisfaction",
-              "thisValue": 3.3,
-              "lastValue": 3.21,
+              "label": "SAP RPT1",
+              "thisValue": 3.67,
+              "lastValue": 3.59,
               "changePct": null,
-              "changeAbs": 0.09,
+              "changeAbs": 0.08,
               "changeDisplay": "pts",
               "direction": "up",
               "bigMove": false,
-              "prevValue": 3.06,
+              "prevValue": 3.5,
               "prevChangePct": null,
-              "prevChangeAbs": 0.15,
+              "prevChangeAbs": 0.09,
               "prevDirection": "up",
               "series": [
                 {
                   "label": "wk 9 Nov",
-                  "value": 3.09,
+                  "value": 3.46,
                   "changePct": null,
-                  "changeAbs": -0.08,
+                  "changeAbs": -0.04,
                   "direction": "down"
                 },
                 {
                   "label": "wk 16 Nov",
-                  "value": 3.06,
+                  "value": 3.5,
                   "changePct": null,
-                  "changeAbs": -0.03,
-                  "direction": "down"
+                  "changeAbs": 0.04,
+                  "direction": "up"
                 },
                 {
                   "label": "wk 23 Nov",
-                  "value": 3.21,
+                  "value": 3.59,
                   "changePct": null,
-                  "changeAbs": 0.15,
+                  "changeAbs": 0.09,
                   "direction": "up"
                 },
                 {
                   "label": "wk 30 Nov",
-                  "value": 3.3,
+                  "value": 3.67,
                   "changePct": null,
-                  "changeAbs": 0.09,
+                  "changeAbs": 0.08,
+                  "direction": "up"
+                }
+              ]
+            },
+            {
+              "label": "Joule AI Assistant",
+              "thisValue": 3.07,
+              "lastValue": 3,
+              "changePct": null,
+              "changeAbs": 0.07,
+              "changeDisplay": "pts",
+              "direction": "up",
+              "bigMove": false,
+              "prevValue": 2.99,
+              "prevChangePct": null,
+              "prevChangeAbs": 0.01,
+              "prevDirection": "up",
+              "series": [
+                {
+                  "label": "wk 9 Nov",
+                  "value": 2.96,
+                  "changePct": null,
+                  "changeAbs": -0.04,
+                  "direction": "down"
+                },
+                {
+                  "label": "wk 16 Nov",
+                  "value": 2.99,
+                  "changePct": null,
+                  "changeAbs": 0.03,
+                  "direction": "up"
+                },
+                {
+                  "label": "wk 23 Nov",
+                  "value": 3,
+                  "changePct": null,
+                  "changeAbs": 0.01,
+                  "direction": "up"
+                },
+                {
+                  "label": "wk 30 Nov",
+                  "value": 3.07,
+                  "changePct": null,
+                  "changeAbs": 0.07,
+                  "direction": "up"
+                }
+              ]
+            },
+            {
+              "label": "Partner Opinions",
+              "thisValue": 3.57,
+              "lastValue": 3.5,
+              "changePct": null,
+              "changeAbs": 0.07,
+              "changeDisplay": "pts",
+              "direction": "up",
+              "bigMove": false,
+              "prevValue": 3.49,
+              "prevChangePct": null,
+              "prevChangeAbs": 0.01,
+              "prevDirection": "up",
+              "series": [
+                {
+                  "label": "wk 9 Nov",
+                  "value": 3.41,
+                  "changePct": null,
+                  "changeAbs": 0.01,
+                  "direction": "up"
+                },
+                {
+                  "label": "wk 16 Nov",
+                  "value": 3.49,
+                  "changePct": null,
+                  "changeAbs": 0.08,
+                  "direction": "up"
+                },
+                {
+                  "label": "wk 23 Nov",
+                  "value": 3.5,
+                  "changePct": null,
+                  "changeAbs": 0.01,
+                  "direction": "up"
+                },
+                {
+                  "label": "wk 30 Nov",
+                  "value": 3.57,
+                  "changePct": null,
+                  "changeAbs": 0.07,
                   "direction": "up"
                 }
               ]
@@ -13174,182 +13350,6 @@
                   "changePct": null,
                   "changeAbs": 0.07,
                   "direction": "up"
-                }
-              ]
-            },
-            {
-              "label": "SAP RPT1",
-              "thisValue": 3.65,
-              "lastValue": 3.59,
-              "changePct": null,
-              "changeAbs": 0.06,
-              "changeDisplay": "pts",
-              "direction": "up",
-              "bigMove": false,
-              "prevValue": 3.5,
-              "prevChangePct": null,
-              "prevChangeAbs": 0.09,
-              "prevDirection": "up",
-              "series": [
-                {
-                  "label": "wk 9 Nov",
-                  "value": 3.46,
-                  "changePct": null,
-                  "changeAbs": -0.04,
-                  "direction": "down"
-                },
-                {
-                  "label": "wk 16 Nov",
-                  "value": 3.5,
-                  "changePct": null,
-                  "changeAbs": 0.04,
-                  "direction": "up"
-                },
-                {
-                  "label": "wk 23 Nov",
-                  "value": 3.59,
-                  "changePct": null,
-                  "changeAbs": 0.09,
-                  "direction": "up"
-                },
-                {
-                  "label": "wk 30 Nov",
-                  "value": 3.65,
-                  "changePct": null,
-                  "changeAbs": 0.06,
-                  "direction": "up"
-                }
-              ]
-            },
-            {
-              "label": "Joule AI Assistant",
-              "thisValue": 3.05,
-              "lastValue": 3,
-              "changePct": null,
-              "changeAbs": 0.05,
-              "changeDisplay": "pts",
-              "direction": "up",
-              "bigMove": false,
-              "prevValue": 2.99,
-              "prevChangePct": null,
-              "prevChangeAbs": 0.01,
-              "prevDirection": "up",
-              "series": [
-                {
-                  "label": "wk 9 Nov",
-                  "value": 2.96,
-                  "changePct": null,
-                  "changeAbs": -0.04,
-                  "direction": "down"
-                },
-                {
-                  "label": "wk 16 Nov",
-                  "value": 2.99,
-                  "changePct": null,
-                  "changeAbs": 0.03,
-                  "direction": "up"
-                },
-                {
-                  "label": "wk 23 Nov",
-                  "value": 3,
-                  "changePct": null,
-                  "changeAbs": 0.01,
-                  "direction": "up"
-                },
-                {
-                  "label": "wk 30 Nov",
-                  "value": 3.05,
-                  "changePct": null,
-                  "changeAbs": 0.05,
-                  "direction": "up"
-                }
-              ]
-            },
-            {
-              "label": "Partner Opinions",
-              "thisValue": 3.55,
-              "lastValue": 3.5,
-              "changePct": null,
-              "changeAbs": 0.05,
-              "changeDisplay": "pts",
-              "direction": "up",
-              "bigMove": false,
-              "prevValue": 3.49,
-              "prevChangePct": null,
-              "prevChangeAbs": 0.01,
-              "prevDirection": "up",
-              "series": [
-                {
-                  "label": "wk 9 Nov",
-                  "value": 3.41,
-                  "changePct": null,
-                  "changeAbs": 0.01,
-                  "direction": "up"
-                },
-                {
-                  "label": "wk 16 Nov",
-                  "value": 3.49,
-                  "changePct": null,
-                  "changeAbs": 0.08,
-                  "direction": "up"
-                },
-                {
-                  "label": "wk 23 Nov",
-                  "value": 3.5,
-                  "changePct": null,
-                  "changeAbs": 0.01,
-                  "direction": "up"
-                },
-                {
-                  "label": "wk 30 Nov",
-                  "value": 3.55,
-                  "changePct": null,
-                  "changeAbs": 0.05,
-                  "direction": "up"
-                }
-              ]
-            },
-            {
-              "label": "Business Data Cloud",
-              "thisValue": 3.05,
-              "lastValue": 3.1,
-              "changePct": null,
-              "changeAbs": -0.05,
-              "changeDisplay": "pts",
-              "direction": "down",
-              "bigMove": false,
-              "prevValue": 3.07,
-              "prevChangePct": null,
-              "prevChangeAbs": 0.03,
-              "prevDirection": "up",
-              "series": [
-                {
-                  "label": "wk 9 Nov",
-                  "value": 3,
-                  "changePct": null,
-                  "changeAbs": 0.06,
-                  "direction": "up"
-                },
-                {
-                  "label": "wk 16 Nov",
-                  "value": 3.07,
-                  "changePct": null,
-                  "changeAbs": 0.07,
-                  "direction": "up"
-                },
-                {
-                  "label": "wk 23 Nov",
-                  "value": 3.1,
-                  "changePct": null,
-                  "changeAbs": 0.03,
-                  "direction": "up"
-                },
-                {
-                  "label": "wk 30 Nov",
-                  "value": 3.05,
-                  "changePct": null,
-                  "changeAbs": -0.05,
-                  "direction": "down"
                 }
               ]
             },
@@ -13488,10 +13488,54 @@
           "direction": "flat",
           "bigMove": false,
           "prevLabel": "Oct '26",
-          "prevValue": 2.61,
-          "prevChangeAbs": 0.09,
+          "prevValue": 2.6,
+          "prevChangeAbs": 0.1,
           "prevDirection": "up",
           "breakdown": [
+            {
+              "label": "Customer Satisfaction",
+              "thisValue": 3.35,
+              "lastValue": 3.14,
+              "changePct": null,
+              "changeAbs": 0.21,
+              "changeDisplay": "pts",
+              "direction": "up",
+              "bigMove": true,
+              "prevValue": 3.08,
+              "prevChangePct": null,
+              "prevChangeAbs": 0.06,
+              "prevDirection": "up",
+              "series": [
+                {
+                  "label": "Sep '26",
+                  "value": 2.59,
+                  "changePct": null,
+                  "changeAbs": -0.86,
+                  "direction": "down"
+                },
+                {
+                  "label": "Oct '26",
+                  "value": 3.08,
+                  "changePct": null,
+                  "changeAbs": 0.49,
+                  "direction": "up"
+                },
+                {
+                  "label": "Nov '26",
+                  "value": 3.14,
+                  "changePct": null,
+                  "changeAbs": 0.06,
+                  "direction": "up"
+                },
+                {
+                  "label": "Dec '26",
+                  "value": 3.35,
+                  "changePct": null,
+                  "changeAbs": 0.21,
+                  "direction": "up"
+                }
+              ]
+            },
             {
               "label": "SAP RPT1",
               "thisValue": 3.7,
@@ -13537,50 +13581,6 @@
               ]
             },
             {
-              "label": "Customer Satisfaction",
-              "thisValue": 3.3,
-              "lastValue": 3.14,
-              "changePct": null,
-              "changeAbs": 0.16,
-              "changeDisplay": "pts",
-              "direction": "up",
-              "bigMove": false,
-              "prevValue": 3.08,
-              "prevChangePct": null,
-              "prevChangeAbs": 0.06,
-              "prevDirection": "up",
-              "series": [
-                {
-                  "label": "Sep '26",
-                  "value": 2.56,
-                  "changePct": null,
-                  "changeAbs": -1.14,
-                  "direction": "down"
-                },
-                {
-                  "label": "Oct '26",
-                  "value": 3.08,
-                  "changePct": null,
-                  "changeAbs": 0.52,
-                  "direction": "up"
-                },
-                {
-                  "label": "Nov '26",
-                  "value": 3.14,
-                  "changePct": null,
-                  "changeAbs": 0.06,
-                  "direction": "up"
-                },
-                {
-                  "label": "Dec '26",
-                  "value": 3.3,
-                  "changePct": null,
-                  "changeAbs": 0.16,
-                  "direction": "up"
-                }
-              ]
-            },
-            {
               "label": "Partner Opinions",
               "thisValue": 3.6,
               "lastValue": 3.45,
@@ -13596,17 +13596,17 @@
               "series": [
                 {
                   "label": "Sep '26",
-                  "value": 3.32,
+                  "value": 3.34,
                   "changePct": null,
-                  "changeAbs": -0.56,
+                  "changeAbs": -0.46,
                   "direction": "down"
                 },
                 {
                   "label": "Oct '26",
                   "value": 3.33,
                   "changePct": null,
-                  "changeAbs": 0.01,
-                  "direction": "up"
+                  "changeAbs": -0.01,
+                  "direction": "down"
                 },
                 {
                   "label": "Nov '26",
@@ -13642,7 +13642,7 @@
                   "label": "Sep '26",
                   "value": 2.91,
                   "changePct": null,
-                  "changeAbs": -0.42,
+                  "changeAbs": -0.37,
                   "direction": "down"
                 },
                 {
@@ -13684,16 +13684,16 @@
               "series": [
                 {
                   "label": "Sep '26",
-                  "value": 2.69,
+                  "value": 2.71,
                   "changePct": null,
-                  "changeAbs": 0.34,
+                  "changeAbs": 0.33,
                   "direction": "up"
                 },
                 {
                   "label": "Oct '26",
                   "value": 2.86,
                   "changePct": null,
-                  "changeAbs": 0.17,
+                  "changeAbs": 0.15,
                   "direction": "up"
                 },
                 {
@@ -13728,16 +13728,16 @@
               "series": [
                 {
                   "label": "Sep '26",
-                  "value": 2.29,
+                  "value": 2.32,
                   "changePct": null,
-                  "changeAbs": 0.09,
+                  "changeAbs": 0.27,
                   "direction": "up"
                 },
                 {
                   "label": "Oct '26",
                   "value": 2.7,
                   "changePct": null,
-                  "changeAbs": 0.41,
+                  "changeAbs": 0.38,
                   "direction": "up"
                 },
                 {
@@ -13757,6 +13757,50 @@
               ]
             },
             {
+              "label": "Business Data Cloud",
+              "thisValue": 2.95,
+              "lastValue": 3.03,
+              "changePct": null,
+              "changeAbs": -0.08,
+              "changeDisplay": "pts",
+              "direction": "down",
+              "bigMove": false,
+              "prevValue": 2.75,
+              "prevChangePct": null,
+              "prevChangeAbs": 0.28,
+              "prevDirection": "up",
+              "series": [
+                {
+                  "label": "Sep '26",
+                  "value": 2.46,
+                  "changePct": null,
+                  "changeAbs": -0.37,
+                  "direction": "down"
+                },
+                {
+                  "label": "Oct '26",
+                  "value": 2.75,
+                  "changePct": null,
+                  "changeAbs": 0.29,
+                  "direction": "up"
+                },
+                {
+                  "label": "Nov '26",
+                  "value": 3.03,
+                  "changePct": null,
+                  "changeAbs": 0.28,
+                  "direction": "up"
+                },
+                {
+                  "label": "Dec '26",
+                  "value": 2.95,
+                  "changePct": null,
+                  "changeAbs": -0.08,
+                  "direction": "down"
+                }
+              ]
+            },
+            {
               "label": "Risks & Gaps",
               "thisValue": 2.1,
               "lastValue": 2.15,
@@ -13772,16 +13816,16 @@
               "series": [
                 {
                   "label": "Sep '26",
-                  "value": 2.04,
+                  "value": 2.06,
                   "changePct": null,
-                  "changeAbs": 0.29,
+                  "changeAbs": 0.41,
                   "direction": "up"
                 },
                 {
                   "label": "Oct '26",
                   "value": 2.15,
                   "changePct": null,
-                  "changeAbs": 0.11,
+                  "changeAbs": 0.09,
                   "direction": "up"
                 },
                 {
@@ -13796,50 +13840,6 @@
                   "value": 2.1,
                   "changePct": null,
                   "changeAbs": -0.05,
-                  "direction": "down"
-                }
-              ]
-            },
-            {
-              "label": "Business Data Cloud",
-              "thisValue": 3,
-              "lastValue": 3.03,
-              "changePct": null,
-              "changeAbs": -0.03,
-              "changeDisplay": "pts",
-              "direction": "down",
-              "bigMove": false,
-              "prevValue": 2.75,
-              "prevChangePct": null,
-              "prevChangeAbs": 0.28,
-              "prevDirection": "up",
-              "series": [
-                {
-                  "label": "Sep '26",
-                  "value": 2.45,
-                  "changePct": null,
-                  "changeAbs": -0.4,
-                  "direction": "down"
-                },
-                {
-                  "label": "Oct '26",
-                  "value": 2.75,
-                  "changePct": null,
-                  "changeAbs": 0.3,
-                  "direction": "up"
-                },
-                {
-                  "label": "Nov '26",
-                  "value": 3.03,
-                  "changePct": null,
-                  "changeAbs": 0.28,
-                  "direction": "up"
-                },
-                {
-                  "label": "Dec '26",
-                  "value": 3,
-                  "changePct": null,
-                  "changeAbs": -0.03,
                   "direction": "down"
                 }
               ]
@@ -13862,7 +13862,7 @@
                   "label": "Sep '26",
                   "value": 2.44,
                   "changePct": null,
-                  "changeAbs": -0.14,
+                  "changeAbs": -0.09,
                   "direction": "down"
                 },
                 {
@@ -13895,21 +13895,21 @@
               "label": "Sep '26",
               "value": 2.63,
               "changePct": null,
-              "changeAbs": -0.4,
+              "changeAbs": -0.32,
               "direction": "down"
             },
             {
               "label": "Oct '26",
-              "value": 2.61,
+              "value": 2.6,
               "changePct": null,
-              "changeAbs": -0.02,
+              "changeAbs": -0.03,
               "direction": "down"
             },
             {
               "label": "Nov '26",
               "value": 2.7,
               "changePct": null,
-              "changeAbs": 0.09,
+              "changeAbs": 0.1,
               "direction": "up"
             },
             {
@@ -13928,19 +13928,29 @@
           "thisPeriodLabel": "Q4 '26",
           "lastPeriodLabel": "Q3 '26",
           "thisValue": 2.65,
-          "lastValue": 2.83,
+          "lastValue": 2.81,
           "changePct": null,
-          "changeAbs": -0.18,
+          "changeAbs": -0.16,
           "changeDisplay": "pts",
           "direction": "down",
           "bigMove": false,
           "breakdown": [
             {
               "label": "SAP RPT1",
-              "thisValue": 3.32,
-              "lastValue": 2.8,
+              "thisValue": 3.33,
+              "lastValue": 2.83,
               "changePct": null,
-              "changeAbs": 0.52,
+              "changeAbs": 0.5,
+              "changeDisplay": "pts",
+              "direction": "up",
+              "bigMove": true
+            },
+            {
+              "label": "vs. Competitors",
+              "thisValue": 2.77,
+              "lastValue": 2.45,
+              "changePct": null,
+              "changeAbs": 0.32,
               "changeDisplay": "pts",
               "direction": "up",
               "bigMove": true
@@ -13948,19 +13958,9 @@
             {
               "label": "Joule AI Assistant",
               "thisValue": 2.93,
-              "lastValue": 2.6,
+              "lastValue": 2.64,
               "changePct": null,
-              "changeAbs": 0.33,
-              "changeDisplay": "pts",
-              "direction": "up",
-              "bigMove": true
-            },
-            {
-              "label": "vs. Competitors",
-              "thisValue": 2.76,
-              "lastValue": 2.45,
-              "changePct": null,
-              "changeAbs": 0.31,
+              "changeAbs": 0.29,
               "changeDisplay": "pts",
               "direction": "up",
               "bigMove": true
@@ -13977,20 +13977,10 @@
             },
             {
               "label": "Partner Opinions",
-              "thisValue": 3.39,
-              "lastValue": 3.55,
+              "thisValue": 3.4,
+              "lastValue": 3.53,
               "changePct": null,
-              "changeAbs": -0.16,
-              "changeDisplay": "pts",
-              "direction": "down",
-              "bigMove": false
-            },
-            {
-              "label": "BTP & AI Agents",
-              "thisValue": 2.45,
-              "lastValue": 2.57,
-              "changePct": null,
-              "changeAbs": -0.12,
+              "changeAbs": -0.13,
               "changeDisplay": "pts",
               "direction": "down",
               "bigMove": false
@@ -14006,11 +13996,11 @@
               "bigMove": false
             },
             {
-              "label": "Customer Satisfaction",
-              "thisValue": 3.11,
-              "lastValue": 3.18,
+              "label": "BTP & AI Agents",
+              "thisValue": 2.45,
+              "lastValue": 2.53,
               "changePct": null,
-              "changeAbs": -0.07,
+              "changeAbs": -0.08,
               "changeDisplay": "pts",
               "direction": "down",
               "bigMove": false
@@ -14024,14 +14014,33 @@
               "changeDisplay": "pts",
               "direction": "up",
               "bigMove": false
+            },
+            {
+              "label": "Customer Satisfaction",
+              "thisValue": 3.12,
+              "lastValue": 3.15,
+              "changePct": null,
+              "changeAbs": -0.03,
+              "changeDisplay": "pts",
+              "direction": "down",
+              "bigMove": false
             }
           ],
-          "summary": "Quarter-on-quarter overall SAP-AI sentiment down 0.18 pts to 2.65/5 — 4 topics softer, 5 firmer."
+          "summary": "Quarter-on-quarter overall SAP-AI sentiment down 0.16 pts to 2.65/5 — 4 topics softer, 5 firmer."
         }
       ],
       "breakdownNoun": "topic",
       "changeNoun": "Sentiment change",
       "insights": [
+        {
+          "title": "Customer Satisfaction — +0.21 pts MoM",
+          "body": "Public review data rates SAP's core products solidly but says almost nothing specific about its AI features: TrustRadius shows 8.6 out of 10 across 2,168 SAP Cloud ERP reviews, 8.7 across 321 Sales Cloud reviews and 8.4 across 106 Business Network reviews, while Gartner Peer Insights gives SAP's data integration tools 4.5 out of 5 from 121 ratings. Where AI does surface, the tone is anticipatory rather than proven, with TrustRadius summarising that reviewers are still in early stages of exploring Joule and listing AI implementation as a con. The recurring complaints are consistent and pre-date AI: integration effort outside the SAP estate, dated user interfaces, steep learning curves and high cost, so satisfaction with SAP AI specifically cannot be scored confidently from these pages.",
+          "bullets": [
+            "TrustRadius scores SAP Cloud ERP 8.6 out of 10 across 2,168 reviews, but its 2026 synthesis says reviewers are only beginning to explore the Joule AI assistant.",
+            "SAP Cloud ERP's TrustRadius con list includes challenges with implementation and integration of AI features alongside cost and learning-curve complaints, indicating AI is adding friction, not removing it."
+          ],
+          "asOf": "2026-09-19T07:36:02.444Z"
+        },
         {
           "title": "SAP RPT1 — +0.18 pts MoM",
           "body": "SAP-RPT-1 is a genuinely new kind of model, pretrained on business tables so it can predict things like late payments or won deals without anyone training a model first, and it moved from TechEd announcement in November 2025 to purchasable service inside SAP AI Core by December 2025. Practitioner reaction is enthusiastic about the concept but the only independent benchmark available, published by a Microsoft engineer in February 2026, found it matches tuned gradient-boosted trees only on small classification problems and loses on regression and larger datasets. The visible evidence base is launch blogs, playground experiments and vendor material, with almost no named customer running it in production, so adoption and maturity must be scored low despite strong positive sentiment.",
@@ -14040,15 +14049,6 @@
             "By December 2025 both sap-rpt-1-small, with a 2,000-row context, and sap-rpt-1-large, with a 64,000-row context, were offered for productive use in SAP's generative AI hub."
           ],
           "asOf": "2026-11-05T08:27:41.990Z"
-        },
-        {
-          "title": "Customer Satisfaction — +0.16 pts MoM",
-          "body": "Public review data rates SAP's core products solidly but says almost nothing specific about its AI features: TrustRadius shows 8.6 out of 10 across 2,168 SAP Cloud ERP reviews, 8.7 across 321 Sales Cloud reviews and 8.4 across 106 Business Network reviews, while Gartner Peer Insights gives SAP's data integration tools 4.5 out of 5 from 121 ratings. Where AI does surface, the tone is anticipatory rather than proven, with TrustRadius summarising that reviewers are still in early stages of exploring Joule and listing AI implementation as a con. The recurring complaints are consistent and pre-date AI: integration effort outside the SAP estate, dated user interfaces, steep learning curves and high cost, so satisfaction with SAP AI specifically cannot be scored confidently from these pages.",
-          "bullets": [
-            "TrustRadius scores SAP Cloud ERP 8.6 out of 10 across 2,168 reviews, but its 2026 synthesis says reviewers are only beginning to explore the Joule AI assistant.",
-            "SAP Cloud ERP's TrustRadius con list includes challenges with implementation and integration of AI features alongside cost and learning-curve complaints, indicating AI is adding friction, not removing it."
-          ],
-          "asOf": "2026-09-19T07:36:02.444Z"
         },
         {
           "title": "Partner Opinions — +0.15 pts MoM",
@@ -14061,30 +14061,30 @@
         }
       ],
       "prevLabel": "Oct '26",
-      "prevValue": 2.61,
+      "prevValue": 2.6,
       "prevChangePct": null,
-      "prevChangeAbs": 0.09,
+      "prevChangeAbs": 0.1,
       "prevDirection": "up",
       "series": [
         {
           "label": "Sep '26",
           "value": 2.63,
           "changePct": null,
-          "changeAbs": -0.4,
+          "changeAbs": -0.32,
           "direction": "down"
         },
         {
           "label": "Oct '26",
-          "value": 2.61,
+          "value": 2.6,
           "changePct": null,
-          "changeAbs": -0.02,
+          "changeAbs": -0.03,
           "direction": "down"
         },
         {
           "label": "Nov '26",
           "value": 2.7,
           "changePct": null,
-          "changeAbs": 0.09,
+          "changeAbs": 0.1,
           "direction": "up"
         },
         {
@@ -14542,7 +14542,7 @@
       "changePct": 0.3891762045654932,
       "changeAbs": 279142983858732,
       "direction": "up",
-      "asOf": "2026-12-03T06:23:18.253Z",
+      "asOf": "2026-12-03T08:17:27.005Z",
       "isStale": false,
       "breakdown": [
         {
@@ -16275,7 +16275,7 @@
             "Top Gemini model on OpenRouter: Gemini 4 Neon 1118, ranked #10 by tokens.",
             "Alphabet Q3 2026: search revenue +12% YoY, total revenue $127.6B (+25% YoY)."
           ],
-          "asOf": "2026-12-03T06:23:18.317Z"
+          "asOf": "2026-12-03T08:17:27.068Z"
         }
       ],
       "prevLabel": "Sep '26",
