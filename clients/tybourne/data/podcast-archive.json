@@ -3,6 +3,177 @@
   "keepMonths": 3,
   "episodes": [
     {
+      "id": "live-iltb-17i6g69",
+      "podcastId": "iltb",
+      "show": "Invest Like the Best",
+      "title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
+      "date": "2026-12-03T13:00:00.000Z",
+      "url": "https://colossus.com/episode/built-to-keep-changing/",
+      "summarised": true,
+      "tone": "positive",
+      "keyPoints": [
+        {
+          "title": "100%+ server/networking growth for 3–4 consecutive quarters with expanding backlog",
+          "detail": "Dell cites more than 100% year-over-year growth in its server and networking business sustained for three to four consecutive quarters, with backlog still growing — his strongest data point for being 'super optimistic' despite Wall Street skepticism."
+        },
+        {
+          "title": "ChatGPT accounts are 'the least valuable thing' you can do with AI",
+          "detail": "Dell argues that giving employees ChatGPT access — producing 10–30% individual productivity gains — is the least valuable AI deployment. The highest-value move is mapping all processes, reimagining them with autonomous agents, and accepting a wholesale re-architecture of data and systems."
+        },
+        {
+          "title": "Revenue per employee: $700K to $2M+ in three years",
+          "detail": "The interviewer highlights that Dell's revenue per employee jumped from roughly $700K to over $2 million in roughly three years, with operating income per employee growing by an even higher multiple — a direct result of the AI-led internal transformation. Dell confirms the number and notes it is still accelerating."
+        },
+        {
+          "title": "Spec-driven design: 100 people/1 year → 4–6 people/2 weeks",
+          "detail": "Dell's biggest internal AI transformation is in software development. Under 'specification-driven design,' four to six world-class architects write detailed specs and work with autonomous coding agents to deliver in weeks what previously took 100 people a year — dramatically cutting cost and expanding innovation…"
+        }
+      ],
+      "synthesis": "Michael Dell's central argument is that we are at the very beginning of enterprise AI adoption — not mid-cycle — and that the dominant constraint on diffusion is human courage and leadership, not technology. He backs this with Dell's own server/networking business growing more than 100% for three to four consecutive quarters, a backlog that keeps expanding, and his own company's revenue-per-employee jumping from roughly $700K to over $2M (and operating income per employee growing even faster) in roughly three years. He frames the current market skepticism as structurally similar to every prior tech wave — a mix of skepticism, excess, and genuine opportunity — and bets that the genuine opportunity dominates.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [
+        {
+          "metric": "Dell starting capital",
+          "value": "$1,000",
+          "context": "Amount Dell started the company with roughly 40 years ago"
+        },
+        {
+          "metric": "Dell early revenue",
+          "value": "$6,000,000 in mid-1980s",
+          "context": "Sales figure cited by interviewer Patrick O'Shaughnessy for context on Dell's growth trajectory"
+        },
+        {
+          "metric": "Dell projected annual revenue",
+          "value": "$200,000,000,000 (this year)",
+          "context": "Interviewer's projection for Dell's current fiscal year revenue"
+        },
+        {
+          "metric": "Dell server/networking revenue growth",
+          "value": "more than 100%",
+          "context": "Year-over-year growth rate sustained for the last three to four quarters"
+        },
+        {
+          "metric": "Dell revenue per employee (then)",
+          "value": "~$700,000",
+          "context": "Approximate figure roughly three years ago, before AI transformation"
+        }
+      ],
+      "topics": [
+        "AI infrastructure buildout",
+        "Enterprise AI adoption pace",
+        "Dell Technologies' competitive position",
+        "Invest America program",
+        "HPE (post-split)"
+      ]
+    },
+    {
+      "id": "live-stratechery-1xz3wir",
+      "podcastId": "stratechery",
+      "show": "Stratechery",
+      "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+      "date": "2026-12-03T11:00:00.000Z",
+      "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+      "summarised": true,
+      "tone": "positive",
+      "keyPoints": [
+        {
+          "title": "Ergo Open-Weights Model Kept Secret Even from Thompson",
+          "detail": "AWS's new open-weights model Ergo was announced as a surprise at re:Invent 2026 and was not included in Thompson's pre-event briefing, rendering his AI model questions immediately outdated — signaling AWS moved into foundation model development more aggressively and covertly than the market anticipated."
+        },
+        {
+          "title": "OpenAI Available on Bedrock — A Prior Landmark",
+          "detail": "The earlier April interview had centered on OpenAI launching on Amazon Bedrock with Managed Agents, the first time OpenAI's models were available on AWS infrastructure — a partnership that sets up an inherent tension with Ergo's subsequent launch."
+        },
+        {
+          "title": "Trainium as Supply Chain Hedge Against NVIDIA",
+          "detail": "Garman expresses specific confidence in AWS's AI supply chain position because of Trainium, its custom training chip, implying AWS is actively reducing structural dependence on NVIDIA GPU supply — a constraint that has affected rivals."
+        },
+        {
+          "title": "Project Greenlight as AWS's First Credible Productivity Play",
+          "detail": "Garman argues that Project Greenlight, combined with AI, finally gives AWS a compelling answer to Microsoft 365 — his position being that AI closes the productivity gap that cloud infrastructure alone never could, a notable competitive claim from a historically infrastructure-focused company."
+        }
+      ],
+      "synthesis": "Matt Garman's interview with Ben Thompson covers AWS's origin story, its infrastructure philosophy, and its positioning heading into 2026 — grounded in Garman's personal arc from first AWS product manager to CEO. The central argument is that AWS's durability comes not from any single product but from compounding customer trust: a long-term orientation baked in from the Jeff Bezos era, an infrastructure stack increasingly insulated from commodity supply chains via custom silicon (Graviton, Trainium, and the Nitro hypervisor built on the Annapurna Labs acquisition), and a willingness to build services — like DuckDB integration — that meet customers where they already are rather than forcing migration.",
+      "whatChanged": "AWS announced Ergo, a new open-weights foundation model, as a surprise at re:Invent 2026 — a move that was kept secret even from Thompson during his pre-event briefing, signaling AWS is now competing directly in foundation model development alongside hosting rivals' models on Bedrock.",
+      "whyItMatters": "If AWS pursues both a model-hosting marketplace (Bedrock, including OpenAI) and its own open-weights models (Ergo), it creates a structural tension — and a potential competitive moat — that could shift enterprise AI procurement decisions toward AWS's integrated stack, pressuring standalone model providers and…",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [],
+      "topics": [
+        "AWS infrastructure moat",
+        "Trainium / custom silicon",
+        "Project Greenlight",
+        "Ergo open-weights model",
+        "AWS long-term orientation",
+        "Microsoft 365 / productivity incumbency"
+      ]
+    },
+    {
+      "id": "live-oddlots-1dgrdai",
+      "podcastId": "oddlots",
+      "show": "Odd Lots",
+      "title": "Ezra Klein on Bottlenecks and the AI Boom",
+      "date": "2026-12-03T09:00:00.000Z",
+      "url": "https://omny.fm/shows/odd-lots/ezra-klein-on-bottlenecks-and-the-ai-boom",
+      "summarised": true,
+      "tone": "cautious",
+      "keyPoints": [
+        {
+          "title": "AI solves Riemann hypothesis — Klein's father happy he retired",
+          "detail": "Klein says OpenAI casually solved two fundamental unsolved problems in his mathematician father's field. His father's reaction: 'It was the first time he was happy he had retired.' Klein cites this as evidence we are genuinely on the AGI timeline he once dismissed."
+        },
+        {
+          "title": "Chad Jones bottleneck model: AGI possible, but productivity stagnates for decades",
+          "detail": "Klein reveals that Anthropic's own house economist Chad Jones has a model showing growth can only proceed at the speed of its weakest link, keeping US GDP at ~2% per year through every prior tech revolution. The implication: AI may be transformative in the digital world while delivering no near-term productivity gains…"
+        },
+        {
+          "title": "Investors don't believe in AI risk; the builders do — and the builders have been right",
+          "detail": "Klein draws a sharp line: Jensen Huang, Andreessen, and David Sacks think existential risk is stupid; engineers at OpenAI, Anthropic, and Google genuinely believe it. Klein says you should be 'very unnerved' because the believers have been the most right about AI's trajectory — Dario's scaling-law conviction was…"
+        },
+        {
+          "title": "Anthropic as Greek tragedy: racing toward RSI it publicly condemns",
+          "detail": "Klein argues Anthropic is 'relentlessly bringing into existence the thing they most fear' by racing toward recursive self-improvement while warning publicly that RSI of an uncontrollable AI is super dangerous. He calls this appearing guilty-conscious rather than making actual sacrifices."
+        }
+      ],
+      "synthesis": "The central argument Ezra Klein makes is that we are on the verge of genuinely powerful AI — capable of solving the Riemann hypothesis and cracking fundamental math — yet this intelligence will not translate into broad economic gains because the physical world is bottlenecked. Klein draws on Anthropic economist Chad Jones's model showing that US GDP has grown at roughly 2% per year for a very long time despite successive technological revolutions, precisely because expansion can only move as fast as the weakest link in the chain. Electricity took 20-40 years to actually lift productivity through the economy. AI will be the same in the physical domain: its gains are trapped behind permitting rules, clinical trial structures, infrastructure procurement costs, and local democratic veto points — the same frictions that prevent housing, high-speed rail, and green energy from being built.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [
+        {
+          "metric": "Prospect Park Vale of Kashmir renovation cost",
+          "value": "$40 million (Klein) / $37.5 million (Joe Weisenthal looking…",
+          "context": "Ezra Klein's figure vs. Joe's correction, project to renovate an overgrown area of Prospect Park, Brooklyn"
+        },
+        {
+          "metric": "US GDP / real personal income long-run growth rate",
+          "value": "2% a year",
+          "context": "Chad Jones (Anthropic economist) model showing this average has held for a very long time despite successive technological revolutions"
+        },
+        {
+          "metric": "Technological revolution absorption time",
+          "value": "20, 30, or 40 years",
+          "context": "Time it takes to move through 'weak links' in the economy, e.g. implementing electricity in factories, per Jones's model"
+        },
+        {
+          "metric": "Jensen Huang's proposed safety/capabilities compute split",
+          "value": "80% safety and verification, 20% capabilities research",
+          "context": "What Huang said he wants the labs to do — which Klein notes is structurally identical to the hardcore AI safety camp's demand"
+        },
+        {
+          "metric": "NEPA litigation duration for high-speed rail",
+          "value": "more than 12 years",
+          "context": "Time taken just for NEPA environmental assessment and litigation on a US high-speed rail project"
+        }
+      ],
+      "topics": [
+        "Anthropic",
+        "Physical-world bottlenecks",
+        "Abundance / permitting reform",
+        "Resonance / human-scale spaces"
+      ]
+    },
+    {
       "id": "live-aidaily-ffw2jj",
       "podcastId": "aidaily",
       "show": "AI Daily",
