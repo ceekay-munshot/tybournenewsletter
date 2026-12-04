@@ -2276,19 +2276,20 @@
     "label": "Dec '26",
     "longLabel": "December 2026",
     "mtd": true,
-    "episodes": 8,
-    "summarised": 8,
+    "episodes": 13,
+    "summarised": 13,
     "shows": [
       "Stratechery",
       "AI Daily",
       "In Good Company",
-      "Invest Like the Best",
-      "Odd Lots"
+      "Odd Lots",
+      "Invest Like the Best"
     ],
     "toneCounts": {
-      "positive": 4,
-      "cautious": 1,
-      "mixed": 3
+      "neutral": 1,
+      "mixed": 5,
+      "positive": 5,
+      "cautious": 2
     },
     "weeks": [
       {
@@ -2296,6 +2297,56 @@
         "label": "1–6 Dec",
         "line": "The first week of December was dominated by AWS re:Invent and the surprise Ergo launch, with parallel coverage of OpenAI's financial strain, NVIDIA's chip-diversion testimony, AI safety governance crystallising around human-control proclamations, and Michael Dell making the most bullish case for enterprise AI infrastructure demand heard this month.",
         "episodes": [
+          {
+            "id": "live-stratechery-1xz3wlk",
+            "show": "Stratechery",
+            "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+            "date": "2026-12-04T11:34:51.000Z",
+            "url": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
+            "summarised": true,
+            "tone": "neutral",
+            "line": "Sharp Tech expanded from audio-only to video format, now available on YouTube, Spotify, and Stratechery simultaneously."
+          },
+          {
+            "id": "live-oddlots-1coqe9x",
+            "show": "Odd Lots",
+            "title": "Bing Gordon on the Gamification of Everything",
+            "date": "2026-12-04T09:00:00.000Z",
+            "url": "https://omny.fm/shows/odd-lots/bing-gordon-on-the-gamification-of-everything",
+            "summarised": true,
+            "tone": "mixed",
+            "line": "Games are the second most motivating human invention — after religion"
+          },
+          {
+            "id": "live-ingoodcompany-mghovh",
+            "show": "In Good Company",
+            "title": "Friday Wrap-Up: The Art of Asking Better Questions and the Best Books of the Year",
+            "date": "2026-12-04T04:10:00.000Z",
+            "url": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/friday-wrap-up-the-art-of-asking-better-questions-and-the-be",
+            "summarised": true,
+            "tone": "positive",
+            "line": "NBIM has built a formal 'conversation management' training programme — co-developed with the Nordic region's leading police interrogator — to systematically improve how its analysts extract information from corporate meetings, treating interpersonal questioning as a trainable investment edge."
+          },
+          {
+            "id": "live-ingoodcompany-1xwnybn",
+            "show": "In Good Company",
+            "title": "रुचिर शर्मा: दुनिया अमेरिका पर दाँव क्यों लगा रही है | In Good Company | (Hindi version)",
+            "date": "2026-12-04T04:00:00.000Z",
+            "url": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/in-good-company-hindi-version",
+            "summarised": true,
+            "tone": "cautious",
+            "line": "Four-factor bubble framework applied to US equities"
+          },
+          {
+            "id": "live-aidaily-1m60d42",
+            "show": "AI Daily",
+            "title": "Why OpenAI and Anthropic Must Release Their Secret Models",
+            "date": "2026-12-03T21:02:33.000Z",
+            "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-OpenAI-and-Anthropic-Must-Release-Their-Secret-Models-e3tgsvg",
+            "summarised": true,
+            "tone": "mixed",
+            "line": "Dwarkesh Patel published a widely-circulated proposal — endorsed by voices from both the safety and accelerationist camps, including an Anthropic researcher — requiring that any AI model be publicly deployed for at least 90 days before it can be used for recursive self-improvement, operationalizing the principle that a…"
+          },
           {
             "id": "live-iltb-17i6g69",
             "show": "Invest Like the Best",
@@ -2382,8 +2433,18 @@
     "topics": [
       {
         "name": "Anthropic",
+        "episodes": 3,
+        "shows": 2
+      },
+      {
+        "name": "AWS",
         "episodes": 2,
         "shows": 2
+      },
+      {
+        "name": "OpenAI",
+        "episodes": 2,
+        "shows": 1
       }
     ],
     "ai": true,
@@ -2603,5 +2664,5 @@
     "at": "2026-12-04T07:34:26.641Z",
     "ok": true
   },
-  "mtdAt": "2026-12-04T07:34:26.641Z"
+  "mtdAt": "2026-12-04T20:24:19.610Z"
 }
