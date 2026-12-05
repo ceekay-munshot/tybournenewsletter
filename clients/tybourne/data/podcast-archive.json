@@ -75,8 +75,62 @@
       "title": "What the NSA’s Warning About AI and Encryption Actually Means",
       "date": "2026-12-04T21:58:33.000Z",
       "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/What-the-NSAs-Warning-About-AI-and-Encryption-Actually-Means-e3tj9ff",
-      "summarised": false,
-      "notes": "The NSA’s warning sparked fears that AI had cracked the encryption behind online banking. The Financial Times reports that RSA-2048 held up, but companies are moving faster to replace older encryption. Cloudflare alone moved its deadline up by two years. On Capitol Hill, Jensen Huang told senators he believes Nvidia chips are being smuggled into China. Hours of testimony shed little light on what Nvidia knew about…"
+      "summarised": true,
+      "tone": "cautious",
+      "keyPoints": [
+        {
+          "title": "Cognition raises $3B at $78B valuation with revenue nearly doubling in one quarter",
+          "detail": "Cognition's annualized revenue run rate grew from $900M in September to $1.4B by December, while the company tripled its valuation across three funding rounds in one year. The company also turned down an acquisition offer from SpaceX, which had valued competitor Cursor at ~$60B."
+        },
+        {
+          "title": "OpenAI revenue stuck at $50B annualized — 20% below Q4 internal target",
+          "detail": "The Wall Street Journal reported OpenAI's annualized revenue has stalled at $50B since end of September, roughly 20% short of its Q4 internal target, with GPT-6.2's lackluster debut blamed. Business market share measured by OpenRouter eroded from a peak of ~50% (post GPT-6 Astra) to 30-35%."
+        },
+        {
+          "title": "NSA warning did NOT break RSA-2,048 — the actual threat is narrower",
+          "detail": "Anonymous FT sources confirmed the NSA advisory left RSA-2,048 — the backbone of website security, banking, and email — unaffected. Google's announcement that Chrome will drop 256-bit elliptic curve keys in three months identified the specific compromised scheme, significantly narrowing the threat from initial…"
+        },
+        {
+          "title": "Cloudflare CEO's 3AM panic posts followed by enterprise sales pitch",
+          "detail": "Matthew Prince posted cryptic, alarming warnings including that 'things are worse than breaking RSA-2,048,' deleted those posts, then published a Cloudflare update with zero new cryptographic details but a full section pitching its own quantum migration products. Cloudflare stock rose 13% on the day, prompting sharp…"
+        }
+      ],
+      "synthesis": "The episode's central argument is that two stories dominating AI discourse — the NSA's quantum cryptography warning and the Jensen Huang Senate hearing — are both real issues being badly distorted by media and political opportunism. On the cryptography side, the host walks through how the warning does NOT affect RSA-2,048 (the standard securing websites and banking), and how Google's indication that Chrome will drop 256-bit elliptic curve keys in three months is the clearest signal of which specific scheme is actually implicated. Cloudflare CEO Matthew Prince's 3AM panic posts — which he later deleted — were sharply criticized for manufacturing fear and then pivoting to an enterprise sales pitch for Cloudflare's own quantum migration stack, with the stock up 13% on the day, suggesting the stunt worked commercially if not credibly.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [
+        {
+          "metric": "Cognition valuation",
+          "value": "$78 billion",
+          "context": "New funding round closed; third round of the year, tripling valuation"
+        },
+        {
+          "metric": "Cognition funding raised",
+          "value": "$3 billion",
+          "context": "Latest round close, described as capping a banner year for the agentic coding company"
+        },
+        {
+          "metric": "SpaceX / Cursor price tag",
+          "value": "$60 billion",
+          "context": "Established over the summer, led VCs to question valuation of Cognition as closest competitor"
+        },
+        {
+          "metric": "Cognition annualized revenue run rate (September)",
+          "value": "$900 million",
+          "context": "Revenue run rate as of September, prior to latest growth"
+        },
+        {
+          "metric": "Cognition annualized revenue run rate (December)",
+          "value": "$1.4 billion",
+          "context": "As of the month of the episode, up from $900M in September"
+        }
+      ],
+      "topics": [
+        "Cloudflare / Matthew Prince",
+        "Jensen Huang Senate hearing",
+        "Cognition / agentic coding",
+        "DeepSeek safety framework"
+      ]
     },
     {
       "id": "live-stratechery-1xz3wkn",
