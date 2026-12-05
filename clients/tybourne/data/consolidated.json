@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:24:18.706Z",
+  "generatedAt": "2026-12-05T06:19:14.888Z",
   "client": {
     "id": "tybourne",
     "name": "Tybourne Global Holdings",
@@ -2844,7 +2844,7 @@
       "changePct": -0.0448979591836736,
       "changeAbs": -0.11000000000000032,
       "direction": "down",
-      "asOf": "2026-12-02T00:00:00.000Z",
+      "asOf": "2026-12-03T00:00:00.000Z",
       "isStale": false,
       "breakdown": [
         {
@@ -2871,6 +2871,33 @@
               "changePct": -0.008,
               "changeAbs": null,
               "direction": "down"
+            }
+          ]
+        },
+        {
+          "label": "OpenAI",
+          "thisValue": 4.514,
+          "lastValue": 4.514,
+          "changePct": 0,
+          "direction": "flat",
+          "bigMove": false,
+          "prevChangePct": 0,
+          "prevDirection": "flat",
+          "prevValue": 4.514,
+          "series": [
+            {
+              "label": "Q3 '26",
+              "value": null,
+              "changePct": 0,
+              "changeAbs": null,
+              "direction": "flat"
+            },
+            {
+              "label": "Q4 '26 (QTD)",
+              "value": 4.514,
+              "changePct": 0,
+              "changeAbs": null,
+              "direction": "flat"
             }
           ]
         },
@@ -2902,7 +2929,7 @@
           ]
         }
       ],
-      "summary": "Quarter-on-quarter input price down 4.5% (output -3.2%); biggest move: Google -0.8%. List prices are otherwise flat month-to-month.",
+      "summary": "Quarter-on-quarter input price down 4.5% (output -2.9%); biggest move: Google -0.8%. List prices are otherwise flat month-to-month.",
       "sourceName": "pricepertoken.com / getdeploying.com",
       "sourceUrl": "https://ai-compute-pricing.pages.dev/",
       "dashboardUrl": "https://ai-compute-pricing.pages.dev/",
@@ -2978,6 +3005,33 @@
               ]
             },
             {
+              "label": "OpenAI",
+              "thisValue": 4.514,
+              "lastValue": 4.514,
+              "changePct": 0,
+              "direction": "flat",
+              "bigMove": false,
+              "prevChangePct": 0,
+              "prevDirection": "flat",
+              "prevValue": 4.514,
+              "series": [
+                {
+                  "label": "Q3 '26",
+                  "value": null,
+                  "changePct": 0,
+                  "changeAbs": null,
+                  "direction": "flat"
+                },
+                {
+                  "label": "Q4 '26 (QTD)",
+                  "value": 4.514,
+                  "changePct": 0,
+                  "changeAbs": null,
+                  "direction": "flat"
+                }
+              ]
+            },
+            {
               "label": "Anthropic",
               "thisValue": 5.085,
               "lastValue": 5.085,
@@ -3005,7 +3059,7 @@
               ]
             }
           ],
-          "summary": "Quarter-on-quarter input price down 4.5% (output -3.2%); biggest move: Google -0.8%. List prices are otherwise flat month-to-month.",
+          "summary": "Quarter-on-quarter input price down 4.5% (output -2.9%); biggest move: Google -0.8%. List prices are otherwise flat month-to-month.",
           "prevLabel": "Q2 '26",
           "prevValue": 2.39,
           "prevChangePct": 0.02510460251046027,
@@ -14056,7 +14110,7 @@
       "changePct": 0.008168389815799391,
       "changeAbs": 19666,
       "direction": "up",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "isStale": false,
       "breakdown": [
         {
@@ -14143,18 +14197,18 @@
           "comparison": "WoW",
           "label": "Week",
           "available": true,
-          "thisPeriodLabel": "wk to 2 Dec",
+          "thisPeriodLabel": "wk to 3 Dec",
           "lastPeriodLabel": "yr earlier",
-          "thisValue": 2363617,
-          "lastValue": 2432691,
-          "changePct": -0.028394184712181574,
+          "thisValue": 2498551,
+          "lastValue": 2558121,
+          "changePct": -0.02328667911218536,
           "direction": "down",
           "bigMove": false,
-          "prevLabel": "wk to 25 Nov",
-          "prevChangeLabel": "wk to 25 Nov YoY",
+          "prevLabel": "wk to 26 Nov",
+          "prevChangeLabel": "wk to 26 Nov YoY",
           "prevValue": null,
-          "prevChangePct": 0.014742900468931988,
-          "prevDirection": "up",
+          "prevChangePct": -0.0005452767480176113,
+          "prevDirection": "down",
           "breakdown": [
             {
               "label": "Africa",
@@ -14229,7 +14283,7 @@
               "prevDirection": "down"
             }
           ],
-          "summary": "US passenger throughput down 2.8% year-on-year (26 Nov – 2 Dec '26 vs the same weekdays a year earlier, 27 Nov – 3 Dec '25), running at 2.36M passengers/day. Globally, industry RPK is down 0.5% YoY — see the regional split."
+          "summary": "US passenger throughput down 2.3% year-on-year (27 Nov – 3 Dec '26 vs the same weekdays a year earlier, 28 Nov – 4 Dec '25), running at 2.50M passengers/day. Globally, industry RPK is down 0.5% YoY — see the regional split."
         },
         {
           "comparison": "MoM",
@@ -14329,9 +14383,9 @@
           "available": true,
           "thisPeriodLabel": "Q4 '26 QTD",
           "lastPeriodLabel": "Q4 '25 QTD",
-          "thisValue": 2455112,
-          "lastValue": 2473529,
-          "changePct": -0.007445861605038497,
+          "thisValue": 2453297,
+          "lastValue": 2472959,
+          "changePct": -0.007950930954172939,
           "direction": "down",
           "bigMove": false,
           "prevLabel": "Q3 '26",
@@ -14413,7 +14467,7 @@
               "prevDirection": "down"
             }
           ],
-          "summary": "US passenger throughput down 0.7% year-on-year quarter to date (1 Oct – 2 Dec '26 vs the same weekdays a year earlier, 2 Oct – 3 Dec '25), running at 2.46M passengers/day. Globally, industry RPK is down 0.5% YoY — see the regional split."
+          "summary": "US passenger throughput down 0.8% year-on-year quarter to date (1 Oct – 3 Dec '26 vs the same weekdays a year earlier, 2 Oct – 4 Dec '25), running at 2.45M passengers/day. Globally, industry RPK is down 0.5% YoY — see the regional split."
         }
       ],
       "breakdownNoun": "world region",
@@ -14427,7 +14481,7 @@
       "insights": [
         {
           "title": "US demand: current to the latest TSA day",
-          "body": "TSA checkpoint throughput is tracked daily and is current to 2 Dec '26, and the month and quarter views run to that day (MTD / QTD). Raw counts swing with the seasons (summer peak, autumn dip), so this dashboard reads demand year-on-year against the same weekdays a year earlier."
+          "body": "TSA checkpoint throughput is tracked daily and is current to 3 Dec '26, and the month and quarter views run to that day (MTD / QTD). Raw counts swing with the seasons (summer peak, autumn dip), so this dashboard reads demand year-on-year against the same weekdays a year earlier."
         },
         {
           "title": "Global regional demand (IATA RPK, YoY, Sep '26)",
@@ -14442,7 +14496,7 @@
         },
         {
           "title": "On the dates — not frozen, two different clocks",
-          "body": "The headline (US TSA) is current to 2 Dec '26. The regional RPK figures come from IATA, which publishes on a ~2-month lag, so the latest available there is Sep '26. Two different reporting clocks, both showing their newest real data — neither is stale."
+          "body": "The headline (US TSA) is current to 3 Dec '26. The regional RPK figures come from IATA, which publishes on a ~2-month lag, so the latest available there is Sep '26. Two different reporting clocks, both showing their newest real data — neither is stale."
         }
       ],
       "prevLabel": "Oct '26",
@@ -14488,7 +14542,7 @@
       "changePct": 0.3891762045654932,
       "changeAbs": 279142983858732,
       "direction": "up",
-      "asOf": "2026-12-04T20:24:02.380Z",
+      "asOf": "2026-12-05T06:18:55.990Z",
       "isStale": false,
       "breakdown": [
         {
@@ -16218,10 +16272,10 @@
           "body": "OpenRouter measures one slice (developer API routing, cost-sensitive). On the slices that track Google’s actual business, Gemini is strong — the share drop here is a routing story, not a collapse.",
           "bullets": [
             "OpenRouter developer tokens: Google share 3.7% → 3.4% (-0.3pp), 34.2T routed — down, but far from gone.",
-            "Top Gemini model on OpenRouter: Gemini 4 Neon 1118, ranked #8 by tokens.",
+            "Top Gemini model on OpenRouter: Gemini 4 Neon 1118, ranked #9 by tokens.",
             "Consumer app downloads (UBS): Gemini 20.8% — #2 behind ChatGPT 40.6% and ahead of Claude 13.4%."
           ],
-          "asOf": "2026-12-04T20:24:02.452Z"
+          "asOf": "2026-12-05T06:18:56.052Z"
         }
       ],
       "prevLabel": "Sep '26",
@@ -20589,12 +20643,33 @@
       "changePct": null,
       "changeAbs": 40,
       "direction": "flat",
-      "asOf": "2026-12-04T11:34:51.000Z",
+      "asOf": "2026-12-05T00:24:00.000Z",
       "isStale": false,
       "breakdown": [
         {
           "label": "Stratechery",
           "thisValue": 12,
+          "lastValue": null,
+          "changePct": null,
+          "direction": "flat"
+        },
+        {
+          "label": "All-In",
+          "thisValue": 4,
+          "lastValue": null,
+          "changePct": null,
+          "direction": "flat"
+        },
+        {
+          "label": "AI Daily",
+          "thisValue": 4,
+          "lastValue": null,
+          "changePct": null,
+          "direction": "flat"
+        },
+        {
+          "label": "Sources",
+          "thisValue": 4,
           "lastValue": null,
           "changePct": null,
           "direction": "flat"
@@ -20614,28 +20689,7 @@
           "direction": "flat"
         },
         {
-          "label": "AI Daily",
-          "thisValue": 4,
-          "lastValue": null,
-          "changePct": null,
-          "direction": "flat"
-        },
-        {
           "label": "Invest Like the Best",
-          "thisValue": 4,
-          "lastValue": null,
-          "changePct": null,
-          "direction": "flat"
-        },
-        {
-          "label": "All-In",
-          "thisValue": 4,
-          "lastValue": null,
-          "changePct": null,
-          "direction": "flat"
-        },
-        {
-          "label": "Sources",
           "thisValue": 4,
           "lastValue": null,
           "changePct": null,
@@ -20664,36 +20718,36 @@
         }
       ],
       "highlights": [
+        "Honeypot narrative fully collapsed — WSJ: 'No evidence China orchestrated Jensen's affair'",
+        "Ben's 'agentic commerce' definitions critique",
+        "15x market cap growth in 15 years redefines 'legendary'",
         "Sharp Tech launches video format",
         "Games are the second most motivating human invention — after religion",
         "45% of young men have never approached a woman in person",
         "Four-factor bubble framework applied to US equities",
         "NSA advisory implies frontier AI has broken cryptographic schemes",
         "100%+ server/networking growth for 3–4 consecutive quarters with expanding backlog",
-        "Ergo Open-Weights Model Kept Secret Even from Thompson",
-        "AI solves Riemann hypothesis — Klein's father happy he retired",
-        "OpenAI burning $45B this year vs. $25B forecast — struggling to close $20B round",
-        "Keynote framed as coherent agentic vision, not a feature dump"
+        "Ergo Open-Weights Model Kept Secret Even from Thompson"
       ],
-      "tone": "Tone across 42 episodes — 14 positive, 13 mixed, 7 cautious, 2 neutral",
-      "thisTone": "14 positive, 13 mixed, 7 cautious, 2 neutral",
+      "tone": "Tone across 42 episodes — 14 mixed, 14 positive, 5 cautious, 2 neutral",
+      "thisTone": "14 mixed, 14 positive, 5 cautious, 2 neutral",
       "prevHighlights": [
         "Home Depot outperforms Apple since IPO with 25% compounding returns"
       ],
       "prevTone": "1 mixed",
       "newHighlights": [
+        "Honeypot narrative fully collapsed — WSJ: 'No evidence China orchestrated Jensen's affair'",
+        "Ben's 'agentic commerce' definitions critique",
+        "15x market cap growth in 15 years redefines 'legendary'",
         "Sharp Tech launches video format",
         "Games are the second most motivating human invention — after religion",
         "45% of young men have never approached a woman in person",
         "Four-factor bubble framework applied to US equities",
         "NSA advisory implies frontier AI has broken cryptographic schemes",
         "100%+ server/networking growth for 3–4 consecutive quarters with expanding backlog",
-        "Ergo Open-Weights Model Kept Secret Even from Thompson",
-        "AI solves Riemann hypothesis — Klein's father happy he retired",
-        "OpenAI burning $45B this year vs. $25B forecast — struggling to close $20B round",
-        "Keynote framed as coherent agentic vision, not a feature dump"
+        "Ergo Open-Weights Model Kept Secret Even from Thompson"
       ],
-      "summary": "Q4 '26 (QTD): 42 investor-podcast episodes across 10 shows. The recurring threads — Sharp Tech launches video format; Games are the second most motivating human invention — after religion; 45% of young men have never approached a woman in person; Four-factor bubble framework applied to US equities. Sentiment ran 14 positive, 13 mixed, 7 cautious, 2 neutral. Last quarter (Q3 '26) ran 2 episodes (1 mixed), centred on Home Depot outperforms Apple since IPO with 25% compounding returns. New to the conversation this quarter: Sharp Tech launches video format; Games are the second most motivating human invention — after religion; 45% of young men have never approached a woman in person.",
+      "summary": "Q4 '26 (QTD): 42 investor-podcast episodes across 10 shows. The recurring threads — Honeypot narrative fully collapsed — WSJ: 'No evidence China orchestrated Jensen's affair'; Ben's 'agentic commerce' definitions critique; 15x market cap growth in 15 years redefines 'legendary'; Sharp Tech launches video format. Sentiment ran 14 mixed, 14 positive, 5 cautious, 2 neutral. Last quarter (Q3 '26) ran 2 episodes (1 mixed), centred on Home Depot outperforms Apple since IPO with 25% compounding returns. New to the conversation this quarter: Honeypot narrative fully collapsed — WSJ: 'No evidence China orchestrated Jensen's affair'; Ben's 'agentic commerce' definitions critique; 15x market cap growth in 15 years redefines 'legendary'.",
       "sourceName": "Investor podcasts",
       "sourceUrl": "https://podcast-afg.pages.dev/",
       "dashboardUrl": "https://podcast-afg.pages.dev/",

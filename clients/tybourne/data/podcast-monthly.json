@@ -2276,19 +2276,21 @@
     "label": "Dec '26",
     "longLabel": "December 2026",
     "mtd": true,
-    "episodes": 13,
-    "summarised": 13,
+    "episodes": 17,
+    "summarised": 16,
     "shows": [
       "Stratechery",
       "AI Daily",
       "In Good Company",
       "Odd Lots",
-      "Invest Like the Best"
+      "All-In",
+      "Invest Like the Best",
+      "Sources"
     ],
     "toneCounts": {
+      "mixed": 7,
+      "positive": 6,
       "neutral": 1,
-      "mixed": 5,
-      "positive": 5,
       "cautious": 2
     },
     "weeks": [
@@ -2297,6 +2299,45 @@
         "label": "1–6 Dec",
         "line": "The first week of December was dominated by AWS re:Invent and the surprise Ergo launch, with parallel coverage of OpenAI's financial strain, NVIDIA's chip-diversion testimony, AI safety governance crystallising around human-control proclamations, and Michael Dell making the most bullish case for enterprise AI infrastructure demand heard this month.",
         "episodes": [
+          {
+            "id": "live-allin-12uzntx",
+            "show": "All-In",
+            "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+            "date": "2026-12-05T00:24:00.000Z",
+            "url": "https://allinchamathjason.libsyn.com/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buffetts-legacy",
+            "summarised": true,
+            "tone": "mixed",
+            "line": "Honeypot narrative fully collapsed — WSJ: 'No evidence China orchestrated Jensen's affair'"
+          },
+          {
+            "id": "live-aidaily-1im82rq",
+            "show": "AI Daily",
+            "title": "What the NSA’s Warning About AI and Encryption Actually Means",
+            "date": "2026-12-04T21:58:33.000Z",
+            "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/What-the-NSAs-Warning-About-AI-and-Encryption-Actually-Means-e3tj9ff",
+            "summarised": false,
+            "line": "The NSA’s warning sparked fears that AI had cracked the encryption behind online banking. The Financial Times reports that RSA-2048 held up, but companies are moving faster to replace older…"
+          },
+          {
+            "id": "live-stratechery-1xz3wkn",
+            "show": "Stratechery",
+            "title": "2026.49: Agent Questions",
+            "date": "2026-12-04T18:00:00.000Z",
+            "url": "https://stratechery.com/2026/agent-questions/",
+            "summarised": true,
+            "tone": "mixed",
+            "line": "Amazon released Ergo, a new open-weights AI model described as 'very capable,' as a surprise mid-week drop — an event not covered in the pre-recorded AWS CEO interview, signalling Amazon is now competing at the model layer, not just cloud infrastructure."
+          },
+          {
+            "id": "live-sources-16ubxsa",
+            "show": "Sources",
+            "title": "Sequoia’s Alfred Lin on the state of AI investing",
+            "date": "2026-12-04T17:58:38.000Z",
+            "url": "https://sources.news/p/sequoia-alfred-lin-ai-investing",
+            "summarised": true,
+            "tone": "positive",
+            "line": "15x market cap growth in 15 years redefines 'legendary'"
+          },
           {
             "id": "live-stratechery-1xz3wlk",
             "show": "Stratechery",
@@ -2433,8 +2474,8 @@
     "topics": [
       {
         "name": "Anthropic",
-        "episodes": 3,
-        "shows": 2
+        "episodes": 4,
+        "shows": 3
       },
       {
         "name": "AWS",
@@ -2664,5 +2705,5 @@
     "at": "2026-12-04T07:34:26.641Z",
     "ok": true
   },
-  "mtdAt": "2026-12-04T20:24:19.610Z"
+  "mtdAt": "2026-12-05T06:19:15.907Z"
 }

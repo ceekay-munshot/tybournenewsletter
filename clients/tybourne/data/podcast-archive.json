@@ -3,6 +3,216 @@
   "keepMonths": 3,
   "episodes": [
     {
+      "id": "live-allin-12uzntx",
+      "podcastId": "allin",
+      "show": "All-In",
+      "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+      "date": "2026-12-05T00:24:00.000Z",
+      "url": "https://allinchamathjason.libsyn.com/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buffetts-legacy",
+      "summarised": true,
+      "tone": "mixed",
+      "keyPoints": [
+        {
+          "title": "Honeypot narrative fully collapsed — WSJ: 'No evidence China orchestrated Jensen's affair'",
+          "detail": "Sacks reports that all U.S. intelligence officials briefing Congress confirmed Alice Wong was not a recruited MSS agent and the relationship was not instigated by China. The Wall Street Journal, originally a strong proponent of the spy narrative, published a piece with that headline. The word 'spy' has quietly been…"
+        },
+        {
+          "title": "ODM contingency planning: the cracked egg that cannot be uncracked",
+          "detail": "Chamath argues that during November 11–23, Dell, SK Hynix, Samsung, and other NVIDIA suppliers began formal contingency planning for a post-Jensen supply chain. Even after Jensen's return, those plans exist and will not simply be shelved — the market is now pricing single-source risk as a negative, and capital will…"
+        },
+        {
+          "title": "Chamath: credit markets were pricing a 'Lehman-style weekend' before the White House intervened",
+          "detail": "Chamath reveals that credit spreads had been rising since Jensen's resignation and — critically — did not recover after his reinstatement, unlike the equity market. He argues the credit market was flashing red heading into that weekend, and without the Trump/Vance intervention there would have been margin calls,…"
+        },
+        {
+          "title": "NSA/CISA joint warning + Cloudflare CEO: 'Do not ignore this — it is urgent'",
+          "detail": "NSA and CISA issued a joint statement on frontier AI breaking cryptography. Cloudflare CEO Matthew Prince publicly stated he was briefed on something material but couldn't share details, calling it 'urgent to move encrypted systems to post-quantum, maybe more appropriately called post-AI standards.' This is…"
+        }
+      ],
+      "synthesis": "The episode's central argument is that the Jensen Huang/NVIDIA crisis was two distinct tracks conflated: a real (pre-existing) DOJ smuggling investigation into Mega Speed, and a sensationalized 'Chinese spy honeypot' narrative that has since been fully walked back by all U.S. intelligence agencies. Sacks methodically traces how The New York Times laundered one faction's point of view as fact, while the Wall Street Journal — originally the second-strongest proponent of the honeypot narrative — has now published a piece titled 'No Evidence China Orchestrated Jensen Huang's Affair.' The result is a set of congressional hearings that exist primarily because of a narrative that has collapsed, not because of any proven crime by Jensen personally.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [
+        {
+          "metric": "Warren Buffett's average annual return",
+          "value": "19.9%",
+          "context": "From 1964 over approximately five to six decades, versus ~10% market return over the same period"
+        },
+        {
+          "metric": "Warren Buffett's estimated net worth",
+          "value": "$157,200,000,000",
+          "context": "Cited as the amount nobody will remember in a week, per Chamath's point about legacy vs. wealth"
+        },
+        {
+          "metric": "Warren Buffett's age at death",
+          "value": "96",
+          "context": "Passed away on Tuesday, as announced at the top of the episode"
+        },
+        {
+          "metric": "NVIDIA portfolio companies invested in",
+          "value": "187 companies",
+          "context": "Across 224 rounds, with NVIDIA as lead or co-lead in 38 rounds"
+        },
+        {
+          "metric": "NVIDIA lead or co-lead investment rounds",
+          "value": "38 rounds",
+          "context": "Out of 224 total rounds across 187 companies"
+        }
+      ],
+      "topics": [
+        "Jensen Huang / NVIDIA",
+        "Encryption / cryptography security",
+        "New York Times coverage",
+        "Warren Buffett legacy",
+        "Government / politicians on AI",
+        "U.S. AI compute leadership"
+      ]
+    },
+    {
+      "id": "live-aidaily-1im82rq",
+      "podcastId": "aidaily",
+      "show": "AI Daily",
+      "title": "What the NSA’s Warning About AI and Encryption Actually Means",
+      "date": "2026-12-04T21:58:33.000Z",
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/What-the-NSAs-Warning-About-AI-and-Encryption-Actually-Means-e3tj9ff",
+      "summarised": false,
+      "notes": "The NSA’s warning sparked fears that AI had cracked the encryption behind online banking. The Financial Times reports that RSA-2048 held up, but companies are moving faster to replace older encryption. Cloudflare alone moved its deadline up by two years. On Capitol Hill, Jensen Huang told senators he believes Nvidia chips are being smuggled into China. Hours of testimony shed little light on what Nvidia knew about…"
+    },
+    {
+      "id": "live-stratechery-1xz3wkn",
+      "podcastId": "stratechery",
+      "show": "Stratechery",
+      "title": "2026.49: Agent Questions",
+      "date": "2026-12-04T18:00:00.000Z",
+      "url": "https://stratechery.com/2026/agent-questions/",
+      "summarised": true,
+      "tone": "mixed",
+      "keyPoints": [
+        {
+          "title": "Ben's 'agentic commerce' definitions critique",
+          "detail": "Ben Thompson argues that existing definitions of agentic commerce are too narrow and that analysts relying on contemporary metrics will systematically underestimate the category — a direct challenge to institutional skeptics."
+        },
+        {
+          "title": "Amazon Ergo open-weights model surprise release",
+          "detail": "Amazon dropped Ergo, a new open-weights model described as 'very capable,' mid-week after the Garman interview had already been recorded, catching even the Stratechery team off-guard and signalling Amazon's move into the model layer."
+        },
+        {
+          "title": "AWS 'commodity compute' moat argument",
+          "detail": "The framing from both the Garman interview and Wednesday's Update is that commoditization of AI compute is not a threat to AWS but a replay of its origin story — 20 years of dominating commodity cloud infrastructure is the competitive credential, not a liability."
+        },
+        {
+          "title": "CCP purges paralyzing Chinese bureaucracy",
+          "detail": "Sharp China describes purges at all levels of the CCP that may be breaking feedback loops and paralyzing the bureaucracy, with explicit comparisons drawn to Mao's corruption crackdowns 50 years ago — framed against ongoing economic malaise."
+        }
+      ],
+      "synthesis": "The central argument across this week's Stratechery bundle is that agentic commerce definitions are too narrow and current metrics too myopic to capture what is actually happening in consumer behavior as AI agents increasingly mediate purchasing decisions. Ben Thompson's featured article pushes back against skeptics — institutions, analysts, and listeners — who doubt that 'agentic commerce' is or will be a significant category, arguing the problem is conceptual and linguistic, not empirical.",
+      "whatChanged": "Amazon released Ergo, a new open-weights AI model described as 'very capable,' as a surprise mid-week drop — an event not covered in the pre-recorded AWS CEO interview, signalling Amazon is now competing at the model layer, not just cloud infrastructure.",
+      "whyItMatters": "If Amazon can credibly compete at both the compute/infrastructure layer and the open-weights model layer simultaneously, it tightens the full-stack lock-in for enterprise AI workloads on AWS, compressing the addressable market for pure-play model providers and reinforcing AWS's commodity-infrastructure cost discipline…",
+      "beneficiaries": [
+        "Amazon Web Services (AWS)"
+      ],
+      "atRisk": [
+        "Pure-play open-weights model providers",
+        "Chinese bureaucracy / CCP-linked enterprises"
+      ],
+      "numbers": [
+        {
+          "metric": "Duration of AWS cloud infrastructure dominance",
+          "value": "20 years",
+          "context": "Used to argue that AWS is structurally equipped to dominate AI compute even if it becomes a commodity, mirroring how it dominated cloud compute"
+        },
+        {
+          "metric": "Sharp Tech discussion time on agentic commerce article",
+          "value": "first hour",
+          "context": "Of this week's Sharp Tech episode dedicated to Ben's agentic commerce article and listener/analyst skepticism"
+        },
+        {
+          "metric": "Years since comparable CCP corruption crackdowns",
+          "value": "50 years ago",
+          "context": "Current CCP purges compared to Mao's reign, contextualising the severity of current anti-corruption campaigns"
+        },
+        {
+          "metric": "Publication year of referenced 'Data and Definitions' article",
+          "value": "2022",
+          "context": "Ben Thompson's earlier Stratechery post on Apple ATT implications, used as a contrast to the 2026 agentic commerce definitional piece"
+        }
+      ],
+      "topics": [
+        "Agentic commerce",
+        "AWS / Amazon AI strategy",
+        "Current agentic commerce metrics",
+        "CCP / Chinese bureaucracy",
+        "Chinese economy",
+        "Amazon Ergo release"
+      ]
+    },
+    {
+      "id": "live-sources-16ubxsa",
+      "podcastId": "sources",
+      "show": "Sources",
+      "title": "Sequoia’s Alfred Lin on the state of AI investing",
+      "date": "2026-12-04T17:58:38.000Z",
+      "url": "https://sources.news/p/sequoia-alfred-lin-ai-investing",
+      "summarised": true,
+      "tone": "positive",
+      "keyPoints": [
+        {
+          "title": "15x market cap growth in 15 years redefines 'legendary'",
+          "detail": "Lin points out that when he joined Sequoia in 2010 the world's largest company was worth $400B (ExxonMobil); today companies reach $6T — a 15x move in fifteen years. By his math, 'legendary' in the next decade means $30T–$60T, making every prior benchmark (unicorn, decacorn, $100B IPO) insufficient."
+        },
+        {
+          "title": "Sequoia restructures to 7 GPs, fewer than 20 people, 1–3 deals each per year",
+          "detail": "Post-'Sequoia of Tomorrow' reset, the firm has 7 general partners and an investment team of under 20, with each partner doing only 1–3 investments annually. Lin frames this as returning to concentrated, high-conviction investing — stopping programs (scouts, ARC) whose original problems no longer exist in a world of…"
+        },
+        {
+          "title": "Sequoia targets $100B gains — DoorDash/Airbnb and SpaceX set the prior bar",
+          "detail": "Lin traces the internal gain benchmarks: when he joined, $100M was big; then billion-dollar gains became notable; Airbnb generated more than $10B for Sequoia and SpaceX generated $20B (the current record, credited to Sean Maguire). Lin now says the firm must 'set sights on $100B gains' to reflect the new scale of…"
+        },
+        {
+          "title": "Open Evidence used by nearly 50% of all physicians",
+          "detail": "Lin cites Open Evidence as a live data point on AI diffusion in professional services, claiming nearly 50% physician adoption — a striking penetration rate for an AI tool in a highly regulated, conservative profession."
+        }
+      ],
+      "synthesis": "Alfred Lin's central thesis is that we are living through accelerating, compounding change where the gap between what AI can do and what humans have deployed it for — the 'diffusion gap' — represents the defining investment opportunity of this era. His evidence is concrete: when he joined Sequoia in 2010, the world's largest company (ExxonMobil) was worth $400B; today companies reach $6T, a 15x move in fifteen years. His forward projection is that 'legendary' in the next decade means $30T–$60T in market cap, implying the next generation of breakout founders must travel a distance no prior generation has faced.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [
+        {
+          "metric": "Largest company market cap when Lin joined Sequoia (2010)",
+          "value": "$400,000,000,000",
+          "context": "ExxonMobil, cited as the world's largest company at the time"
+        },
+        {
+          "metric": "Largest company market cap today",
+          "value": "$6,000,000,000,000",
+          "context": "15x increase from 2010 baseline in roughly fifteen years"
+        },
+        {
+          "metric": "Market cap growth multiple (2010 to present)",
+          "value": "15x in fifteen years",
+          "context": "Used to illustrate the increasing distance founders must travel to build a 'legendary' company"
+        },
+        {
+          "metric": "Projected 'legendary' market cap in next decade",
+          "value": "$30,000,000,000,000 to $60,000,000,000,000",
+          "context": "Starting from $6T base, applying a 5–10x growth assumption over ten years"
+        },
+        {
+          "metric": "ChatGPT four-year anniversary",
+          "value": "Four years",
+          "context": "Approximately the period from ChatGPT launch to the recording date, cited to illustrate speed of AI-driven market growth"
+        }
+      ],
+      "topics": [
+        "AI capabilities",
+        "Sequoia restructuring",
+        "Anthropic",
+        "Kalshi / prediction markets",
+        "US public education",
+        "Simple narratives"
+      ]
+    },
+    {
       "id": "live-stratechery-1xz3wlk",
       "podcastId": "stratechery",
       "show": "Stratechery",
