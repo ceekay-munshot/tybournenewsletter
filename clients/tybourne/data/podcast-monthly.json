@@ -2276,11 +2276,11 @@
     "label": "Dec '26",
     "longLabel": "December 2026",
     "mtd": true,
-    "episodes": 17,
-    "summarised": 17,
+    "episodes": 18,
+    "summarised": 18,
     "shows": [
-      "Stratechery",
       "AI Daily",
+      "Stratechery",
       "In Good Company",
       "Odd Lots",
       "All-In",
@@ -2288,9 +2288,9 @@
       "Sources"
     ],
     "toneCounts": {
+      "positive": 7,
       "mixed": 7,
       "cautious": 3,
-      "positive": 6,
       "neutral": 1
     },
     "weeks": [
@@ -2299,6 +2299,16 @@
         "label": "1–6 Dec",
         "line": "The first week of December was dominated by three converging stories: NVIDIA's congressional hearing collapsing the spy narrative while producing new admissions; Amazon's surprise Ergo launch repositioning AWS at the model layer; and the NSA cryptography advisory generating alarm disproportionate to the narrower actual threat, all set against OpenAI's quietly stalling revenue and ballooning burn rate.",
         "episodes": [
+          {
+            "id": "live-aidaily-pap4gy",
+            "show": "AI Daily",
+            "title": "15 Ways to Do More With AI Right Now",
+            "date": "2026-12-06T14:23:06.000Z",
+            "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/15-Ways-to-Do-More-With-AI-Right-Now-e3tlprq",
+            "summarised": true,
+            "tone": "positive",
+            "line": "The release of Claude Code Projects introduced a true monothread paradigm — a single coordinator agent with persistent sub-threads — which the host presents as the first production implementation of the folder-to-search shift in AI workflow organization, available right now rather than on a roadmap."
+          },
           {
             "id": "live-allin-12uzntx",
             "show": "All-In",
@@ -2475,7 +2485,7 @@
     "topics": [
       {
         "name": "Anthropic",
-        "episodes": 4,
+        "episodes": 5,
         "shows": 3
       },
       {
@@ -2713,5 +2723,5 @@
     "at": "2026-12-05T19:56:55.882Z",
     "ok": true
   },
-  "mtdAt": "2026-12-05T19:56:55.882Z"
+  "mtdAt": "2026-12-06T19:56:17.379Z"
 }
