@@ -3,6 +3,108 @@
   "keepMonths": 3,
   "episodes": [
     {
+      "id": "live-stratechery-1xz3wp5",
+      "podcastId": "stratechery",
+      "show": "Stratechery",
+      "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+      "date": "2026-12-07T11:00:00.000Z",
+      "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+      "summarised": true,
+      "tone": "cautious",
+      "keyPoints": [
+        {
+          "title": "No verified public break of current encryption standards exists",
+          "detail": "The host is explicit that claims of AI or novel math cracking current encryption have not been substantiated in peer-reviewed literature, drawing a sharp line between directional concern and confirmed fact."
+        },
+        {
+          "title": "AI could compress warning time between private and public cryptographic breakthroughs",
+          "detail": "The structurally novel risk identified is not brute-force key cracking but AI accelerating the mathematical research that discovers new algorithms — potentially shortening the gap between a secret breakthrough and global exposure to nearly zero defensive response time."
+        },
+        {
+          "title": "NSA's cryptographic advantage is eroding due to AI democratization",
+          "detail": "The episode argues that AI tools are enabling academic and international researchers to approach the cryptanalytic frontier that the NSA once held exclusively, narrowing the agency's asymmetric information advantage over both adversaries and allies."
+        },
+        {
+          "title": "NSA influence on NIST standards framed as 'nationalization' of internet security",
+          "detail": "The host frames the NSA's historic shaping of standards like NIST curves as a quiet nationalization of cryptographic infrastructure — an exercise of sovereign control over global internet security that is now being contested by open research communities."
+        }
+      ],
+      "synthesis": "The episode's central argument is that AI and cryptography are colliding in ways that could fundamentally destabilize the security infrastructure underlying the internet — but the precise nature of that threat remains genuinely uncertain. The discussion opens with a primer on how modern public-key cryptography works: asymmetric encryption schemes like RSA and elliptic-curve cryptography (ECC) derive their security from mathematical hard problems — integer factorization and the elliptic-curve discrete logarithm problem, respectively — that are computationally infeasible to brute-force with classical hardware. ECC is presented as the more efficient and increasingly dominant standard, achieving equivalent security to RSA with far smaller key sizes.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [],
+      "topics": [
+        "ECC / RSA foundations",
+        "NSA standards influence",
+        "open cryptography research"
+      ]
+    },
+    {
+      "id": "live-oddlots-1ui487f",
+      "podcastId": "oddlots",
+      "show": "Odd Lots",
+      "title": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+      "date": "2026-12-07T09:00:00.000Z",
+      "url": "https://omny.fm/shows/odd-lots/why-everyone-is-sounding-the-alarm-about-post-quantum-cryptography",
+      "summarised": true,
+      "tone": "cautious",
+      "keyPoints": [
+        {
+          "title": "Only 7% of enterprises have deployed quantum-safe cryptography",
+          "detail": "Tracy Alloway cites a DigiCert survey finding that only 7% of enterprises have deployed quantum-safe cryptography at a meaningful scale, illustrating how far behind global infrastructure is despite the threat being known for decades."
+        },
+        {
+          "title": "'Harvest now, decrypt later' — today's encrypted data is already a future liability",
+          "detail": "Alagic confirms adversaries can record today's encrypted traffic, store it indefinitely, and decrypt it retroactively once a quantum computer exists — because the public-key integer used for encryption is embedded in the data stream. This compresses the effective deadline for migration to right now."
+        },
+        {
+          "title": "AI may resolve P vs. NP — Alagic reverses his lifetime prediction",
+          "detail": "Alagic says a year ago he would have predicted P vs. NP would not be resolved in his lifetime; now, given AI's pace, he cannot even guess whether it will be resolved next month. A proof that P≠NP would formally validate the mathematical foundations of public-key cryptography."
+        },
+        {
+          "title": "Quantum computers don't threaten Bitcoin's encryption — they threaten its digital signatures",
+          "detail": "Alagic clarifies that for cryptocurrencies, the critical vulnerability is not encryption (keeping data secret) but digital signatures (verifying transaction authenticity). A quantum computer could forge any Bitcoin transaction signature, including Satoshi Nakamoto's, allowing arbitrary theft."
+        }
+      ],
+      "synthesis": "The episode's central argument is that the quantum computing threat to cryptography is not hypothetical but a live, compressing timeline problem — one the world has known about since the early 1990s yet has barely begun to address. Guest Gorjan Alagic explains that Shor's algorithm, discovered in the early 90s, would allow a sufficiently powerful quantum computer to factor the large integers underpinning RSA and similar public-key systems in trivially short time, breaking the asymmetric cryptography that secures virtually everything online — from banking to digital signatures in cryptocurrency. The proximate trigger for the episode is a DigiCert survey finding only 7% of enterprises have deployed quantum-safe cryptography at meaningful scale, combined with NSA urgency statements and an Anthropic disclosure of AI-identified theoretical weaknesses in encryption math.",
+      "whatChanged": "The NSA issued an urgent call for operators to accelerate adoption of quantum-safe cryptography, Anthropic disclosed its AI identified theoretical weaknesses in widely used encryption math, and only 7% of enterprises have deployed post-quantum cryptography at meaningful scale — compressing the perceived timeline for…",
+      "whyItMatters": "The 'harvest now, decrypt later' dynamic means data encrypted with today's RSA-based systems is already being stockpiled by adversaries; when quantum hardware matures, that historical data becomes retroactively readable, so every day of delay increases the future liability — directly threatening the security of…",
+      "beneficiaries": [
+        "Post-quantum cryptography vendors / cybersecurity firms",
+        "More-centralized cryptocurrencies (vs. Bitcoin)"
+      ],
+      "atRisk": [
+        "Bitcoin (BTC)",
+        "RSA and elliptic-curve public-key infrastructure",
+        "Enterprises slow to migrate (97% of surveyed firms)"
+      ],
+      "numbers": [
+        {
+          "metric": "Bitcoin price at time of recording",
+          "value": "around $50,000",
+          "context": "Recorded December 4th, 1:08 p.m.; Bitcoin selling off amid quantum computing fears"
+        },
+        {
+          "metric": "Enterprises with quantum-safe cryptography deployed at meaningful scale",
+          "value": "only 7%",
+          "context": "DigiCert survey cited by Tracy Alloway; indicates how little of the transition has occurred"
+        },
+        {
+          "metric": "Year NIST began post-quantum cryptography selection process",
+          "value": "2016",
+          "context": "Formal process started after decades of awareness of the quantum threat"
+        }
+      ],
+      "topics": [
+        "Post-quantum transition urgency",
+        "Bitcoin's quantum vulnerability",
+        "Harvest now, decrypt later",
+        "AI in cryptography research",
+        "Quantum computing hardware",
+        "Open cryptographic standards"
+      ]
+    },
+    {
       "id": "live-acquired-1ptlsnn",
       "podcastId": "acquired",
       "show": "Acquired",

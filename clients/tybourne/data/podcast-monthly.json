@@ -2276,11 +2276,11 @@
     "label": "Dec '26",
     "longLabel": "December 2026",
     "mtd": true,
-    "episodes": 20,
-    "summarised": 20,
+    "episodes": 22,
+    "summarised": 22,
     "shows": [
-      "AI Daily",
       "Stratechery",
+      "AI Daily",
       "In Good Company",
       "Odd Lots",
       "Acquired",
@@ -2290,9 +2290,9 @@
       "Sources"
     ],
     "toneCounts": {
+      "cautious": 5,
       "positive": 7,
       "mixed": 7,
-      "cautious": 3,
       "neutral": 1
     },
     "weeks": [
@@ -2497,6 +2497,26 @@
         "label": "7–13 Dec",
         "line": null,
         "episodes": [
+          {
+            "id": "live-stratechery-1xz3wp5",
+            "show": "Stratechery",
+            "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+            "date": "2026-12-07T11:00:00.000Z",
+            "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+            "summarised": true,
+            "tone": "cautious",
+            "line": "No verified public break of current encryption standards exists"
+          },
+          {
+            "id": "live-oddlots-1ui487f",
+            "show": "Odd Lots",
+            "title": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+            "date": "2026-12-07T09:00:00.000Z",
+            "url": "https://omny.fm/shows/odd-lots/why-everyone-is-sounding-the-alarm-about-post-quantum-cryptography",
+            "summarised": true,
+            "tone": "cautious",
+            "line": "The NSA issued an urgent call for operators to accelerate adoption of quantum-safe cryptography, Anthropic disclosed its AI identified theoretical weaknesses in widely used encryption math, and only 7% of enterprises have deployed post-quantum cryptography at meaningful scale — compressing the perceived timeline for…"
+          },
           {
             "id": "live-acquired-1ptlsnn",
             "show": "Acquired",
@@ -2750,5 +2770,5 @@
     "at": "2026-12-05T19:56:55.882Z",
     "ok": true
   },
-  "mtdAt": "2026-12-07T06:31:58.720Z"
+  "mtdAt": "2026-12-08T01:23:57.699Z"
 }
