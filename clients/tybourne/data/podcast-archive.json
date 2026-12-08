@@ -3,6 +3,112 @@
   "keepMonths": 3,
   "episodes": [
     {
+      "id": "live-stratechery-1xz3wqw",
+      "podcastId": "stratechery",
+      "show": "Stratechery",
+      "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+      "date": "2026-12-08T11:00:00.000Z",
+      "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+      "summarised": true,
+      "tone": "mixed",
+      "keyPoints": [
+        {
+          "title": "Nvidia's Mellanox acquisition as an AI infrastructure power move",
+          "detail": "The episode frames Nvidia's acquisition of Mellanox not merely as a corporate deal but as a decisive move to control both compute and networking silicon — the two layers that define AI infrastructure performance. Critics who challenge Nvidia's dominance rarely grapple with how hard this integrated position is to…"
+        },
+        {
+          "title": "Trade-offs are real — and Nvidia critics deny them",
+          "detail": "The episode's central provocation is that Nvidia critics argue for constraining the company's dominance without specifying what performance, integration, or timing costs that would impose. This denial of trade-offs is called out as intellectually dishonest and a recurring failure mode in tech criticism."
+        },
+        {
+          "title": "New York Times acquires Letterboxd",
+          "detail": "The Times purchased Letterboxd, the social film-logging platform, in a move the episode characterizes as genuinely smart — adding a passionate, well-defined community that cannot be organically grown through news content, and extending the Times's subscription bundle into social-community territory."
+        },
+        {
+          "title": "Letterboxd as the Times's community-layer bet",
+          "detail": "Unlike prior Times acquisitions (Wordle, The Athletic, Cooking), Letterboxd is explicitly social — users rate, review, and follow each other around film. The episode suggests this social dimension is the new frontier for the Times's bundle strategy, moving beyond interest verticals into community platforms."
+        }
+      ],
+      "synthesis": "The central argument of this episode is that trade-offs are real — in technology strategy, in geopolitics, and in business acquisitions — and that critics of Nvidia routinely deny this reality. The Nvidia-Mellanox saga serves as the primary case study: Nvidia's acquisition of Mellanox, the networking technology company, was not a neutral corporate event but a strategic move with concrete consequences for who controls the infrastructure of AI compute. The episode argues that those who criticize Nvidia's dominance often do so without acknowledging what trade-offs would be required to constrain it.",
+      "whatChanged": "The New York Times acquired Letterboxd, a social platform for film enthusiasts, adding a community-social layer to its growing bundle of interest-driven subscription products.",
+      "whyItMatters": "The acquisition signals that media bundle strategies increasingly compete on community depth and audience specificity — not just content volume — which raises the bar for rivals trying to match the Times's retention flywheel without similar acquisition firepower.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [],
+      "topics": [
+        "Nvidia's strategy",
+        "Nvidia critics",
+        "NYT–Letterboxd deal",
+        "trade-off denial",
+        "NYT bundle strategy"
+      ]
+    },
+    {
+      "id": "live-aidaily-1u7lpbf",
+      "podcastId": "aidaily",
+      "show": "AI Daily",
+      "title": "AI Reignites the Fight Over Who Controls Encryption",
+      "date": "2026-12-07T19:33:51.000Z",
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Reignites-the-Fight-Over-Who-Controls-Encryption-e3tolsg",
+      "summarised": true,
+      "tone": "cautious",
+      "keyPoints": [
+        {
+          "title": "Gemini 4 Neon hits 100 trillion API tokens 50% faster than any prior Google model",
+          "detail": "Google CEO Sundar Pichai confirmed Neon crossed 100 trillion cumulative API tokens 50% faster than any prior model, with DAUs up over 60% and paid AI Ultra subscriptions more than doubled. Replit's president made it the default model across finance, marketing, and sales, calling it a 'Swiss army knife.'"
+        },
+        {
+          "title": "OpenAI pivots north-star metric from users to 'time-discounted revenue' ahead of IPO",
+          "detail": "Greg Brockman's memo directed staff to abandon proxy metrics like user counts and adopt time-discounted revenue (present value of future revenue/LTV) as the key KPI, after WSJ reported approximately zero revenue growth over two months at a ~$50B annual run rate. The pivot reflects that ~1 billion free users have…"
+        },
+        {
+          "title": "NVIDIA discloses material weaknesses in internal controls, stock drops 7.8%",
+          "detail": "NVIDIA missed its SEC 10-Q filing deadline and disclosed 'material weaknesses' in internal controls — specifically senior management's failure to set an appropriate tone at the top — stemming from the Mega Speed investigation. NVIDIA acknowledged the governance environment was so deficient that a financial misstatement…"
+        },
+        {
+          "title": "Trump personally negotiated 25% revenue share on H200 exports to China with Jensen Huang",
+          "detail": "Jensen's hearing transcript revealed Trump requested a 50% cut from H200 sales to China, Jensen countered with 15%, and they settled at 25%, structured as a fee for export licenses. NVIDIA's General Counsel objected the arrangement was unconstitutional, but the deal was reached anyway."
+        }
+      ],
+      "synthesis": "The central argument of this episode is that AI-accelerated cryptographic research has reignited a decades-old power struggle between governments and the private sector over who controls encryption. OpenAI and Anthropic disclosed — in a rare joint statement — that unreleased models had independently found weaknesses in some of the mathematical foundations of widely-used cryptography. Critically, they clarified this is not a discovery that something unsolvable is now solvable, but that the cost-benefit calculus on brute-force attacks has shifted rapidly. Turing Award winner Shafi Goldwasser reinforced the point: confidence in cryptography must rest on surviving rigorous scrutiny, not on the absence of attacks, and slowing research doesn't make defenders safer if adversaries don't follow suit.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [
+        {
+          "metric": "Gemini 4 Neon cumulative API tokens",
+          "value": "100 trillion (100,000,000,000,000)",
+          "context": "Crossed this threshold 50% faster than any prior Google model, since launch a few weeks prior"
+        },
+        {
+          "metric": "Gemini 4 Neon daily active users growth",
+          "value": "up over 60%",
+          "context": "Anti-gravity daily active users since launching Gemini 4"
+        },
+        {
+          "metric": "Google AI Ultra paid subscriptions growth",
+          "value": "more than doubled",
+          "context": "Since launching Gemini 4"
+        },
+        {
+          "metric": "Replit President's Gemini Ultra subscription cost",
+          "value": "$200 per month",
+          "context": "David Heinemeier Hansson estimated this subscription's value at 'at least a million dollars'"
+        },
+        {
+          "metric": "DHH estimated value of Gemini Ultra sub",
+          "value": "at least a million dollars",
+          "context": "Compared to a million dollars previously paying for four or five programmers for a year"
+        }
+      ],
+      "topics": [
+        "AI & encryption security",
+        "Google Gemini 4 Neon",
+        "NVIDIA governance",
+        "OpenAI business trajectory",
+        "government AI oversight"
+      ]
+    },
+    {
       "id": "live-stratechery-1xz3wp5",
       "podcastId": "stratechery",
       "show": "Stratechery",

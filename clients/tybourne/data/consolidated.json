@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:23:56.872Z",
+  "generatedAt": "2026-12-08T17:45:29.197Z",
   "client": {
     "id": "tybourne",
     "name": "Tybourne Global Holdings",
@@ -2839,24 +2839,24 @@
       "comparison": "QoQ",
       "thisPeriodLabel": "Q4 '26 (QTD)",
       "lastPeriodLabel": "Q3 '26",
-      "thisValue": 2.34,
+      "thisValue": 2.33,
       "lastValue": 2.45,
-      "changePct": -0.0448979591836736,
-      "changeAbs": -0.11000000000000032,
+      "changePct": -0.04897959183673473,
+      "changeAbs": -0.1200000000000001,
       "direction": "down",
-      "asOf": "2026-12-05T00:00:00.000Z",
+      "asOf": "2026-12-06T00:00:00.000Z",
       "isStale": false,
       "breakdown": [
         {
           "label": "DeepSeek",
           "thisValue": 0.235,
-          "lastValue": 0.27876631079478054,
-          "changePct": -0.157,
+          "lastValue": 0.278436018957346,
+          "changePct": -0.156,
           "direction": "down",
           "bigMove": true,
           "prevChangePct": 0.052,
           "prevDirection": "up",
-          "prevValue": 0.26498698744751,
+          "prevValue": 0.26467302182257224,
           "series": [
             {
               "label": "Q3 '26",
@@ -2868,7 +2868,7 @@
             {
               "label": "Q4 '26 (QTD)",
               "value": 0.235,
-              "changePct": -0.157,
+              "changePct": -0.156,
               "changeAbs": null,
               "direction": "down"
             }
@@ -2876,14 +2876,14 @@
         },
         {
           "label": "Google",
-          "thisValue": 0.597,
-          "lastValue": 0.6018145161290323,
+          "thisValue": 0.6,
+          "lastValue": 0.6048387096774194,
           "changePct": -0.008,
           "direction": "down",
           "bigMove": false,
           "prevChangePct": -0.002,
           "prevDirection": "down",
-          "prevValue": 0.6030205572435193,
+          "prevValue": 0.6060508113000194,
           "series": [
             {
               "label": "Q3 '26",
@@ -2894,7 +2894,7 @@
             },
             {
               "label": "Q4 '26 (QTD)",
-              "value": 0.597,
+              "value": 0.6,
               "changePct": -0.008,
               "changeAbs": null,
               "direction": "down"
@@ -2903,14 +2903,14 @@
         },
         {
           "label": "OpenAI",
-          "thisValue": 4.452,
-          "lastValue": 4.447552447552448,
+          "thisValue": 4.43,
+          "lastValue": 4.425574425574426,
           "changePct": 0.001,
           "direction": "up",
           "bigMove": false,
           "prevChangePct": 0,
           "prevDirection": "flat",
-          "prevValue": 4.447552447552448,
+          "prevValue": 4.425574425574426,
           "series": [
             {
               "label": "Q3 '26",
@@ -2921,7 +2921,7 @@
             },
             {
               "label": "Q4 '26 (QTD)",
-              "value": 4.452,
+              "value": 4.43,
               "changePct": 0.001,
               "changeAbs": null,
               "direction": "up"
@@ -2930,14 +2930,14 @@
         },
         {
           "label": "Anthropic",
-          "thisValue": 5.09,
-          "lastValue": 5.09,
+          "thisValue": 5.092,
+          "lastValue": 5.092,
           "changePct": 0,
           "direction": "flat",
           "bigMove": false,
           "prevChangePct": 0,
           "prevDirection": "flat",
-          "prevValue": 5.09,
+          "prevValue": 5.092,
           "series": [
             {
               "label": "Q3 '26",
@@ -2948,7 +2948,7 @@
             },
             {
               "label": "Q4 '26 (QTD)",
-              "value": 5.09,
+              "value": 5.092,
               "changePct": 0,
               "changeAbs": null,
               "direction": "flat"
@@ -2956,11 +2956,11 @@
           ]
         }
       ],
-      "summary": "Quarter-on-quarter input price down 4.5% (output -3.2%); biggest move: DeepSeek -15.7%. List prices are otherwise flat month-to-month.",
+      "summary": "Quarter-on-quarter input price down 4.9% (output -3.2%); biggest move: DeepSeek -15.6%. List prices are otherwise flat month-to-month.",
       "sourceName": "pricepertoken.com / getdeploying.com",
       "sourceUrl": "https://ai-compute-pricing.pages.dev/",
       "dashboardUrl": "https://ai-compute-pricing.pages.dev/",
-      "notes": "Equal-weighted basket of comparable frontier models ($/1M tokens), input price. List prices reset quarterly — month-to-month they are flat. The per-provider breakdown shows the quarterly movers; output-price change is noted in the summary. NOTE: the pricing source reported a degraded fetch this run, so some providers may be missing from the breakdown — it refreshes automatically.",
+      "notes": "Equal-weighted basket of comparable frontier models ($/1M tokens), input price. List prices reset quarterly — month-to-month they are flat. The per-provider breakdown shows the quarterly movers; output-price change is noted in the summary.",
       "status": "ok",
       "views": [
         {
@@ -2997,23 +2997,23 @@
           "available": true,
           "thisPeriodLabel": "Q4 '26 (QTD)",
           "lastPeriodLabel": "Q3 '26",
-          "thisValue": 2.34,
+          "thisValue": 2.33,
           "lastValue": 2.45,
-          "changePct": -0.0448979591836736,
-          "changeAbs": -0.11000000000000032,
+          "changePct": -0.04897959183673473,
+          "changeAbs": -0.1200000000000001,
           "direction": "down",
           "bigMove": false,
           "breakdown": [
             {
               "label": "DeepSeek",
               "thisValue": 0.235,
-              "lastValue": 0.27876631079478054,
-              "changePct": -0.157,
+              "lastValue": 0.278436018957346,
+              "changePct": -0.156,
               "direction": "down",
               "bigMove": true,
               "prevChangePct": 0.052,
               "prevDirection": "up",
-              "prevValue": 0.26498698744751,
+              "prevValue": 0.26467302182257224,
               "series": [
                 {
                   "label": "Q3 '26",
@@ -3025,7 +3025,7 @@
                 {
                   "label": "Q4 '26 (QTD)",
                   "value": 0.235,
-                  "changePct": -0.157,
+                  "changePct": -0.156,
                   "changeAbs": null,
                   "direction": "down"
                 }
@@ -3033,14 +3033,14 @@
             },
             {
               "label": "Google",
-              "thisValue": 0.597,
-              "lastValue": 0.6018145161290323,
+              "thisValue": 0.6,
+              "lastValue": 0.6048387096774194,
               "changePct": -0.008,
               "direction": "down",
               "bigMove": false,
               "prevChangePct": -0.002,
               "prevDirection": "down",
-              "prevValue": 0.6030205572435193,
+              "prevValue": 0.6060508113000194,
               "series": [
                 {
                   "label": "Q3 '26",
@@ -3051,7 +3051,7 @@
                 },
                 {
                   "label": "Q4 '26 (QTD)",
-                  "value": 0.597,
+                  "value": 0.6,
                   "changePct": -0.008,
                   "changeAbs": null,
                   "direction": "down"
@@ -3060,14 +3060,14 @@
             },
             {
               "label": "OpenAI",
-              "thisValue": 4.452,
-              "lastValue": 4.447552447552448,
+              "thisValue": 4.43,
+              "lastValue": 4.425574425574426,
               "changePct": 0.001,
               "direction": "up",
               "bigMove": false,
               "prevChangePct": 0,
               "prevDirection": "flat",
-              "prevValue": 4.447552447552448,
+              "prevValue": 4.425574425574426,
               "series": [
                 {
                   "label": "Q3 '26",
@@ -3078,7 +3078,7 @@
                 },
                 {
                   "label": "Q4 '26 (QTD)",
-                  "value": 4.452,
+                  "value": 4.43,
                   "changePct": 0.001,
                   "changeAbs": null,
                   "direction": "up"
@@ -3087,14 +3087,14 @@
             },
             {
               "label": "Anthropic",
-              "thisValue": 5.09,
-              "lastValue": 5.09,
+              "thisValue": 5.092,
+              "lastValue": 5.092,
               "changePct": 0,
               "direction": "flat",
               "bigMove": false,
               "prevChangePct": 0,
               "prevDirection": "flat",
-              "prevValue": 5.09,
+              "prevValue": 5.092,
               "series": [
                 {
                   "label": "Q3 '26",
@@ -3105,7 +3105,7 @@
                 },
                 {
                   "label": "Q4 '26 (QTD)",
-                  "value": 5.09,
+                  "value": 5.092,
                   "changePct": 0,
                   "changeAbs": null,
                   "direction": "flat"
@@ -3113,7 +3113,7 @@
               ]
             }
           ],
-          "summary": "Quarter-on-quarter input price down 4.5% (output -3.2%); biggest move: DeepSeek -15.7%. List prices are otherwise flat month-to-month.",
+          "summary": "Quarter-on-quarter input price down 4.9% (output -3.2%); biggest move: DeepSeek -15.6%. List prices are otherwise flat month-to-month.",
           "prevLabel": "Q2 '26",
           "prevValue": 2.39,
           "prevChangePct": 0.02510460251046027,
@@ -3129,9 +3129,9 @@
             },
             {
               "label": "Q4 '26 (QTD)",
-              "value": 2.34,
-              "changePct": -0.0448979591836736,
-              "changeAbs": -0.11000000000000032,
+              "value": 2.33,
+              "changePct": -0.04897959183673473,
+              "changeAbs": -0.1200000000000001,
               "direction": "down"
             }
           ]
@@ -3139,7 +3139,12 @@
       ],
       "breakdownNoun": "provider",
       "changeNoun": "Price change",
-      "insights": [],
+      "insights": [
+        {
+          "title": "Biggest price cut — DeepSeek",
+          "body": "-15.6% input · share +15.34pp"
+        }
+      ],
       "prevLabel": "Q2 '26",
       "prevValue": 2.39,
       "prevChangePct": 0.02510460251046027,
@@ -3155,9 +3160,9 @@
         },
         {
           "label": "Q4 '26 (QTD)",
-          "value": 2.34,
-          "changePct": -0.0448979591836736,
-          "changeAbs": -0.11000000000000032,
+          "value": 2.33,
+          "changePct": -0.04897959183673473,
+          "changeAbs": -0.1200000000000001,
           "direction": "down"
         }
       ]
@@ -14164,7 +14169,7 @@
       "changePct": 0.008168389815799391,
       "changeAbs": 19666,
       "direction": "up",
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-06",
       "isStale": false,
       "breakdown": [
         {
@@ -14251,17 +14256,17 @@
           "comparison": "WoW",
           "label": "Week",
           "available": true,
-          "thisPeriodLabel": "wk to 3 Dec",
+          "thisPeriodLabel": "wk to 6 Dec",
           "lastPeriodLabel": "yr earlier",
-          "thisValue": 2498551,
-          "lastValue": 2558121,
-          "changePct": -0.02328667911218536,
+          "thisValue": 2282253,
+          "lastValue": 2389522,
+          "changePct": -0.04489169861567081,
           "direction": "down",
-          "bigMove": false,
-          "prevLabel": "wk to 26 Nov",
-          "prevChangeLabel": "wk to 26 Nov YoY",
+          "bigMove": true,
+          "prevLabel": "wk to 29 Nov",
+          "prevChangeLabel": "wk to 29 Nov YoY",
           "prevValue": null,
-          "prevChangePct": -0.0005452767480176113,
+          "prevChangePct": -0.006390159629075142,
           "prevDirection": "down",
           "breakdown": [
             {
@@ -14337,7 +14342,7 @@
               "prevDirection": "down"
             }
           ],
-          "summary": "US passenger throughput down 2.3% year-on-year (27 Nov – 3 Dec '26 vs the same weekdays a year earlier, 28 Nov – 4 Dec '25), running at 2.50M passengers/day. Globally, industry RPK is down 0.3% YoY — see the regional split."
+          "summary": "US passenger throughput down 4.5% year-on-year (30 Nov – 6 Dec '26 vs the same weekdays a year earlier, 1–7 Dec '25), running at 2.28M passengers/day. Globally, industry RPK is down 0.3% YoY — see the regional split."
         },
         {
           "comparison": "MoM",
@@ -14437,9 +14442,9 @@
           "available": true,
           "thisPeriodLabel": "Q4 '26 QTD",
           "lastPeriodLabel": "Q4 '25 QTD",
-          "thisValue": 2453297,
-          "lastValue": 2472959,
-          "changePct": -0.007950930954172939,
+          "thisValue": 2442550,
+          "lastValue": 2467329,
+          "changePct": -0.0100426698108653,
           "direction": "down",
           "bigMove": false,
           "prevLabel": "Q3 '26",
@@ -14521,7 +14526,7 @@
               "prevDirection": "down"
             }
           ],
-          "summary": "US passenger throughput down 0.8% year-on-year quarter to date (1 Oct – 3 Dec '26 vs the same weekdays a year earlier, 2 Oct – 4 Dec '25), running at 2.45M passengers/day. Globally, industry RPK is down 0.3% YoY — see the regional split."
+          "summary": "US passenger throughput down 1.0% year-on-year quarter to date (1 Oct – 6 Dec '26 vs the same weekdays a year earlier, 2 Oct – 7 Dec '25), running at 2.44M passengers/day. Globally, industry RPK is down 0.3% YoY — see the regional split."
         }
       ],
       "breakdownNoun": "world region",
@@ -14535,7 +14540,7 @@
       "insights": [
         {
           "title": "US demand: current to the latest TSA day",
-          "body": "TSA checkpoint throughput is tracked daily and is current to 3 Dec '26, and the month and quarter views run to that day (MTD / QTD). Raw counts swing with the seasons (summer peak, autumn dip), so this dashboard reads demand year-on-year against the same weekdays a year earlier."
+          "body": "TSA checkpoint throughput is tracked daily and is current to 6 Dec '26, and the month and quarter views run to that day (MTD / QTD). Raw counts swing with the seasons (summer peak, autumn dip), so this dashboard reads demand year-on-year against the same weekdays a year earlier."
         },
         {
           "title": "Global regional demand (IATA RPK, YoY, Oct '26)",
@@ -14550,7 +14555,7 @@
         },
         {
           "title": "On the dates — not frozen, two different clocks",
-          "body": "The headline (US TSA) is current to 3 Dec '26. The regional RPK figures come from IATA, which publishes on a ~2-month lag, so the latest available there is Oct '26. Two different reporting clocks, both showing their newest real data — neither is stale."
+          "body": "The headline (US TSA) is current to 6 Dec '26. The regional RPK figures come from IATA, which publishes on a ~2-month lag, so the latest available there is Oct '26. Two different reporting clocks, both showing their newest real data — neither is stale."
         }
       ],
       "prevLabel": "Oct '26",
@@ -14596,7 +14601,7 @@
       "changePct": 0.7190897186455465,
       "changeAbs": 515778835833407,
       "direction": "up",
-      "asOf": "2026-12-08T01:23:39.628Z",
+      "asOf": "2026-12-08T17:45:08.097Z",
       "isStale": false,
       "breakdown": [
         {
@@ -16292,7 +16297,7 @@
             "Top Gemini model on OpenRouter: Gemini 4 Neon 1118, ranked #10 by tokens.",
             "Consumer app downloads (UBS): Gemini 20.8% — #2 behind ChatGPT 40.6% and ahead of Claude 13.4%."
           ],
-          "asOf": "2026-12-08T01:23:39.690Z"
+          "asOf": "2026-12-08T17:45:08.172Z"
         }
       ],
       "prevLabel": "Sep '26",
@@ -19766,19 +19771,19 @@
       "comparison": "MoM",
       "thisPeriodLabel": "Dec-26 (MTD)",
       "lastPeriodLabel": "Nov-26",
-      "thisValue": 3.7629,
+      "thisValue": 3.7588,
       "lastValue": 3.9365,
-      "changePct": -0.04410008891146957,
-      "changeAbs": -0.17359999999999998,
+      "changePct": -0.0451416232694018,
+      "changeAbs": -0.1777000000000002,
       "direction": "down",
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "isStale": false,
       "breakdown": [
         {
           "label": "H100",
-          "thisValue": 3.7629,
+          "thisValue": 3.7588,
           "lastValue": 3.9365,
-          "changePct": -0.04410008891146957,
+          "changePct": -0.0451416232694018,
           "direction": "down",
           "bigMove": true,
           "prevValue": 3.5949,
@@ -19809,8 +19814,8 @@
             },
             {
               "label": "Dec-26 (MTD)",
-              "value": 3.7629,
-              "changePct": -0.04410008891146957,
+              "value": 3.7588,
+              "changePct": -0.0451416232694018,
               "changeAbs": null,
               "direction": "down"
             }
@@ -19818,9 +19823,9 @@
         },
         {
           "label": "H200",
-          "thisValue": 4.6618,
+          "thisValue": 4.6532,
           "lastValue": 4.9325,
-          "changePct": -0.0548808920425747,
+          "changePct": -0.0566244298023315,
           "direction": "down",
           "bigMove": true,
           "prevValue": 4.7992,
@@ -19851,8 +19856,8 @@
             },
             {
               "label": "Dec-26 (MTD)",
-              "value": 4.6618,
-              "changePct": -0.0548808920425747,
+              "value": 4.6532,
+              "changePct": -0.0566244298023315,
               "changeAbs": null,
               "direction": "down"
             }
@@ -19860,9 +19865,9 @@
         },
         {
           "label": "B200",
-          "thisValue": 8.3557,
+          "thisValue": 8.3503,
           "lastValue": 8.2056,
-          "changePct": 0.018292385687822963,
+          "changePct": 0.017634298527834682,
           "direction": "up",
           "bigMove": false,
           "prevValue": 7.5642,
@@ -19893,8 +19898,8 @@
             },
             {
               "label": "Dec-26 (MTD)",
-              "value": 8.3557,
-              "changePct": 0.018292385687822963,
+              "value": 8.3503,
+              "changePct": 0.017634298527834682,
               "changeAbs": null,
               "direction": "up"
             }
@@ -19944,9 +19949,9 @@
         },
         {
           "label": "A100",
-          "thisValue": 1.9736,
+          "thisValue": 1.9681,
           "lastValue": 1.9497,
-          "changePct": 0.01225829614812537,
+          "changePct": 0.009437349335795236,
           "direction": "up",
           "bigMove": false,
           "prevValue": 1.8231,
@@ -19977,8 +19982,8 @@
             },
             {
               "label": "Dec-26 (MTD)",
-              "value": 1.9736,
-              "changePct": 0.01225829614812537,
+              "value": 1.9681,
+              "changePct": 0.009437349335795236,
               "changeAbs": null,
               "direction": "up"
             }
@@ -20027,7 +20032,7 @@
           ]
         }
       ],
-      "summary": "Month-on-month H100 rental down 4.4% to $3.76/hr; GB200 the standout at +20.4%.",
+      "summary": "Month-on-month H100 rental down 4.5% to $3.76/hr; GB200 the standout at +20.4%.",
       "sourceName": "getdeploying.com",
       "sourceUrl": "https://ai-compute-pricing.pages.dev/",
       "dashboardUrl": "https://ai-compute-pricing.pages.dev/",
@@ -20054,18 +20059,18 @@
           "available": true,
           "thisPeriodLabel": "Dec-26 (MTD)",
           "lastPeriodLabel": "Nov-26",
-          "thisValue": 3.7629,
+          "thisValue": 3.7588,
           "lastValue": 3.9365,
-          "changePct": -0.04410008891146957,
-          "changeAbs": -0.17359999999999998,
+          "changePct": -0.0451416232694018,
+          "changeAbs": -0.1777000000000002,
           "direction": "down",
           "bigMove": true,
           "breakdown": [
             {
               "label": "H100",
-              "thisValue": 3.7629,
+              "thisValue": 3.7588,
               "lastValue": 3.9365,
-              "changePct": -0.04410008891146957,
+              "changePct": -0.0451416232694018,
               "direction": "down",
               "bigMove": true,
               "prevValue": 3.5949,
@@ -20096,8 +20101,8 @@
                 },
                 {
                   "label": "Dec-26 (MTD)",
-                  "value": 3.7629,
-                  "changePct": -0.04410008891146957,
+                  "value": 3.7588,
+                  "changePct": -0.0451416232694018,
                   "changeAbs": null,
                   "direction": "down"
                 }
@@ -20105,9 +20110,9 @@
             },
             {
               "label": "H200",
-              "thisValue": 4.6618,
+              "thisValue": 4.6532,
               "lastValue": 4.9325,
-              "changePct": -0.0548808920425747,
+              "changePct": -0.0566244298023315,
               "direction": "down",
               "bigMove": true,
               "prevValue": 4.7992,
@@ -20138,8 +20143,8 @@
                 },
                 {
                   "label": "Dec-26 (MTD)",
-                  "value": 4.6618,
-                  "changePct": -0.0548808920425747,
+                  "value": 4.6532,
+                  "changePct": -0.0566244298023315,
                   "changeAbs": null,
                   "direction": "down"
                 }
@@ -20147,9 +20152,9 @@
             },
             {
               "label": "B200",
-              "thisValue": 8.3557,
+              "thisValue": 8.3503,
               "lastValue": 8.2056,
-              "changePct": 0.018292385687822963,
+              "changePct": 0.017634298527834682,
               "direction": "up",
               "bigMove": false,
               "prevValue": 7.5642,
@@ -20180,8 +20185,8 @@
                 },
                 {
                   "label": "Dec-26 (MTD)",
-                  "value": 8.3557,
-                  "changePct": 0.018292385687822963,
+                  "value": 8.3503,
+                  "changePct": 0.017634298527834682,
                   "changeAbs": null,
                   "direction": "up"
                 }
@@ -20231,9 +20236,9 @@
             },
             {
               "label": "A100",
-              "thisValue": 1.9736,
+              "thisValue": 1.9681,
               "lastValue": 1.9497,
-              "changePct": 0.01225829614812537,
+              "changePct": 0.009437349335795236,
               "direction": "up",
               "bigMove": false,
               "prevValue": 1.8231,
@@ -20264,8 +20269,8 @@
                 },
                 {
                   "label": "Dec-26 (MTD)",
-                  "value": 1.9736,
-                  "changePct": 0.01225829614812537,
+                  "value": 1.9681,
+                  "changePct": 0.009437349335795236,
                   "changeAbs": null,
                   "direction": "up"
                 }
@@ -20314,7 +20319,7 @@
               ]
             }
           ],
-          "summary": "Month-on-month H100 rental down 4.4% to $3.76/hr; GB200 the standout at +20.4%.",
+          "summary": "Month-on-month H100 rental down 4.5% to $3.76/hr; GB200 the standout at +20.4%.",
           "prevLabel": "Oct-26",
           "prevValue": 3.5949,
           "prevChangePct": 0.09502350552171135,
@@ -20344,9 +20349,9 @@
             },
             {
               "label": "Dec-26 (MTD)",
-              "value": 3.7629,
-              "changePct": -0.04410008891146957,
-              "changeAbs": -0.17359999999999998,
+              "value": 3.7588,
+              "changePct": -0.0451416232694018,
+              "changeAbs": -0.1777000000000002,
               "direction": "down"
             }
           ]
@@ -20357,18 +20362,18 @@
           "available": true,
           "thisPeriodLabel": "Q4 '26 (QTD)",
           "lastPeriodLabel": "Q3 '26",
-          "thisValue": 3.7629,
+          "thisValue": 3.7624,
           "lastValue": 3.3073,
-          "changePct": 0.1377558733710277,
-          "changeAbs": 0.4556,
+          "changePct": 0.13760469264959327,
+          "changeAbs": 0.45509999999999984,
           "direction": "up",
           "bigMove": true,
           "breakdown": [
             {
               "label": "H100",
-              "thisValue": 3.7629,
+              "thisValue": 3.7624,
               "lastValue": 3.3073,
-              "changePct": 0.1377558733710277,
+              "changePct": 0.13760469264959327,
               "direction": "up",
               "bigMove": true,
               "prevValue": 2.9802,
@@ -20392,8 +20397,8 @@
                 },
                 {
                   "label": "Q4 '26 (QTD)",
-                  "value": 3.7629,
-                  "changePct": 0.1377558733710277,
+                  "value": 3.7624,
+                  "changePct": 0.13760469264959327,
                   "changeAbs": null,
                   "direction": "up"
                 }
@@ -20401,9 +20406,9 @@
             },
             {
               "label": "H200",
-              "thisValue": 4.8439,
+              "thisValue": 4.8402,
               "lastValue": 4.3361,
-              "changePct": 0.11710984525264628,
+              "changePct": 0.11625654389889536,
               "direction": "up",
               "bigMove": true,
               "prevValue": 3.7738,
@@ -20427,8 +20432,8 @@
                 },
                 {
                   "label": "Q4 '26 (QTD)",
-                  "value": 4.8439,
-                  "changePct": 0.11710984525264628,
+                  "value": 4.8402,
+                  "changePct": 0.11625654389889536,
                   "changeAbs": null,
                   "direction": "up"
                 }
@@ -20436,9 +20441,9 @@
             },
             {
               "label": "B200",
-              "thisValue": 7.9286,
+              "thisValue": 7.9342,
               "lastValue": 6.3989,
-              "changePct": 0.23905671287252497,
+              "changePct": 0.2399318632890027,
               "direction": "up",
               "bigMove": true,
               "prevValue": 5.7373,
@@ -20462,8 +20467,8 @@
                 },
                 {
                   "label": "Q4 '26 (QTD)",
-                  "value": 7.9286,
-                  "changePct": 0.23905671287252497,
+                  "value": 7.9342,
+                  "changePct": 0.2399318632890027,
                   "changeAbs": null,
                   "direction": "up"
                 }
@@ -20471,9 +20476,9 @@
             },
             {
               "label": "GB200",
-              "thisValue": 13.756,
+              "thisValue": 13.7562,
               "lastValue": 16.9936,
-              "changePct": -0.19051878354203938,
+              "changePct": -0.19050701440542325,
               "direction": "down",
               "bigMove": true,
               "prevValue": 16.6392,
@@ -20497,8 +20502,8 @@
                 },
                 {
                   "label": "Q4 '26 (QTD)",
-                  "value": 13.756,
-                  "changePct": -0.19051878354203938,
+                  "value": 13.7562,
+                  "changePct": -0.19050701440542325,
                   "changeAbs": null,
                   "direction": "down"
                 }
@@ -20506,9 +20511,9 @@
             },
             {
               "label": "A100",
-              "thisValue": 1.8945,
+              "thisValue": 1.895,
               "lastValue": 1.7896,
-              "changePct": 0.05861645060348681,
+              "changePct": 0.058895842646401395,
               "direction": "up",
               "bigMove": true,
               "prevValue": 1.7997,
@@ -20532,8 +20537,8 @@
                 },
                 {
                   "label": "Q4 '26 (QTD)",
-                  "value": 1.8945,
-                  "changePct": 0.05861645060348681,
+                  "value": 1.895,
+                  "changePct": 0.058895842646401395,
                   "changeAbs": null,
                   "direction": "up"
                 }
@@ -20541,9 +20546,9 @@
             },
             {
               "label": "L40S",
-              "thisValue": 1.6095,
+              "thisValue": 1.6101,
               "lastValue": 1.5182,
-              "changePct": 0.06013700434725328,
+              "changePct": 0.06053220919509952,
               "direction": "up",
               "bigMove": true,
               "prevValue": 1.5627,
@@ -20567,15 +20572,15 @@
                 },
                 {
                   "label": "Q4 '26 (QTD)",
-                  "value": 1.6095,
-                  "changePct": 0.06013700434725328,
+                  "value": 1.6101,
+                  "changePct": 0.06053220919509952,
                   "changeAbs": null,
                   "direction": "up"
                 }
               ]
             }
           ],
-          "summary": "Quarter-on-quarter H100 rental up 13.8% to $3.76/hr; B200 the standout at +23.9%.",
+          "summary": "Quarter-on-quarter H100 rental up 13.8% to $3.76/hr; B200 the standout at +24.0%.",
           "prevLabel": "Q2 '26",
           "prevValue": 2.9802,
           "prevChangePct": 0.109757734380243,
@@ -20598,9 +20603,9 @@
             },
             {
               "label": "Q4 '26 (QTD)",
-              "value": 3.7629,
-              "changePct": 0.1377558733710277,
-              "changeAbs": 0.4556,
+              "value": 3.7624,
+              "changePct": 0.13760469264959327,
+              "changeAbs": 0.45509999999999984,
               "direction": "up"
             }
           ]
@@ -20637,9 +20642,9 @@
         },
         {
           "label": "Dec-26 (MTD)",
-          "value": 3.7629,
-          "changePct": -0.04410008891146957,
-          "changeAbs": -0.17359999999999998,
+          "value": 3.7588,
+          "changePct": -0.0451416232694018,
+          "changeAbs": -0.1777000000000002,
           "direction": "down"
         }
       ]
@@ -20658,7 +20663,7 @@
       "changePct": null,
       "changeAbs": 41,
       "direction": "flat",
-      "asOf": "2026-12-07T11:00:00.000Z",
+      "asOf": "2026-12-08T11:00:00.000Z",
       "isStale": false,
       "breakdown": [
         {
@@ -20669,14 +20674,14 @@
           "direction": "flat"
         },
         {
-          "label": "Odd Lots",
+          "label": "AI Daily",
           "thisValue": 4,
           "lastValue": null,
           "changePct": null,
           "direction": "flat"
         },
         {
-          "label": "AI Daily",
+          "label": "Odd Lots",
           "thisValue": 4,
           "lastValue": null,
           "changePct": null,
@@ -20733,6 +20738,8 @@
         }
       ],
       "highlights": [
+        "Nvidia's Mellanox acquisition as an AI infrastructure power move",
+        "Gemini 4 Neon hits 100 trillion API tokens 50% faster than any prior Google model",
         "No verified public break of current encryption standards exists",
         "Only 7% of enterprises have deployed quantum-safe cryptography",
         "The modular system creates three simultaneous compounding advantages",
@@ -20740,17 +20747,17 @@
         "Honeypot narrative fully collapsed — WSJ: 'No evidence China orchestrated Jensen's affair'",
         "Cognition raises $3B at $78B valuation with revenue nearly doubling in one quarter",
         "Ben's 'agentic commerce' definitions critique",
-        "15x market cap growth in 15 years redefines 'legendary'",
-        "Sharp Tech launches video format",
-        "Games are the second most motivating human invention — after religion"
+        "15x market cap growth in 15 years redefines 'legendary'"
       ],
-      "tone": "Tone across 43 episodes — 15 positive, 12 mixed, 8 cautious, 1 neutral",
-      "thisTone": "15 positive, 12 mixed, 8 cautious, 1 neutral",
+      "tone": "Tone across 43 episodes — 15 positive, 11 mixed, 9 cautious, 1 neutral",
+      "thisTone": "15 positive, 11 mixed, 9 cautious, 1 neutral",
       "prevHighlights": [
         "Home Depot outperforms Apple since IPO with 25% compounding returns"
       ],
       "prevTone": "1 mixed",
       "newHighlights": [
+        "Nvidia's Mellanox acquisition as an AI infrastructure power move",
+        "Gemini 4 Neon hits 100 trillion API tokens 50% faster than any prior Google model",
         "No verified public break of current encryption standards exists",
         "Only 7% of enterprises have deployed quantum-safe cryptography",
         "The modular system creates three simultaneous compounding advantages",
@@ -20758,11 +20765,9 @@
         "Honeypot narrative fully collapsed — WSJ: 'No evidence China orchestrated Jensen's affair'",
         "Cognition raises $3B at $78B valuation with revenue nearly doubling in one quarter",
         "Ben's 'agentic commerce' definitions critique",
-        "15x market cap growth in 15 years redefines 'legendary'",
-        "Sharp Tech launches video format",
-        "Games are the second most motivating human invention — after religion"
+        "15x market cap growth in 15 years redefines 'legendary'"
       ],
-      "summary": "Q4 '26 (QTD): 43 investor-podcast episodes across 10 shows. The recurring threads — No verified public break of current encryption standards exists; Only 7% of enterprises have deployed quantum-safe cryptography; The modular system creates three simultaneous compounding advantages; Editing AI output IS the job, not a distraction from it. Sentiment ran 15 positive, 12 mixed, 8 cautious, 1 neutral. Last quarter (Q3 '26) ran 2 episodes (1 mixed), centred on Home Depot outperforms Apple since IPO with 25% compounding returns. New to the conversation this quarter: No verified public break of current encryption standards exists; Only 7% of enterprises have deployed quantum-safe cryptography; The modular system creates three simultaneous compounding advantages.",
+      "summary": "Q4 '26 (QTD): 43 investor-podcast episodes across 10 shows. The recurring threads — Nvidia's Mellanox acquisition as an AI infrastructure power move; Gemini 4 Neon hits 100 trillion API tokens 50% faster than any prior Google model; No verified public break of current encryption standards exists; Only 7% of enterprises have deployed quantum-safe cryptography. Sentiment ran 15 positive, 11 mixed, 9 cautious, 1 neutral. Last quarter (Q3 '26) ran 2 episodes (1 mixed), centred on Home Depot outperforms Apple since IPO with 25% compounding returns. New to the conversation this quarter: Nvidia's Mellanox acquisition as an AI infrastructure power move; Gemini 4 Neon hits 100 trillion API tokens 50% faster than any prior Google model; No verified public break of current encryption standards exists.",
       "sourceName": "Investor podcasts",
       "sourceUrl": "https://podcast-afg.pages.dev/",
       "dashboardUrl": "https://podcast-afg.pages.dev/",
