@@ -3,6 +3,271 @@
   "keepMonths": 3,
   "episodes": [
     {
+      "id": "live-stratechery-1xz3wr4",
+      "podcastId": "stratechery",
+      "show": "Stratechery",
+      "title": "iOS and AI, The App Inversion, AI Abstraction",
+      "date": "2026-12-09T11:00:00.000Z",
+      "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+      "summarised": true,
+      "tone": "cautious",
+      "keyPoints": [
+        {
+          "title": "Apple's software position is 'more dire than anyone understands'",
+          "detail": "Thompson states flatly that Apple's software position is more dire than anyone — including Apple itself — understands. This is a stronger claim than Gurman's, moving from 'iOS needs updating' to 'Apple may not grasp the existential nature of this structural shift'."
+        },
+        {
+          "title": "The App Inversion: AI becomes the orchestrator, apps become the called",
+          "detail": "Thompson introduces the 'App Inversion' concept: the traditional model has humans opening apps and apps calling APIs, but in the AI-native model an AI agent orchestrates across apps on the user's behalf. This inverts the entire value architecture that iOS was built on."
+        },
+        {
+          "title": "AI abstraction commoditizes the app layer",
+          "detail": "When an AI fulfills user requests without exposing which underlying app or service is used, the brand equity, discoverability, and switching costs that apps have accumulated are eroded. This is the mechanism by which the App Store's economic logic breaks down."
+        },
+        {
+          "title": "iOS sandboxing actively resists agent-driven workflows",
+          "detail": "Thompson argues that iOS's strict sandboxing and permission model — designed for security in a human-navigated, app-centric world — structurally resist the kind of cross-app, fluid orchestration that AI agents require. The architecture is not incidentally misaligned; it is designed against it."
+        }
+      ],
+      "synthesis": "The central argument is that iOS, as a platform architecture, is fundamentally misaligned with the AI era — not merely in need of a feature update, but structurally obsolete. Ben Thompson builds on Mark Gurman's claim that iOS needs rethinking, pushing further to argue that Apple's software position is more dire than understood even internally. The core tension is that the entire iOS paradigm — apps as discrete, sandboxed silos that users navigate manually — was designed for a world where humans do the orchestrating. AI agents invert that model: the AI becomes the orchestrator, and apps become the called services. Apple's architecture, with its strict sandboxing and permission model, actively resists exactly that kind of cross-app, agent-driven workflow.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [],
+      "topics": [
+        "Apple software position",
+        "iOS architecture",
+        "Apple Intelligence",
+        "AI agent computing",
+        "App Store model"
+      ]
+    },
+    {
+      "id": "live-oddlots-1q9gbtk",
+      "podcastId": "oddlots",
+      "show": "Odd Lots",
+      "title": "The 'Humongous' Ramifications of the Jensen Huang Hearings in DC",
+      "date": "2026-12-09T09:00:00.000Z",
+      "url": "https://omny.fm/shows/odd-lots/the-humongous-ramifications-of-the-jensen-hearings-in-dc",
+      "summarised": true,
+      "tone": "cautious",
+      "keyPoints": [
+        {
+          "title": "No Republican defenders on the dais for Jensen",
+          "detail": "Sherman said the most striking thing about the hearing was that Jensen Huang had 'none' — not one person on the previously friendly Senate Banking Committee willing to defend him. Every typical high-profile witness has one or two pocket allies; Jensen had zero."
+        },
+        {
+          "title": "Historic Democratic majority: 260 House seats, 56 Senate seats",
+          "detail": "Sherman called it 'one of the most historic congressional elections ever.' Jeffries can lose 42 votes and still pass any bill — a mandate Sherman said is 'unlike anything we've seen in modern times,' rendering Republicans irrelevant to the governing calculus starting January 3rd."
+        },
+        {
+          "title": "NVIDIA securities law exposure: internal controls unreliable, SEC filing missed",
+          "detail": "Tracy flagged that NVIDIA has said its internal control statements 'can no longer be relied upon' and has missed its SEC filing deadline, creating a separate securities law dimension that Elizabeth Warren's incoming Senate Banking chairmanship can weaponize by framing pension fund losses as harm to ordinary Americans."
+        },
+        {
+          "title": "Sherman floats Trump dealing with Democrats as 'not absurd'",
+          "detail": "Sherman argued there is a 'non-zero chance' Trump cuts deals with Democrats — healthcare, infrastructure, social safety net — given he has more in common with Jeffries and Schumer than with Thune or Johnson, and that the former 'naive' idea of calling it 'Trump Care' so he'll sign it is now something 'savvy people'…"
+        }
+      ],
+      "synthesis": "The central argument of this episode is that the Jensen Huang/NVIDIA Senate hearing marks a genuine inflection point in U.S. political power — not just a media spectacle — because it crystallized the confluence of a historic Democratic midterm landslide (House: 260 seats, Senate: 56 seats), a weakened Trump with ~30% approval, and bipartisan China hawkishness that left NVIDIA without a single defender on the dais. Jake Sherman of Punchbowl News frames this as 'humongous' precisely because the company's army of lawyers and lobbyists could not get senators to pass them questions in advance, and Jensen still answered 'I do not recall' roughly 140 times on entirely foreseeable questions about chip sales to adversaries.",
+      "whatChanged": "Democrats won a historic midterm landslide — 260 House seats and 56 Senate seats — stripping Trump of his congressional majority and enabling an aggressive investigation and oversight agenda, with the NVIDIA/Jensen Huang hearing serving as the opening salvo and multiple follow-on hearings (Howard Lutnick Dec. 17, board…",
+      "whyItMatters": "NVIDIA faces a multi-year congressional investigation gauntlet spanning national security, securities fraud (unreliable internal controls, missed SEC filing), and export controls — creating a sustained 'tape bomb' risk for NVDA shareholders; simultaneously, the March 2027 government funding cliff sets up a high-stakes…",
+      "beneficiaries": [
+        "Elizabeth Warren (incoming Senate Banking Committee chair)",
+        "Hakeem Jeffries (incoming House Speaker)",
+        "Democratic Party broadly"
+      ],
+      "atRisk": [
+        "NVIDIA (NVDA)",
+        "JD Vance",
+        "Howard Lutnick (Commerce Secretary)",
+        "Companies that donated to Trump's 'ballroom'",
+        "Trump tariff policy"
+      ],
+      "numbers": [
+        {
+          "metric": "House Democratic seats won in midterms",
+          "value": "260 seats",
+          "context": "Described as one of the most historic congressional elections ever; gives Speaker Jeffries ability to lose 42 votes and still pass legislation"
+        },
+        {
+          "metric": "Senate Democratic seats won in midterms",
+          "value": "56 seats",
+          "context": "Paired with 260 House seats as evidence of historic Democratic landslide"
+        },
+        {
+          "metric": "Votes Hakeem Jeffries can lose and still pass legislation",
+          "value": "42 votes",
+          "context": "Result of 260-seat House Democratic majority"
+        },
+        {
+          "metric": "Trump approval rating",
+          "value": "30%",
+          "context": "Cited by Sherman as context for weakened Republican leverage and JD Vance's 2028 presidential prospects"
+        },
+        {
+          "metric": "Times Jensen Huang said 'I do not recall' or equivalent",
+          "value": "approximately 140 times",
+          "context": "During the Senate Banking Committee public hearing on entirely foreseeable questions about chip sales to adversaries"
+        }
+      ],
+      "topics": [
+        "NVIDIA / Jensen Huang",
+        "Democratic majority",
+        "Trump / Republican Party",
+        "Government shutdown risk"
+      ]
+    },
+    {
+      "id": "live-diaryofaceo-1u1m8j",
+      "podcastId": "diaryofaceo",
+      "show": "diaryofaceo",
+      "title": "Tyson Fury vs Anthony Joshua: Face to Face Before the Fight",
+      "date": "2026-12-09T08:00:00.000Z",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M99JBM1E2X2PFQE0N3AGA7KX.mp3",
+      "summarised": true,
+      "tone": "positive",
+      "keyPoints": [
+        {
+          "title": "Fury warns Joshua: parking trauma will explode like a champagne bottle",
+          "detail": "Drawing directly on his own post-Klitschko meltdown, Fury tells Joshua that bottling up grief and trauma — Joshua's stated approach during camp — is 'like shaking a bottle of champagne for ages and then taking the wrapper off: sooner or later it goes boom.' He urges Joshua to deal with trauma rather than letting it…"
+        },
+        {
+          "title": "Post-Klitschko void: 'I would have traded my life to beat him'",
+          "detail": "Fury says that before the Klitschko fight he was so obsessed he would have accepted dying the next day in exchange for the win. After achieving the goal he had nothing left, triggering his breakdown. He now explicitly divides his career into pre- and post-Klitschko, saying everything since has been 'about the biggest…"
+        },
+        {
+          "title": "Fury on his knees asking God to bring him back to boxing",
+          "detail": "At 28 stone, drunk, on drugs and directionless, Fury got on his knees and prayed for forgiveness and for God to bring him back to boxing. He says when he stood up he felt 'the weight of the world lift off his shoulders' and went for a run the next day. He frames George Foreman's autobiography as the trigger that made…"
+        },
+        {
+          "title": "Turki Al-Sheikh confirms promotion lost money to keep fight in Britain — and plans 2-3 more fights with each man",
+          "detail": "Al-Sheikh, calling in by phone while managing a memory condition, states that the promotion took financial losses to stage the fight in Britain rather than a more profitable location. He frames this as a duty to British fans over profit. He also reveals plans for 'at least two or three fights with each one of them'…"
+        }
+      ],
+      "synthesis": "The central argument of this episode is that Tyson Fury and Anthony Joshua, despite radically different origins and temperaments, have been forged by strikingly parallel psychological forces — anxiety, trauma, identity pressure, and the void left by achieved ambitions. Fury, a Gypsy kid born at one pound who was essentially 'crowned' a boxer at birth, describes a bipolar-like cycle of extreme highs and lows that he only understood after a 2017 mental breakdown, while Joshua ('Femi'), a shy Nigerian-British teenager who didn't put on gloves until 18, drifted into boxing from the edge of a custodial sentence and built himself from scratch in three years to an Olympic gold. The host frames this as a classic hero's journey, and both men — reluctantly but genuinely — accept the label.",
+      "whatChanged": "After more than a decade of fan demand and failed negotiations, Turki Al-Sheikh confirmed he personally absorbed financial losses to keep the Fury–Joshua fight in Britain — with the fight now days away and both men publicly committed to a knockout — making this the first time the bout is imminent and irreversible.",
+      "whyItMatters": "Al-Sheikh's statement that he plans 'at least two or three more fights with each one of them' regardless of Friday's result signals a multi-fight Saudi-backed promotional structure around both fighters, meaning the commercial and broadcast (Netflix) upside extends well beyond a single event.",
+      "beneficiaries": [
+        "Turki Al-Sheikh / Saudi sports promotion",
+        "Netflix",
+        "Ben Davidson (trainer)"
+      ],
+      "atRisk": [
+        "Anthony Joshua",
+        "Tyson Fury"
+      ],
+      "numbers": [
+        {
+          "metric": "Tyson Fury's birth weight",
+          "value": "one pound",
+          "context": "Born approximately 7-8 weeks premature; father still predicted he would become heavyweight champion"
+        },
+        {
+          "metric": "Fury's age at first amateur sparring with Joshua",
+          "value": "21 years old",
+          "context": "Joshua was approximately 20; encounter was at Finchley Boxing Club roughly 16 years before this podcast"
+        },
+        {
+          "metric": "Years since fans first called for Joshua–Fury fight",
+          "value": "more than a decade / almost 15 years",
+          "context": "Turki Al-Sheikh credited with finally making it happen"
+        },
+        {
+          "metric": "Joshua's age at which he first put on gloves",
+          "value": "18",
+          "context": "Contrasted with Fury who was oriented toward boxing from birth"
+        },
+        {
+          "metric": "Time from Joshua entering a gym to amateur/Olympic success",
+          "value": "three years",
+          "context": "Described by Bartlett and confirmed by Joshua as 'a very quick turnaround'"
+        }
+      ],
+      "topics": [
+        "Fury–Joshua fight",
+        "Fury's mental health journey",
+        "Joshua's identity and legacy",
+        "Parking trauma / unprocessed grief",
+        "Gypsy / traveller discrimination"
+      ]
+    },
+    {
+      "id": "live-ingoodcompany-175hcd2",
+      "podcastId": "ingoodcompany",
+      "show": "In Good Company",
+      "title": "EIB President: Funding Europe’s Future in Tech, Energy and Defence",
+      "date": "2026-12-09T04:00:00.000Z",
+      "url": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/eib-president-funding-europes-future-in-tech-energy-and-defe",
+      "summarised": true,
+      "tone": "positive",
+      "keyPoints": [
+        {
+          "title": "EIB's 15x leverage multiplier claim",
+          "detail": "Calviño states that every euro the EIB deploys mobilises €15 in total public and private investment inside the EU, citing this as the institution's core value proposition in the context of the Draghi €800 billion annual investment gap."
+        },
+        {
+          "title": "European Tech Champions Initiative: 15 unicorns in 3 years",
+          "detail": "The ETCI first fund seeded 15 mega-funds (each ≥€1B AUM) and financed 15 European unicorns in barely three years; the second fund is now fundraising with nine private investors already confirmed and aims to be bigger and more impactful."
+        },
+        {
+          "title": "First small modular nuclear reactor financing signed in Finland",
+          "detail": "The EIB signed its first ever agreement to finance a small modular nuclear reactor, located in Finland — a significant policy signal about the bank's evolving climate taxonomy and openness to nuclear."
+        },
+        {
+          "title": "EIB defence share hits 5% with explicit growth forecast",
+          "detail": "Calviño discloses that security and defence already represents 5% of EIB EU-facing activities, and explicitly anticipates this share will continue to grow as Europe needs to assure citizens that borders are safe."
+        }
+      ],
+      "synthesis": "The EIB, as the EU's financing arm, is quietly becoming one of the most consequential actors in Europe's industrial and strategic renewal. Nadia Calviño outlines a mandate that now spans tech scale-up capital, clean energy infrastructure, defence mobility, and Ukrainian reconstruction — a breadth that reflects how the EU has reframed economic, climate, and security policy as a single integrated challenge. The bank's core leverage proposition — every euro mobilises €15 in public and private investment — is the mechanism that makes it relevant to the Draghi agenda of €800 billion in additional annual investment, even though the EIB itself cannot fill that gap alone.",
+      "whatChanged": "The EIB has formally entered the defence financing space — now at 5% of EU-facing activities — and compressed its time-to-market for strategic categories including defence and venture capital to six months, signalling an institutional shift from purely civilian infrastructure toward hard-security and deep-tech…",
+      "whyItMatters": "A AAA-rated public lender deploying patient, low-cost capital into European defence SMEs, drone manufacturers, quantum systems, and space launch companies creates a funding layer that partially de-risks the sector for private co-investors, potentially lowering the cost of capital and accelerating consolidation across…",
+      "beneficiaries": [
+        "European deep-tech startups (e.g. Mistral, Aleph Alpha, ISAR Aerospace)",
+        "European institutional investors (pension funds, insurers, asset managers)",
+        "European defence SMEs",
+        "Ukraine (government and local authorities)"
+      ],
+      "atRisk": [
+        "European startups without ETCI access",
+        "European fossil fuel dependency"
+      ],
+      "numbers": [
+        {
+          "metric": "EIB financing share inside the EU",
+          "value": "90%",
+          "context": "Of total EIB financing; remaining 10% goes to global projects"
+        },
+        {
+          "metric": "EIB investment leverage ratio",
+          "value": "€15 in public and private investment per €1 of EIB…",
+          "context": "Inside the European Union, using EU budget or national guarantees"
+        },
+        {
+          "metric": "Draghi report annual investment gap",
+          "value": "€800 billion",
+          "context": "Extra investments per year Europe needs according to Draghi's expert report"
+        },
+        {
+          "metric": "ETCI time since launch",
+          "value": "Three years",
+          "context": "European Tech Champions Initiative, launched approximately three years before the interview"
+        },
+        {
+          "metric": "ETCI mega-funds seeded",
+          "value": "15",
+          "context": "Investment funds with at least €1 billion AUM, nurtured by the first ETCI fund"
+        }
+      ],
+      "topics": [
+        "European Tech Champions Initiative",
+        "European climate/energy transition",
+        "EU regulation",
+        "Europe's tech funding gap vs. US",
+        "EIB defence financing expansion",
+        "Multilateral global institutions"
+      ]
+    },
+    {
       "id": "live-aidaily-46wn3o",
       "podcastId": "aidaily",
       "show": "AI Daily",
@@ -275,6 +540,74 @@
         "Quantum computing hardware",
         "Open cryptographic standards"
       ]
+    },
+    {
+      "id": "live-diaryofaceo-1i198q6",
+      "podcastId": "diaryofaceo",
+      "show": "diaryofaceo",
+      "title": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Love Life! | Dr Tina Seelig",
+      "date": "2026-12-07T06:00:00.000Z",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M7SAGPTR0DJK5916F3AQRGZT.mp3",
+      "summarised": true,
+      "keyPoints": [
+        {
+          "title": "99% of people Steven gives his email to never follow up",
+          "detail": "Steven reveals that over four years of giving out his personal email address at speaking events worldwide — explicitly showing people it's his real inbox — 99% of people who pitched him an idea never email him. He calls it 'gold coins left on the table' and says it's the clearest real-world proof that follow-through is…"
+        },
+        {
+          "title": "Story-of-life exercise: telling the same life three different ways changes everything",
+          "detail": "Seelig asks students to tell their full life story three times: once from the lens of victimhood, once highlighting all advantages and lucky breaks, once focusing on humor. The exercise demonstrates that the story is a choice, not a fact — and that the story you habitually prefer often reflects a hidden benefit you are…"
+        },
+        {
+          "title": "Invisible PR: a Costa Rica trip behavior 15 years later determined a job outcome",
+          "detail": "Seelig recounts being on a Stanford alumni trip to Costa Rica where she apparently helped stressed staff handle a chaotic situation. Fifteen years later, the person leading that trip was on the committee evaluating Seelig for her current job, and told her afterward that bad behavior on that trip would have cost her the…"
+        },
+        {
+          "title": "Thank you note to a professor, read at his funeral 40 years after the original moment",
+          "detail": "Seelig wrote a thank you note 20 years after a college professor wrote 'Tina, you think like a scientist' on her paper — a comment she credits with launching her scientific identity. She heard nothing back. Twenty years after that, she received an email from the professor's granddaughter saying he had died at 95 and…"
+        }
+      ],
+      "synthesis": "The central argument of this episode is that luck is a set of habits, not a random force — and Dr. Tina Seelig's 26 years of teaching at Stanford yield a concrete, actionable architecture for engineering better outcomes. The key conceptual move is distinguishing fortune (things that happen to you, like a pandemic or where you're born) from luck (how you respond, what you do every day). The implication is uncomfortable but empowering: most people conflate the two, credit fortune for their successes, and abdicate agency over the luck side of the equation.",
+      "whatChanged": "Dr. Seelig presents a fully articulated, 10-step operational framework for luck-creation drawn from 26 years of Stanford teaching — the core claim being that luck is a replicable set of habits (following through, asking well, building relationships, reframing problems, showing appreciation) rather than a random or…",
+      "whyItMatters": "If luck is genuinely habit-driven and compound (like investing), the highest-ROI personal and organizational actions are the small, cheap, widely-neglected ones — thank you notes, follow-through on contacts, maintaining decade-long relationships — meaning the opportunity gap is not in resources or intelligence but in…",
+      "beneficiaries": [
+        "Individuals with high resilience and low fear of failure",
+        "Relationship-builders and consistent follow-through practitioners",
+        "Reframers and 'framestormers'"
+      ],
+      "atRisk": [
+        "People who conflate fortune and luck",
+        "Individuals with an identity built around victimhood or being 'stuck'",
+        "Businesses that define themselves too narrowly by their current product"
+      ],
+      "numbers": [
+        {
+          "metric": "Years Seelig has been teaching creativity, innovation, and entrepreneurship at Stanford",
+          "value": "26 years",
+          "context": "The basis for her practical framework on luck, distinct from purely academic research"
+        },
+        {
+          "metric": "Percentage of people who gave Steven their business pitch and received his personal email who never followed up",
+          "value": "99%",
+          "context": "Steven's personal observation over approximately 4 years of giving out his direct email address at speaking events worldwide"
+        },
+        {
+          "metric": "Years Steven has had his current email address (the one he gives out)",
+          "value": "4 years",
+          "context": "Approximate period over which the 99% non-follow-through observation was made"
+        },
+        {
+          "metric": "Number of vehicles gifted to veterans by Progressive's 'Keys to Progress' initiative",
+          "value": "more than 1,200 vehicles",
+          "context": "Since 2013, mentioned in sponsor segment"
+        },
+        {
+          "metric": "Number of lab results from a single Function Health blood draw",
+          "value": "over 160 lab results",
+          "context": "Function Health product offering, mentioned in sponsor segment"
+        }
+      ],
+      "topics": []
     },
     {
       "id": "live-acquired-1ptlsnn",
@@ -816,6 +1149,75 @@
       ]
     },
     {
+      "id": "live-diaryofaceo-1b9m365",
+      "podcastId": "diaryofaceo",
+      "show": "diaryofaceo",
+      "title": "Most Replayed Moment: Emma Grede - My Hidden Advantage As A Self-Made Founder",
+      "date": "2026-12-04T06:00:00.000Z",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M8YG2PP1DQSWETJ5HTGBDAZA.mp3",
+      "summarised": true,
+      "tone": "positive",
+      "keyPoints": [
+        {
+          "title": "Co-parenting her sisters from childhood",
+          "detail": "Grede describes getting up as a child to iron three school shirts and pack three lunches before walking her sisters to school, then often returning home rather than attending herself — effectively acting as a second parent while her mother worked."
+        },
+        {
+          "title": "Anger management at 18 as a turning point",
+          "detail": "Grede started community anger management therapy at 18-19, prompted by a boyfriend. She says the revelation was connecting her own behaviour to its impact on relationships — 'I hadn't connected how my behaviour might be impacting a lot of my relationships' — and she describes it as an 'insane moment of connection' that…"
+        },
+        {
+          "title": "Rejecting the 'blamey culture' she grew up in",
+          "detail": "Grede describes her upbringing as saturated with external attribution — the government's fault, someone else's fault — and says adopting radical self-responsibility was the most important value shift of her life, in direct opposition to what she observed around her as a child."
+        },
+        {
+          "title": "Being loved as a business capacity multiplier",
+          "detail": "Grede argues that feeling deeply loved by Jens, her sisters, her mother, and her children has expanded her capacity — for risk, learning, and giving — more than any professional achievement. At 42, she says she has more capacity than ever, and attributes it entirely to the security of being loved."
+        }
+      ],
+      "synthesis": "Emma Grede's story is a case study in environment as advantage: growing up as the eldest of four daughters raised by a single mother in East London, she was functionally co-parenting by primary school age — ironing three school shirts, packing three lunches, and managing household logistics while her mother worked. Rather than framing this as deprivation, Grede explicitly credits it with building the hyper-responsible, maternal, empathetic leadership instincts that animate her as a founder. The absence of play, she notes, is a real cost — 'the idea of just playing isn't part of who I am' — but she trades that against the early emotional intelligence and self-sufficiency she gained.",
+      "whatChanged": "This is an evergreen clip, not a news-driven episode; its central claim is that early adversity combined with a strong support network — not despite poverty but through the resilience it forced — is a reproducible founder advantage, exemplified by Emma Grede's trajectory from single-parent East London household to…",
+      "whyItMatters": "For investors evaluating founder quality, Grede's framework suggests that hyper-responsibility instilled in childhood, deliberate therapeutic work on emotional regulation, and a genuinely supportive domestic partnership are durable, underappreciated inputs to founder resilience — factors that survive funding cycles and…",
+      "beneficiaries": [
+        "Progressive (Open the House initiative)"
+      ],
+      "atRisk": [],
+      "numbers": [
+        {
+          "metric": "Progressive Open the House initiative commitment",
+          "value": "more than $16 million",
+          "context": "Since 2024, committed toward helping families purchase, retain, and build legacy through home ownership"
+        },
+        {
+          "metric": "Progressive years in operation",
+          "value": "nearly 90 years",
+          "context": "Cited as context for Progressive's long-standing community support"
+        },
+        {
+          "metric": "Emma Grede's current age",
+          "value": "42",
+          "context": "Self-stated at time of recording; she contrasts her current capacity with her energy in her 20s"
+        },
+        {
+          "metric": "Emma Grede's birth year",
+          "value": "1982",
+          "context": "She states 'I was born in 82' while discussing the early 1990s British fashion era"
+        },
+        {
+          "metric": "Age Emma started anger management therapy",
+          "value": "18 or 19",
+          "context": "Prompted by a boyfriend's encouragement; attended a community anger management course"
+        }
+      ],
+      "topics": [
+        "East London upbringing",
+        "therapy and self-work",
+        "absent father",
+        "partner support in ambition",
+        "blamey culture of her upbringing"
+      ]
+    },
+    {
       "id": "live-ingoodcompany-mghovh",
       "podcastId": "ingoodcompany",
       "show": "In Good Company",
@@ -1196,6 +1598,86 @@
         "Physical-world bottlenecks",
         "Abundance / permitting reform",
         "Resonance / human-scale spaces"
+      ]
+    },
+    {
+      "id": "live-diaryofaceo-3957nu",
+      "podcastId": "diaryofaceo",
+      "show": "diaryofaceo",
+      "title": "The Savings Expert: The AI Financial Meltdown Is Coming! | Michael Cembalest",
+      "date": "2026-12-03T06:00:00.000Z",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M87H5QX3WK0M1TQ5RXJB5502.mp3",
+      "summarised": true,
+      "tone": "cautious",
+      "keyPoints": [
+        {
+          "title": "AI capex now a third of all U.S. GDP growth contributions",
+          "detail": "Three to four years ago, tech capital spending was 3–4% of GDP contributions and barely discussed. It now accounts for a third of all contributions to GDP growth and has surpassed the 1999 dot-com peak as a percentage of GDP. Cembalest calls this the largest capital spending boom since the 1880s railroad era — the only…"
+        },
+        {
+          "title": "Hyperscalers flip from self-financing to borrowing — a 38-year first",
+          "detail": "Cembalest says he has never in 38 years seen the most profitable companies in corporate history go from financing everything with internally generated cash flow to suddenly using other people's money at the same or faster pace. Free cash flow for Google, Microsoft, Amazon, and Meta has gone negative, meaning they are…"
+        },
+        {
+          "title": "By 2030–2031, all U.S. federal revenue consumed by entitlements and debt interest",
+          "detail": "Cembalest's most alarming fiscal chart: by 2030 or 2031, every dollar of U.S. federal tax revenue will be needed just to pay entitlements (Medicare, Medicaid, Social Security) and interest on the debt, leaving zero for discretionary spending. Entitlement spending has grown to 3.5 times non-defense discretionary…"
+        },
+        {
+          "title": "Token consumption dominated by VC-funded startups, not going-concern corporates",
+          "detail": "The impressive-looking AI usage charts are driven primarily by venture-capital-funded private companies still spending LP capital raised upfront — not Fortune 500 companies spending money they have earned. Cembalest uses the analogy of evaluating a podcast's success while most of the apparent revenue is still the…"
+        }
+      ],
+      "synthesis": "Michael Cembalest's central argument is that the AI capital spending boom has entered a structurally dangerous new phase: for the first two to three years, hyperscalers (Google, Microsoft, Amazon, Meta) financed their entire AI buildout from internally generated cash flow. Now, for the first time in Cembalest's 38-year career, those same companies — the most profitable in corporate history — have flipped to financing with other people's money, borrowing in debt markets and doing structured credit. This matters because debt markets historically breed opacity (off-balance-sheet structures, hidden risks), and rising credit spreads for these companies are already pushing up the cost of capital economy-wide, crowding out other sectors and even the U.S. Treasury itself. The only historical analogue in scale is the 1880s railroad boom, which ended in the two longest recessions in U.S. history.",
+      "whatChanged": "Hyperscalers (Google, Microsoft, Amazon, Meta) have flipped from funding their entire AI buildout from internally generated cash flow to borrowing in debt markets — their free cash flow has gone negative — marking the first time in Cembalest's 38-year career that the most profitable companies in corporate history have…",
+      "whyItMatters": "When the largest companies in the market shift from self-financing to using other people's money, they import the opacity and incentive distortions of debt markets (off-balance-sheet structures, hidden risks), crowd out capital for other sectors and the U.S. Treasury, and create a feedback loop where rising credit…",
+      "beneficiaries": [
+        "GE Vernova",
+        "Bloom Energy",
+        "Defense / aerospace / shipping / agriculture stocks (SRI basket)",
+        "Healthcare stocks (large-cap pharma, biotech, medical devices)",
+        "U.S. dollar"
+      ],
+      "atRisk": [
+        "NVIDIA (NVDA)",
+        "Neocloud companies",
+        "OpenAI / Anthropic (closed-weight frontier models)",
+        "Online sports betting platforms (FanDuel, DraftKings, Kalshi, Polymarket)",
+        "Europe (equities broadly)"
+      ],
+      "numbers": [
+        {
+          "metric": "Tech capital spending as share of GDP contributions (current)",
+          "value": "a third of all contributions to GDP growth",
+          "context": "Over the last three to four quarters; previously ~3–4% and not discussed"
+        },
+        {
+          "metric": "Tech capital spending vs. 1999 dot-com peak",
+          "value": "surpassed the 1999 peak as a percentage of GDP",
+          "context": "Current AI capex boom has exceeded the dot-com era on this metric"
+        },
+        {
+          "metric": "S&P 500 correction through the Friday before recording",
+          "value": "12%",
+          "context": "Measured peak to trough at time of conversation"
+        },
+        {
+          "metric": "Semiconductor stocks correction",
+          "value": "down 40%",
+          "context": "From recent highs at time of conversation"
+        },
+        {
+          "metric": "Neocloud stocks correction",
+          "value": "down 70%",
+          "context": "From recent highs; neoclouds are companies buying GPUs and building data centres"
+        }
+      ],
+      "topics": [
+        "AI capital spending boom",
+        "U.S. fiscal trajectory",
+        "Europe equities",
+        "Security & resilience investing",
+        "Healthcare stocks",
+        "U.S. dollar"
       ]
     },
     {

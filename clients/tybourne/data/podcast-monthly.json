@@ -2276,11 +2276,12 @@
     "label": "Dec '26",
     "longLabel": "December 2026",
     "mtd": true,
-    "episodes": 25,
-    "summarised": 25,
+    "episodes": 32,
+    "summarised": 32,
     "shows": [
-      "AI Daily",
       "Stratechery",
+      "AI Daily",
+      "diaryofaceo",
       "In Good Company",
       "Odd Lots",
       "Acquired",
@@ -2290,9 +2291,9 @@
       "Sources"
     ],
     "toneCounts": {
+      "cautious": 9,
+      "positive": 10,
       "mixed": 9,
-      "cautious": 6,
-      "positive": 7,
       "neutral": 1
     },
     "weeks": [
@@ -2381,6 +2382,16 @@
             "line": "Games are the second most motivating human invention — after religion"
           },
           {
+            "id": "live-diaryofaceo-1b9m365",
+            "show": "diaryofaceo",
+            "title": "Most Replayed Moment: Emma Grede - My Hidden Advantage As A Self-Made Founder",
+            "date": "2026-12-04T06:00:00.000Z",
+            "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M8YG2PP1DQSWETJ5HTGBDAZA.mp3",
+            "summarised": true,
+            "tone": "positive",
+            "line": "This is an evergreen clip, not a news-driven episode; its central claim is that early adversity combined with a strong support network — not despite poverty but through the resilience it forced — is a reproducible founder advantage, exemplified by Emma Grede's trajectory from single-parent East London household to…"
+          },
+          {
             "id": "live-ingoodcompany-mghovh",
             "show": "In Good Company",
             "title": "Friday Wrap-Up: The Art of Asking Better Questions and the Best Books of the Year",
@@ -2441,6 +2452,16 @@
             "line": "AI solves Riemann hypothesis — Klein's father happy he retired"
           },
           {
+            "id": "live-diaryofaceo-3957nu",
+            "show": "diaryofaceo",
+            "title": "The Savings Expert: The AI Financial Meltdown Is Coming! | Michael Cembalest",
+            "date": "2026-12-03T06:00:00.000Z",
+            "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M87H5QX3WK0M1TQ5RXJB5502.mp3",
+            "summarised": true,
+            "tone": "cautious",
+            "line": "Hyperscalers (Google, Microsoft, Amazon, Meta) have flipped from funding their entire AI buildout from internally generated cash flow to borrowing in debt markets — their free cash flow has gone negative — marking the first time in Cembalest's 38-year career that the most profitable companies in corporate history have…"
+          },
+          {
             "id": "live-aidaily-ffw2jj",
             "show": "AI Daily",
             "title": "Bezos Is Back With America’s Best Open AI Model",
@@ -2498,6 +2519,46 @@
         "line": null,
         "episodes": [
           {
+            "id": "live-stratechery-1xz3wr4",
+            "show": "Stratechery",
+            "title": "iOS and AI, The App Inversion, AI Abstraction",
+            "date": "2026-12-09T11:00:00.000Z",
+            "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+            "summarised": true,
+            "tone": "cautious",
+            "line": "Apple's software position is 'more dire than anyone understands'"
+          },
+          {
+            "id": "live-oddlots-1q9gbtk",
+            "show": "Odd Lots",
+            "title": "The 'Humongous' Ramifications of the Jensen Huang Hearings in DC",
+            "date": "2026-12-09T09:00:00.000Z",
+            "url": "https://omny.fm/shows/odd-lots/the-humongous-ramifications-of-the-jensen-hearings-in-dc",
+            "summarised": true,
+            "tone": "cautious",
+            "line": "Democrats won a historic midterm landslide — 260 House seats and 56 Senate seats — stripping Trump of his congressional majority and enabling an aggressive investigation and oversight agenda, with the NVIDIA/Jensen Huang hearing serving as the opening salvo and multiple follow-on hearings (Howard Lutnick Dec. 17, board…"
+          },
+          {
+            "id": "live-diaryofaceo-1u1m8j",
+            "show": "diaryofaceo",
+            "title": "Tyson Fury vs Anthony Joshua: Face to Face Before the Fight",
+            "date": "2026-12-09T08:00:00.000Z",
+            "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M99JBM1E2X2PFQE0N3AGA7KX.mp3",
+            "summarised": true,
+            "tone": "positive",
+            "line": "After more than a decade of fan demand and failed negotiations, Turki Al-Sheikh confirmed he personally absorbed financial losses to keep the Fury–Joshua fight in Britain — with the fight now days away and both men publicly committed to a knockout — making this the first time the bout is imminent and irreversible."
+          },
+          {
+            "id": "live-ingoodcompany-175hcd2",
+            "show": "In Good Company",
+            "title": "EIB President: Funding Europe’s Future in Tech, Energy and Defence",
+            "date": "2026-12-09T04:00:00.000Z",
+            "url": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/eib-president-funding-europes-future-in-tech-energy-and-defe",
+            "summarised": true,
+            "tone": "positive",
+            "line": "The EIB has formally entered the defence financing space — now at 5% of EU-facing activities — and compressed its time-to-market for strategic categories including defence and venture capital to six months, signalling an institutional shift from purely civilian infrastructure toward hard-security and deep-tech…"
+          },
+          {
             "id": "live-aidaily-46wn3o",
             "show": "AI Daily",
             "title": "Apparently Anthropic Just Solved Math",
@@ -2548,6 +2609,15 @@
             "line": "The NSA issued an urgent call for operators to accelerate adoption of quantum-safe cryptography, Anthropic disclosed its AI identified theoretical weaknesses in widely used encryption math, and only 7% of enterprises have deployed post-quantum cryptography at meaningful scale — compressing the perceived timeline for…"
           },
           {
+            "id": "live-diaryofaceo-1i198q6",
+            "show": "diaryofaceo",
+            "title": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Love Life! | Dr Tina Seelig",
+            "date": "2026-12-07T06:00:00.000Z",
+            "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M7SAGPTR0DJK5916F3AQRGZT.mp3",
+            "summarised": true,
+            "line": "Dr. Seelig presents a fully articulated, 10-step operational framework for luck-creation drawn from 26 years of Stanford teaching — the core claim being that luck is a replicable set of habits (following through, asking well, building relationships, reframing problems, showing appreciation) rather than a random or…"
+          },
+          {
             "id": "live-acquired-1ptlsnn",
             "show": "Acquired",
             "title": "LEGO",
@@ -2567,6 +2637,11 @@
       },
       {
         "name": "AWS",
+        "episodes": 2,
+        "shows": 2
+      },
+      {
+        "name": "NVIDIA",
         "episodes": 2,
         "shows": 2
       },
@@ -2800,5 +2875,5 @@
     "at": "2026-12-05T19:56:55.882Z",
     "ok": true
   },
-  "mtdAt": "2026-12-09T03:19:30.998Z"
+  "mtdAt": "2026-12-09T12:50:18.964Z"
 }
