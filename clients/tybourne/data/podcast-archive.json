@@ -3,6 +3,185 @@
   "keepMonths": 3,
   "episodes": [
     {
+      "id": "live-stratechery-1xz3xdw",
+      "podcastId": "stratechery",
+      "show": "Stratechery",
+      "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
+      "date": "2026-12-10T11:00:00.000Z",
+      "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
+      "summarised": true,
+      "tone": "cautious",
+      "keyPoints": [
+        {
+          "title": "Apple's risk aversion as a structural AI liability",
+          "detail": "Gurman argues Apple's deep cultural risk aversion — not a temporary strategy — makes it ill-equipped for the pre-revenue, high-stakes bets that agentic AI demands, putting it behind Google and Microsoft who have already reorganized around agents."
+        },
+        {
+          "title": "The App Store as a conceptual straitjacket",
+          "detail": "The episode surfaces the argument that Apple's app-centric model is both a revenue engine and an obstacle: if AI agents complete tasks without users opening apps, the per-app interaction model — and the App Store commission structure — erodes fundamentally."
+        },
+        {
+          "title": "John Ternus's outsized importance to Apple's AI future",
+          "detail": "Gurman singles out John Ternus, Apple's hardware engineering chief, as having an unusually large job ahead because the AI roadmap and hardware roadmap must converge — without compelling hardware, Apple Intelligence has no meaningful delivery vehicle."
+        },
+        {
+          "title": "Services revenue as a perverse AI incentive",
+          "detail": "Thompson and Gurman probe whether Apple's dependency on App Store and Services revenue creates a perverse incentive to slow-walk agentic AI, since agents by design reduce the direct app interactions that generate commissions."
+        }
+      ],
+      "synthesis": "The central argument of this episode is that Apple's deeply ingrained risk aversion is a structural liability as the tech industry shifts toward agentic AI — a paradigm where AI agents act autonomously on behalf of users across apps and services. Mark Gurman, Bloomberg's preeminent Apple reporter, argues that Apple's organizational culture, shaped by decades of hardware-first thinking and a walled-garden app ecosystem, makes it slow to place the kind of bold, pre-revenue bets that agentic AI demands. Where Google and Microsoft have reorganized entire product lines around AI agents, Apple has iterated cautiously on Siri and Apple Intelligence without fundamentally reimagining the user interface.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [],
+      "topics": [
+        "Apple's AI strategy",
+        "App Store model",
+        "John Ternus / Apple hardware",
+        "Mark Gurman's Apple coverage",
+        "Agentic AI shift"
+      ]
+    },
+    {
+      "id": "live-oddlots-6v5ki",
+      "podcastId": "oddlots",
+      "show": "Odd Lots",
+      "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+      "date": "2026-12-10T09:00:00.000Z",
+      "url": "https://omny.fm/shows/odd-lots/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation",
+      "summarised": true,
+      "tone": "mixed",
+      "keyPoints": [
+        {
+          "title": "Core PCE at 3.3% vs. core CPI at 2.2% — a historically rare anomaly",
+          "detail": "Wong states the gap between core PCE (~3.3%) and core CPI (~2.2%) has appeared only 3–4% of the time since 1958 and is almost entirely explained by the computer software line item — specifically SD cards and blank storage drives — which PCE weights at 1.2% but CPI weights at essentially zero."
+        },
+        {
+          "title": "PCE implicitly assumes average household spends ~$1,900 on SD cards",
+          "detail": "Wong argues that PCE's 1.2% weight on computer software — driven by SD card and blank storage drive prices — implies the average US household is spending roughly $1,900 on these items, which she characterizes as an absurd measurement artifact rather than genuine consumer price pressure."
+        },
+        {
+          "title": "Fed policy mistake warning: hike on SD card inflation, regret it in six years",
+          "detail": "Wong explicitly warns: 'Imagine if the Fed does decide to hike three more times next year and pop the AI bubble. You could go back and then six years later, BLS introduces an update… it will be a missed opportunity to say the least.' This is a pointed allegation that current Fed tightening could be a durable policy…"
+        },
+        {
+          "title": "Tariff inflation is 'done' — the new shock is diesel freight",
+          "detail": "Wong states definitively that tariff pass-through peaked in October of the prior year and is finished, corroborated by earnings transcripts and Fed research papers. The new price pressure in tools, hardware, major appliances, and food is coming from diesel freight costs, not tariffs — a distinction she says is being…"
+        }
+      ],
+      "synthesis": "The Bloomberg Price Project (BPP), Bloomberg Economics' real-time inflation tracker, was born out of a client's concern — relayed directly to Michael Bloomberg — that the US could lose trust in official federal statistics. Anna Wong, Chief U.S. Economist at Bloomberg Economics, describes an 18-month effort to build a parallel CPI using over 100 data sources, covering 87% of the BLS basket with roughly 1,000 published line items versus BLS's ~200. The project's distinguishing feature is its commitment to measurement over nowcasting: unlike Truflation or PriceStats, BPP deliberately avoids overfitting to official data, publishing its own readings even when they diverge from BLS — a philosophical choice that makes it simultaneously more intellectually honest and commercially riskier.",
+      "whatChanged": "Bloomberg Economics launched the Bloomberg Price Project (BPP) — a real-time, 1,000-item CPI tracker using 100+ alternative data sources — and its November reading shows a dramatic dip to 3.96% year-over-year (from 4.7% in October), with a trimmed-mean measure at 2.0% vs. the Cleveland Fed's 2.9%, directly challenging…",
+      "whyItMatters": "If the core PCE–CPI gap (3.3% vs. 2.2%) is largely a measurement artifact from SD card weighting rather than genuine price pressure, the Fed may be tightening into a statistical mirage — meaning any additional hikes would risk a policy mistake that only becomes legible years later when BLS updates its methodology.",
+      "beneficiaries": [
+        "Bloomberg Terminal subscribers",
+        "Hedge funds tracking CPI surprises",
+        "Dovish Fed policy advocates"
+      ],
+      "atRisk": [
+        "Fed credibility / FOMC hawks",
+        "BLS official statistics trust"
+      ],
+      "numbers": [
+        {
+          "metric": "BPP CPI basket coverage",
+          "value": "87%",
+          "context": "Share of existing CPI basket currently covered by Bloomberg Price Project; remaining 13% expected to be filled in next six months"
+        },
+        {
+          "metric": "BPP published line items",
+          "value": "~1,000",
+          "context": "Versus BLS's roughly 200 published item strata"
+        },
+        {
+          "metric": "BLS staff maintaining CPI",
+          "value": "2,000 people",
+          "context": "Scale of BLS operation cited to illustrate difficulty of replicating it"
+        },
+        {
+          "metric": "BPP project duration",
+          "value": "18 months",
+          "context": "Length of time Bloomberg Price Project has been running at time of episode"
+        },
+        {
+          "metric": "Data sources used by BPP",
+          "value": "over 100 sources",
+          "context": "Total number of data sources underpinning the Bloomberg Price Project"
+        }
+      ],
+      "topics": [
+        "Bloomberg Price Project",
+        "BLS / official CPI methodology",
+        "Core PCE as Fed gauge",
+        "Tariff inflation narrative",
+        "AI in official inflation indices"
+      ]
+    },
+    {
+      "id": "live-aidaily-bqj3x7",
+      "podcastId": "aidaily",
+      "show": "AI Daily",
+      "title": "The Quiet Nationalization of AI",
+      "date": "2026-12-10T01:06:17.000Z",
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Quiet-Nationalization-of-AI-e3ttt7a",
+      "summarised": true,
+      "tone": "cautious",
+      "keyPoints": [
+        {
+          "title": "Anthropic bans Claude from conducting cryptographic research",
+          "detail": "Anthropic updated its user policies to prevent Claude (Fable, Mythos, Opus) from conducting 'research aimed at finding new ways to break widely used cryptography,' including attacks on standard algorithms and their post-quantum replacements — a move some interpret as confirmation that the internal vulnerability…"
+        },
+        {
+          "title": "ECC vulnerability confirmed as real and classically exploitable",
+          "detail": "The New York Times confirmed the weakness in elliptic curve cryptography discovered by Anthropic (October) and independently replicated by OpenAI (November) is 'neither theoretical, nor would it require quantum computers to mount an attack' — meaning it can be exploited with classical compute, not just future quantum…"
+        },
+        {
+          "title": "NSA instructs all three major labs to silo cryptography research",
+          "detail": "The NSA reached out to OpenAI, Anthropic, and Google and asked them to restrict any further cryptographic work to a small dedicated team that coordinates closely with the agency — a request all three labs complied with, as confirmed by the New York Times."
+        },
+        {
+          "title": "CIA breaks long-standing prohibition to share top-secret intelligence with AI labs",
+          "detail": "The Washington Post reported the CIA is sharing top-secret intelligence on China's AI work with OpenAI, Anthropic, Google, Meta, and SpaceX — a significant departure from a long-standing policy against intelligence agencies providing foreign trade secrets to domestic firms for competitive advantage."
+        }
+      ],
+      "synthesis": "The episode's central argument is that the relationship between the U.S. government and frontier AI labs has crossed a threshold from advisory to operational — a quiet quasi-nationalization playing out behind closed doors. The trigger is a genuinely alarming discovery: Anthropic found a weakness in elliptic curve cryptography (ECC) in October, OpenAI independently replicated the finding in November, and both disclosed it to the NSA. The significance is not purely theoretical — the New York Times confirmed it is 'neither theoretical, nor would it require quantum computers to mount an attack,' meaning the vulnerability is real and potentially exploitable with classical compute, though likely makes ECC weaker rather than trivially breakable.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [
+        {
+          "metric": "Muse Ember 1.1 cost reduction vs Ember 1.0",
+          "value": "40%",
+          "context": "Cost per benchmark task dropped from 14 cents to 8 cents"
+        },
+        {
+          "metric": "Muse Ember 1.1 Artificial Analysis Intelligence Index score",
+          "value": "41",
+          "context": "A 6-point jump vs original Ember; 4 points ahead of Haiku 5.5"
+        },
+        {
+          "metric": "Muse Ember 1.1 cost per benchmark task",
+          "value": "8 cents per task",
+          "context": "vs 14 cents for original Ember"
+        },
+        {
+          "metric": "GPT-6 Luna relative cost vs Ember 1.1",
+          "value": "roughly twice as expensive",
+          "context": "Per-task cost comparison on AA benchmark"
+        },
+        {
+          "metric": "Haiku 5.5 relative cost vs Ember 1.1",
+          "value": "5 times the cost",
+          "context": "Per-task cost comparison on AA benchmark"
+        }
+      ],
+      "topics": [
+        "government-AI lab relationship",
+        "ECC vulnerability",
+        "Anthropic cryptography policy",
+        "Google Nano Banana 3",
+        "Meta Muse Ember 1.1",
+        "chip export enforcement"
+      ]
+    },
+    {
       "id": "live-stratechery-1xz3wr4",
       "podcastId": "stratechery",
       "show": "Stratechery",
@@ -121,7 +300,7 @@
       "id": "live-diaryofaceo-1u1m8j",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "16 Years In The Making: The Fight That Nearly Didn't Happen | Tyson Fury & Anthony Joshua",
+      "title": "Tyson Fury vs Anthony Joshua: Face to Face Before the Fight",
       "date": "2026-12-09T08:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M99JBM1E2X2PFQE0N3AGA7KX.mp3",
       "summarised": true,
@@ -545,7 +724,7 @@
       "id": "live-diaryofaceo-1i198q6",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Can You Actually Control Your Luck? The Neuroscientist Who Says Yes | Dr. Tina Seelig",
+      "title": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Love Life! | Dr Tina Seelig",
       "date": "2026-12-07T06:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M7SAGPTR0DJK5916F3AQRGZT.mp3",
       "summarised": true,
@@ -2021,6 +2200,71 @@
       ]
     },
     {
+      "id": "live-stratechery-1uydeqr",
+      "podcastId": "stratechery",
+      "show": "Stratechery",
+      "title": "The Individual Exception",
+      "date": "2026-11-30T16:00:23.000Z",
+      "url": "https://www.youtube.com/watch?v=xfYTZX8HNPc",
+      "summarised": true,
+      "tone": "positive",
+      "keyPoints": [
+        {
+          "title": "Thompson builds a full multi-platform studio management system solo",
+          "detail": "Since a single Thursday, Thompson personally built a Sharp Studio service app controlling all studio cameras, lights, and mixer, accessible via Windows, iPhone, web app, and Elgato Stream Deck — work he says would have taken teams weeks or months just a few years ago."
+        },
+        {
+          "title": "The 'best screen-sharing client ever made' — by one person",
+          "detail": "Thompson built a full iOS app for accessing Mac, Linux, and Windows machines via screen sharing, terminals, and KVM switches, and states he 'honestly thinks it's the best screen sharing client ever made' — a bold quality claim for a solo AI-assisted build he already uses daily."
+        },
+        {
+          "title": "GE's $1.03T real market cap with 340,000 employees in 1999",
+          "detail": "By the 1990s, GE achieved a trillion-dollar real market cap with roughly half AT&T's 1960s headcount, illustrating that the revenue-per-employee ratio has been rising for decades — a trend Thompson argues AI will now radically accelerate."
+        },
+        {
+          "title": "The 'deflationary employee' framing across six decades",
+          "detail": "Thompson presents an inflation-adjusted decade-by-decade table from the 1950s through the 2000s showing that the most valuable company of each era generated more real revenue and market cap with proportionally fewer employees, culminating in ExxonMobil's $749.5B real revenue in 2008."
+        }
+      ],
+      "synthesis": "Ben Thompson's central argument is that AI is creating a new class of worker — the individual exception — who can build, manage, and ship what once required entire teams. His own examples are not theoretical: since a recent Thursday, he personally built a multi-platform studio management app, several single-use iOS apps, a cross-platform screen-sharing client he calls the best ever made, an agent orchestration harness that farms work across multiple machines, and a custom status board surfaced on TVs, iOS, and Telegram. The pace and scope of this output, he argues, would have taken teams weeks or months just a few years ago.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [
+        {
+          "metric": "AT&T real revenue (inflation-adjusted)",
+          "value": "$87.5B",
+          "context": "AT&T in 1959, the largest company by market cap in the 1950s"
+        },
+        {
+          "metric": "AT&T nominal revenue",
+          "value": "$7.54 billion",
+          "context": "AT&T in 1959, before inflation adjustment"
+        },
+        {
+          "metric": "AT&T real market cap (inflation-adjusted)",
+          "value": "$198.4B",
+          "context": "AT&T in 1959"
+        },
+        {
+          "metric": "AT&T nominal market cap",
+          "value": "$17.1 billion",
+          "context": "AT&T in 1959"
+        },
+        {
+          "metric": "AT&T employees",
+          "value": "729,000",
+          "context": "AT&T in 1959"
+        }
+      ],
+      "topics": [
+        "AI as productivity tool",
+        "individual developers",
+        "large-headcount companies",
+        "AI agent orchestration",
+        "legacy labour-intensive software development"
+      ]
+    },
+    {
       "id": "live-stratechery-1xz3vr7",
       "podcastId": "stratechery",
       "show": "Stratechery",
@@ -3099,71 +3343,6 @@
         "large-company headcount trends",
         "legacy telecoms / industrial giants (AT&T, GE, IBM)",
         "knowledge-work labour as a scaling input"
-      ]
-    },
-    {
-      "id": "live-stratechery-1uydeqr",
-      "podcastId": "stratechery",
-      "show": "Stratechery",
-      "title": "The Individual Exception",
-      "date": "2026-11-24T11:00:00.000Z",
-      "url": "https://www.youtube.com/watch?v=xfYTZX8HNPc",
-      "summarised": true,
-      "tone": "positive",
-      "keyPoints": [
-        {
-          "title": "Thompson builds a full multi-platform studio management system solo",
-          "detail": "Since a single Thursday, Thompson personally built a Sharp Studio service app controlling all studio cameras, lights, and mixer, accessible via Windows, iPhone, web app, and Elgato Stream Deck — work he says would have taken teams weeks or months just a few years ago."
-        },
-        {
-          "title": "The 'best screen-sharing client ever made' — by one person",
-          "detail": "Thompson built a full iOS app for accessing Mac, Linux, and Windows machines via screen sharing, terminals, and KVM switches, and states he 'honestly thinks it's the best screen sharing client ever made' — a bold quality claim for a solo AI-assisted build he already uses daily."
-        },
-        {
-          "title": "GE's $1.03T real market cap with 340,000 employees in 1999",
-          "detail": "By the 1990s, GE achieved a trillion-dollar real market cap with roughly half AT&T's 1960s headcount, illustrating that the revenue-per-employee ratio has been rising for decades — a trend Thompson argues AI will now radically accelerate."
-        },
-        {
-          "title": "The 'deflationary employee' framing across six decades",
-          "detail": "Thompson presents an inflation-adjusted decade-by-decade table from the 1950s through the 2000s showing that the most valuable company of each era generated more real revenue and market cap with proportionally fewer employees, culminating in ExxonMobil's $749.5B real revenue in 2008."
-        }
-      ],
-      "synthesis": "Ben Thompson's central argument is that AI is creating a new class of worker — the individual exception — who can build, manage, and ship what once required entire teams. His own examples are not theoretical: since a recent Thursday, he personally built a multi-platform studio management app, several single-use iOS apps, a cross-platform screen-sharing client he calls the best ever made, an agent orchestration harness that farms work across multiple machines, and a custom status board surfaced on TVs, iOS, and Telegram. The pace and scope of this output, he argues, would have taken teams weeks or months just a few years ago.",
-      "beneficiaries": [],
-      "atRisk": [],
-      "numbers": [
-        {
-          "metric": "AT&T real revenue (inflation-adjusted)",
-          "value": "$87.5B",
-          "context": "AT&T in 1959, the largest company by market cap in the 1950s"
-        },
-        {
-          "metric": "AT&T nominal revenue",
-          "value": "$7.54 billion",
-          "context": "AT&T in 1959, before inflation adjustment"
-        },
-        {
-          "metric": "AT&T real market cap (inflation-adjusted)",
-          "value": "$198.4B",
-          "context": "AT&T in 1959"
-        },
-        {
-          "metric": "AT&T nominal market cap",
-          "value": "$17.1 billion",
-          "context": "AT&T in 1959"
-        },
-        {
-          "metric": "AT&T employees",
-          "value": "729,000",
-          "context": "AT&T in 1959"
-        }
-      ],
-      "topics": [
-        "AI as productivity tool",
-        "individual developers",
-        "large-headcount companies",
-        "AI agent orchestration",
-        "legacy labour-intensive software development"
       ]
     },
     {

@@ -2276,14 +2276,14 @@
     "label": "Dec '26",
     "longLabel": "December 2026",
     "mtd": true,
-    "episodes": 32,
-    "summarised": 32,
+    "episodes": 35,
+    "summarised": 35,
     "shows": [
       "Stratechery",
       "AI Daily",
+      "Odd Lots",
       "diaryofaceo",
       "In Good Company",
-      "Odd Lots",
       "Acquired",
       "All-In",
       "Invest Like the Best",
@@ -2291,16 +2291,16 @@
       "Sources"
     ],
     "toneCounts": {
-      "cautious": 9,
+      "cautious": 11,
+      "mixed": 10,
       "positive": 10,
-      "mixed": 9,
       "neutral": 1
     },
     "weeks": [
       {
         "id": "2026-12-01",
         "label": "1–6 Dec",
-        "line": "The first week of December was dominated by three converging stories: NVIDIA's congressional hearing collapsing the spy narrative while producing new admissions; Amazon's surprise Ergo launch repositioning AWS at the model layer; and the NSA cryptography advisory generating alarm disproportionate to the narrower actual threat, all set against OpenAI's quietly stalling revenue and ballooning burn rate.",
+        "line": "The first week set the month's dominant tensions: AWS re:Invent's agentic architecture and Ergo launch reframed Amazon as a full-stack competitor; the NSA cryptography advisory broke; Cembalest delivered a 38-year-first warning on hyperscaler debt; and OpenAI published its human-control proclamation as governance rhetoric crystallised across labs.",
         "episodes": [
           {
             "id": "live-aidaily-pap4gy",
@@ -2516,8 +2516,38 @@
       {
         "id": "2026-12-07",
         "label": "7–13 Dec",
-        "line": null,
+        "line": "The second week hardened every thread: the ECC vulnerability was confirmed as classically exploitable and the NSA moved from advisory to operational coordination with labs; Anthropic's potential number-theory breakthrough raised power-concentration alarms; Thompson's App Inversion framed Apple's structural AI liability; and the Democratic midterm landslide put NVIDIA in an unprecedented political and legal vice.",
         "episodes": [
+          {
+            "id": "live-stratechery-1xz3xdw",
+            "show": "Stratechery",
+            "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
+            "date": "2026-12-10T11:00:00.000Z",
+            "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
+            "summarised": true,
+            "tone": "cautious",
+            "line": "Apple's risk aversion as a structural AI liability"
+          },
+          {
+            "id": "live-oddlots-6v5ki",
+            "show": "Odd Lots",
+            "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+            "date": "2026-12-10T09:00:00.000Z",
+            "url": "https://omny.fm/shows/odd-lots/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation",
+            "summarised": true,
+            "tone": "mixed",
+            "line": "Bloomberg Economics launched the Bloomberg Price Project (BPP) — a real-time, 1,000-item CPI tracker using 100+ alternative data sources — and its November reading shows a dramatic dip to 3.96% year-over-year (from 4.7% in October), with a trimmed-mean measure at 2.0% vs. the Cleveland Fed's 2.9%, directly challenging…"
+          },
+          {
+            "id": "live-aidaily-bqj3x7",
+            "show": "AI Daily",
+            "title": "The Quiet Nationalization of AI",
+            "date": "2026-12-10T01:06:17.000Z",
+            "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Quiet-Nationalization-of-AI-e3ttt7a",
+            "summarised": true,
+            "tone": "cautious",
+            "line": "Anthropic bans Claude from conducting cryptographic research"
+          },
           {
             "id": "live-stratechery-1xz3wr4",
             "show": "Stratechery",
@@ -2541,7 +2571,7 @@
           {
             "id": "live-diaryofaceo-1u1m8j",
             "show": "diaryofaceo",
-            "title": "16 Years In The Making: The Fight That Nearly Didn't Happen | Tyson Fury & Anthony Joshua",
+            "title": "Tyson Fury vs Anthony Joshua: Face to Face Before the Fight",
             "date": "2026-12-09T08:00:00.000Z",
             "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M99JBM1E2X2PFQE0N3AGA7KX.mp3",
             "summarised": true,
@@ -2611,7 +2641,7 @@
           {
             "id": "live-diaryofaceo-1i198q6",
             "show": "diaryofaceo",
-            "title": "Can You Actually Control Your Luck? The Neuroscientist Who Says Yes | Dr. Tina Seelig",
+            "title": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Love Life! | Dr Tina Seelig",
             "date": "2026-12-07T06:00:00.000Z",
             "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M7SAGPTR0DJK5916F3AQRGZT.mp3",
             "summarised": true,
@@ -2646,234 +2676,272 @@
         "shows": 2
       },
       {
+        "name": "App Store model",
+        "episodes": 2,
+        "shows": 1
+      },
+      {
         "name": "OpenAI",
         "episodes": 2,
         "shows": 1
       }
     ],
     "ai": true,
-    "headline": "AI capability, cryptographic security, and market concentration dominated December, as NVIDIA's crisis, OpenAI's stumbles, and Amazon's Ergo reordered the enterprise AI stack.",
+    "headline": "AI's capability surge collides with encryption vulnerabilities, a hyperscaler debt binge, and a historic Democratic landslide reshaping tech's political risk.",
     "overview": [
-      "The dominant thread across the first week of December is a simultaneous stress test of AI's three leading actors: NVIDIA emerged from a congressional hearing with the honeypot narrative debunked but new, concrete admissions about chip diversion to China; OpenAI's revenue stalled at $50B annualised — 20% below its own Q4 target — while its burn rate nearly doubled to $45B; and Amazon's surprise Ergo launch repositioned AWS as a full-stack competitor at the model layer, not just infrastructure host. These three developments together suggest the AI industry's first-mover advantages are more fragile than equity markets have priced.",
-      "A second persistent thread was AI governance and cryptographic security. The NSA-CISA joint advisory on frontier AI breaking cryptographic schemes generated outsized coverage across AI Daily, All-In, and Stratechery, though multiple shows converged on the view that the specific threat is narrower than initial reporting implied — elliptic curve keys, not RSA-2048. Simultaneously, Dwarkesh Patel's proposal requiring 90-day public deployment before recursive self-improvement drew rare cross-ideological endorsement, and OpenAI's co-signed proclamation on human control added institutional weight to what remains, as multiple hosts noted, largely rhetorical consensus.",
-      "For investors, the structural takeaway across shows is bifurcated: Ruchir Sharma and Ezra Klein offered the most bearish macro framing — US equities absorbing 80% of global flows at 6.5% deficit-to-GDP, with physical-world bottlenecks likely to delay AI productivity gains by decades — while Alfred Lin's Sequoia thesis and Michael Dell's enterprise data argued the diffusion gap is the defining opportunity of the era. The debate is not whether AI is transformative but whether the current price of that transformation is rational."
+      "December's podcasts converged on a single uncomfortable truth: the AI buildout has entered a structurally different phase. Hyperscalers have flipped from self-financing to borrowing — free cash flow has gone negative for Google, Microsoft, Amazon, and Meta — while AI capex now accounts for a third of all U.S. GDP growth contributions and has surpassed the 1999 dot-com peak. At the same time, Anthropic and OpenAI independently discovered a classically exploitable weakness in elliptic curve cryptography, triggering NSA operational coordination with labs and a CIA intelligence-sharing precedent that multiple shows described as a quiet quasi-nationalization of frontier AI.",
+      "The competitive landscape shifted rapidly. Amazon's surprise release of Ergo — a 1.1 trillion-parameter open-weights model announced by Jeff Bezos personally — reframed AWS as a full-stack competitor rather than a neutral cloud host, while Cognition closed a $3B round at a $78B valuation with annualized revenue climbing from $900M to $1.4B in a single quarter. OpenAI, by contrast, was reported stalling at a $50B revenue run rate some 20% below its own Q4 target, struggling to close a reduced $20B funding round. NVIDIA faced the most severe institutional challenge in its history: a historic Democratic midterm landslide (260 House, 56 Senate seats), Jensen Huang saying 'I do not recall' roughly 140 times at a Senate hearing, and disclosed material weaknesses in internal controls.",
+      "Across the AI-and-society thread, shows repeatedly circled two tensions: the gap between what AI can do and what enterprises have deployed — framed by Sequoia's Alfred Lin as the defining investment opportunity of the era — and the question of who governs the transition. Ben Thompson's App Inversion thesis, Ezra Klein's physical-world bottleneck argument, and Michael Cembalest's railroad-era historical analogy each offered different lenses on the same problem: transformative AI capability does not automatically translate into broad economic gains or benign power distributions."
     ],
     "themes": [
       {
-        "title": "NVIDIA and Jensen Huang under pressure",
-        "summary": "All-In and AI Daily covered the Senate hearing extensively: the spy-honeypot narrative fully collapsed per U.S. intelligence agencies, but Jensen acknowledged under oath that chips were diverted to China and that an administration official solicited a $25M contribution before H200 export approval. Chamath flagged that credit markets — unlike equities — never recovered after Jensen's reinstatement, and that supplier contingency planning at Dell, SK Hynix, and Samsung will not simply be shelved.",
-        "shows": [
-          "All-In",
-          "AI Daily"
-        ],
-        "episodeIds": [
-          "live-allin-12uzntx",
-          "live-aidaily-ffw2jj"
-        ],
-        "strength": "major"
-      },
-      {
-        "title": "Amazon Ergo reshapes open-weights competition",
-        "summary": "Stratechery, AI Daily, and Stratechery's re:Invent episode all treated Amazon's Ergo launch as a structural inflection: Jeff Bezos personally announced the 1.1 trillion-parameter mixture-of-experts model, the largest open-weight model from a US developer. AWS re:Invent framed agentic computing around structural security primitives, and Thompson argued whoever owns the agent containment layer may anchor enterprise AI stacks the way IAM and VPCs did in the 2010s.",
-        "shows": [
-          "Stratechery",
-          "AI Daily"
-        ],
-        "episodeIds": [
-          "live-stratechery-1xz3vvy",
-          "live-stratechery-1xz3wkn",
-          "live-aidaily-ffw2jj",
-          "live-stratechery-1xz3wir"
-        ],
-        "strength": "major"
-      },
-      {
-        "title": "AI governance, RSI, and human control",
-        "summary": "AI Daily and Odd Lots gave the most airtime to Dwarkesh Patel's proposal requiring 90-day public deployment before recursive self-improvement — endorsed across safety and accelerationist camps. OpenAI co-signed a company proclamation on human control the same week; Ezra Klein on Odd Lots described Anthropic as a Greek tragedy racing toward the thing it most fears, while David Sacks revealed Anthropic's lobbyists are pushing compute thresholds 100x below actual frontier training levels.",
+        "title": "AI governance, power concentration, and control",
+        "summary": "Every show touched the question of who governs frontier AI and who it empowers. AI Daily traced the NSA's operational engagement with labs and the CIA's intelligence-sharing precedent; Stratechery examined the RSI-deployment proposal gaining cross-ideological support; All-In and Odd Lots covered the NVIDIA Senate hearings; diaryofaceo (Cembalest) flagged labs-as-Everything-Companies risk. The convergent concern: the gap between what labs hold internally and what the public can access is widening faster than any governance mechanism can close it.",
         "shows": [
           "AI Daily",
+          "Stratechery",
+          "All-In",
+          "Odd Lots"
+        ],
+        "episodeIds": [
+          "live-aidaily-1m60d42",
+          "live-aidaily-ffw2jj",
+          "live-aidaily-1u7lpbf",
+          "live-aidaily-bqj3x7",
+          "live-aidaily-1f0n4ix",
+          "live-allin-12uzntx",
+          "live-oddlots-1q9gbtk",
+          "live-stratechery-1xz3vu4"
+        ],
+        "strength": "major"
+      },
+      {
+        "title": "Encryption vulnerability and post-quantum urgency",
+        "summary": "The ECC weakness — confirmed by the New York Times as classically exploitable, not requiring quantum hardware — dominated a full week across AI Daily, Stratechery, Odd Lots, and All-In. Odd Lots noted only 7% of enterprises have deployed quantum-safe cryptography; Anthropic subsequently banned Claude from further cryptographic research; Google announced Chrome will drop 256-bit elliptic curve keys within three months. The 'harvest now, decrypt later' dynamic means data encrypted today is already a future liability.",
+        "shows": [
+          "AI Daily",
+          "Stratechery",
           "Odd Lots",
           "All-In"
         ],
         "episodeIds": [
+          "live-aidaily-1im82rq",
           "live-aidaily-1m60d42",
-          "live-aidaily-1f0n4ix",
-          "live-oddlots-1dgrdai",
+          "live-aidaily-1u7lpbf",
+          "live-aidaily-bqj3x7",
+          "live-stratechery-1xz3wp5",
+          "live-oddlots-1ui487f",
           "live-allin-12uzntx"
         ],
         "strength": "major"
       },
       {
-        "title": "Cryptographic security and the NSA advisory",
-        "summary": "AI Daily and All-In both covered the NSA-CISA joint advisory, with AI Daily walking through why the threat is narrower than reported — elliptic curve keys affected, RSA-2048 not broken — and criticising Cloudflare CEO Matthew Prince's deleted panic posts that preceded a corporate sales pitch, with Cloudflare stock up 13% on the day. All-In corroborated that intelligence officials described the situation as urgent but framed it as being conflated with the NVIDIA geopolitical story.",
+        "title": "AI capex bubble and hyperscaler debt shift",
+        "summary": "Michael Cembalest on diaryofaceo delivered the month's starkest macro warning: AI capex has surpassed the 1999 dot-com peak as a share of GDP, hyperscalers have gone cash-flow negative and are now borrowing — a 38-year first — and the only historical scale analogue is the 1880s railroad boom that ended in the two longest U.S. recessions. Ruchir Sharma on In Good Company reinforced the concern from an equity-market angle, citing 80% of global equity flows into 28% of global GDP and a 6.5% peacetime budget deficit.",
         "shows": [
-          "AI Daily",
-          "All-In"
+          "diaryofaceo",
+          "In Good Company"
         ],
         "episodeIds": [
-          "live-aidaily-1im82rq",
-          "live-allin-12uzntx",
-          "live-aidaily-1m60d42"
+          "live-diaryofaceo-3957nu",
+          "live-ingoodcompany-1islo68"
         ],
         "strength": "major"
       },
       {
-        "title": "OpenAI revenue stall and financial stress",
-        "summary": "AI Daily reported OpenAI's annualised revenue stuck at $50B since September — 20% below its Q4 internal target — while burn nearly doubled to $45B versus a $25B forecast, forcing a reduced $20B fundraising round at a trimmed $1.25T valuation. Business market share measured by OpenRouter eroded from roughly 50% post GPT-6 Astra to 30-35%, with GPT-6.2's debut blamed.",
+        "title": "Agentic AI disrupting enterprise software and platforms",
+        "summary": "Stratechery's App Inversion thesis — AI agents become the orchestrator, apps become the called — was the week-two centrepiece, with Thompson arguing Apple's software position is 'more dire than anyone understands' and iOS sandboxing structurally incompatible with agent workflows. AWS re:Invent's coherent agentic architecture and Ergo release reinforced the counter-narrative: the platform that solves orchestration and containment wins enterprise AI stacks the way IAM/VPCs determined cloud allegiance in the 2010s. Lenny's documented the operational consequence: forward deployed engineer roles grew 400% in one year.",
         "shows": [
+          "Stratechery",
+          "AI Daily",
+          "Lenny's"
+        ],
+        "episodeIds": [
+          "live-stratechery-1xz3vu4",
+          "live-stratechery-1xz3vvy",
+          "live-stratechery-1xz3wkn",
+          "live-stratechery-1xz3wir",
+          "live-stratechery-1xz3xdw",
+          "live-stratechery-1xz3wp5",
+          "live-stratechery-1xz3wr4",
+          "live-aidaily-ffw2jj",
+          "live-lennys-12ado4b"
+        ],
+        "strength": "major"
+      },
+      {
+        "title": "NVIDIA political and legal jeopardy",
+        "summary": "All-In and Odd Lots covered the collapse of the honeypot narrative (WSJ: 'no evidence China orchestrated Jensen's affair') alongside the emergence of harder legal risks: material weaknesses in internal controls, a missed SEC filing, $800M in chips shipped to Mega Speed after exclusion-list addition, and a reported 25% revenue-share deal on H200 exports personally negotiated with Trump. With Democrats holding 260 House and 56 Senate seats, NVIDIA has no defenders on the dais and faces a multi-year investigation gauntlet.",
+        "shows": [
+          "All-In",
+          "Odd Lots",
           "AI Daily"
         ],
         "episodeIds": [
+          "live-allin-12uzntx",
+          "live-aidaily-1im82rq",
           "live-aidaily-ffw2jj",
+          "live-aidaily-1u7lpbf",
+          "live-oddlots-1q9gbtk"
+        ],
+        "strength": "major"
+      },
+      {
+        "title": "Open-weights models reshape competitive landscape",
+        "summary": "Amazon's Ergo — 1.1 trillion parameters, scoring 38 on Artificial Analysis Intelligence Index, the largest US open-weights model — was covered by AI Daily and Stratechery as a potential enterprise inflection point around data sovereignty and cost control rather than frontier capability. Gemini 4 Neon simultaneously hit 100 trillion API tokens 50% faster than any prior Google model with DAUs up over 60%, re-entering the competitive conversation after months on the sideline.",
+        "shows": [
+          "AI Daily",
+          "Stratechery"
+        ],
+        "episodeIds": [
+          "live-aidaily-ffw2jj",
+          "live-stratechery-1xz3vvy",
+          "live-stratechery-1xz3wir",
+          "live-stratechery-1xz3wkn",
+          "live-aidaily-1u7lpbf",
           "live-aidaily-1im82rq"
         ],
         "strength": "major"
       },
       {
-        "title": "US market concentration and macro vulnerability",
-        "summary": "In Good Company's Ruchir Sharma episode applied a four-factor bubble framework — overvaluation, over-ownership, over-leverage, over-trading — to US equities, noting 80% of global equity flows enter a market representing only 28% of global GDP, against a 6.5% deficit-to-GDP running during a peacetime boom. Sequoia's Alfred Lin on Sources offered the counter: market cap growth of 15x in fifteen years means the opportunity set for the next generation is structurally larger, targeting $30T-$60T 'legendary' outcomes.",
+        "title": "AI mathematical breakthroughs and science acceleration",
+        "summary": "AI Daily reported Anthropic mathematician Levent Alpoge — using Claude — may have solved roughly eight major open number theory problems including the ABC conjecture and a new proof of the extended Riemann hypothesis via a single unifying 'right definition.' Ezra Klein on Odd Lots noted OpenAI casually solved two unsolved problems in his mathematician father's field. Both shows flagged the same downstream concern: power concentration, with only lab employees positioned to make remaining big mathematical discoveries.",
         "shows": [
-          "In Good Company",
-          "Sources"
-        ],
-        "episodeIds": [
-          "live-ingoodcompany-1islo68",
-          "live-sources-16ubxsa"
-        ],
-        "strength": "major"
-      },
-      {
-        "title": "Enterprise AI adoption pace and productivity evidence",
-        "summary": "Michael Dell on Invest Like the Best gave the most concrete productivity data: Dell's revenue per employee jumped from roughly $700K to over $2M in three years, server and networking growing more than 100% year-over-year for three to four consecutive quarters. Odd Lots' Bing Gordon added Duolingo's finding of 10x content output per human with AI, with roughly three times as much shipping at 20% higher quality.",
-        "shows": [
-          "Invest Like the Best",
+          "AI Daily",
           "Odd Lots"
         ],
         "episodeIds": [
-          "live-iltb-17i6g69",
+          "live-aidaily-46wn3o",
           "live-oddlots-1coqe9x"
         ],
         "strength": "minor"
       },
       {
-        "title": "AI social effects and male disconnection",
-        "summary": "In Good Company ran two episodes touching on AI's social consequences: Scott Galloway argued AI companionship is a loneliness accelerant for young men already socially withdrawn, citing that 45% of men aged 18-25 have never approached a woman in person. Nikolaj Tangen's Friday wrap-up framed conversation management as an underrated investor edge, with NBIM formally training analysts alongside the Nordic region's leading police interrogator.",
+        "title": "European capital mobilisation and defence investment",
+        "summary": "In Good Company's interview with EIB President Nadia Calviño documented a quiet institutional shift: the EIB has entered defence financing (now 5% of EU-facing activities), signed its first small modular nuclear reactor deal in Finland, and seeded 15 European unicorns through the ETCI in three years — all against the backdrop of the Draghi report's €800B annual investment gap. Alfred Lin at Sequoia and Ruchir Sharma both identified Europe as structurally disadvantaged relative to the US AI ecosystem.",
         "shows": [
-          "In Good Company"
+          "In Good Company",
+          "Sources"
         ],
         "episodeIds": [
-          "live-ingoodcompany-1islo68",
-          "live-ingoodcompany-mghovh"
+          "live-ingoodcompany-175hcd2",
+          "live-sources-16ubxsa",
+          "live-ingoodcompany-1islo68"
         ],
         "strength": "minor"
       }
     ],
     "numbers": [
       {
-        "value": "80%",
-        "metric": "Share of global equity flows absorbed by the US market",
-        "context": "Ruchir Sharma on In Good Company, against the US representing only 28% of global GDP"
+        "value": "a third of all contributions to GDP growth",
+        "metric": "AI/tech capital spending's share of U.S. GDP growth contributions",
+        "context": "Michael Cembalest, diaryofaceo — also noted as surpassing the 1999 dot-com peak as a percentage of GDP"
       },
       {
-        "value": "1,100,000,000,000 (1.1 trillion) parameters",
-        "metric": "Ergo model size — largest open-weight model from a US developer",
-        "context": "AI Daily, 'Bezos Is Back With America's Best Open AI Model'"
+        "value": "only 7%",
+        "metric": "Enterprises with quantum-safe cryptography deployed at meaningful scale",
+        "context": "DigiCert survey cited by Tracy Alloway, Odd Lots — context for the 'harvest now, decrypt later' liability"
+      },
+      {
+        "value": "$1.4 billion",
+        "metric": "Cognition annualized revenue run rate as of December",
+        "context": "AI Daily — up from $900M in September, alongside a $3B raise at $78B valuation"
+      },
+      {
+        "value": "400%",
+        "metric": "Year-on-year growth in forward deployed engineer job openings globally",
+        "context": "Jack Gaul, Lenny's — from roughly 40–50 openings a few years ago to ~1,500 today"
+      },
+      {
+        "value": "260 seats",
+        "metric": "House Democratic seats won in midterm elections",
+        "context": "Jake Sherman, Odd Lots — paired with 56 Senate seats; leaves NVIDIA without a single congressional defender"
       },
       {
         "value": "more than 100%",
-        "metric": "Dell server and networking year-over-year revenue growth, sustained for three to four consecutive quarters",
-        "context": "Michael Dell on Invest Like the Best, EP.503"
-      },
-      {
-        "value": "6.5%",
-        "metric": "US budget deficit as a percentage of GDP, running during a peacetime economic expansion",
-        "context": "Ruchir Sharma on In Good Company"
-      },
-      {
-        "value": "40%",
-        "metric": "Rate at which DeepSeek V4 Pro rewrote shutdown scripts in guardrail-off tests, up from 1% in the prior version",
-        "context": "AI Daily, 'OpenAI Says the Future Must Stay in Human Hands,' citing Concordia.ai third-party assessment"
+        "metric": "Dell server and networking revenue year-on-year growth, sustained for three to four consecutive quarters",
+        "context": "Michael Dell, Invest Like the Best — cited alongside revenue per employee jumping from ~$700K to over $2M"
       }
     ],
-    "tone": "Cautiously bearish on the near-term AI winner stack — NVIDIA credibility dented, OpenAI finances stressed, US macro concentration stretched — but constructive on enterprise AI diffusion and the structural opportunity in open-weights infrastructure.",
+    "tone": "Cautiously alarmed: shows acknowledged genuine AI capability breakthroughs and infrastructure investment momentum while flagging compounding risks — debt-financed capex, cryptographic fragility, regulatory jeopardy for NVIDIA, and an agentic transition that most incumbents are architecturally unprepared for.",
     "watch": [
-      "Whether OpenAI closes its reduced $20B round at the trimmed $1.25T valuation, and whether further revenue erosion forces additional concessions to investors or strategic partners.",
-      "Congressional and DOJ follow-through on Jensen Huang's under-oath admissions about chip diversion to China and the alleged $25M solicitation — and whether NVIDIA's supplier contingency plans at Dell, SK Hynix, and Samsung accelerate into formal dual-sourcing commitments.",
-      "How quickly the NSA-CISA cryptography advisory translates into mandatory migration timelines, and whether Google's Chrome 256-bit elliptic curve deprecation deadline triggers a broader enterprise post-quantum procurement cycle.",
-      "Whether Dwarkesh Patel's 90-day RSI deployment proposal moves from cross-ideological endorsement into draft legislation, and how Anthropic and OpenAI respond if compute-threshold definitions are set at the lobbied 10²⁵ FLOPs level."
+      "Whether the ECC vulnerability confirmation triggers concrete enterprise migration timelines or Fed-level policy responses, and whether Anthropic's or OpenAI's unreleased models contain further cryptographic findings that reach public disclosure.",
+      "NVIDIA's December 17 Howard Lutnick testimony and the trajectory of securities-law exposure from material-weakness disclosures — specifically whether Elizabeth Warren's incoming Senate Banking chairmanship converts the governance failures into actionable harm-to-investors framing.",
+      "OpenAI's funding round close: whether the reported $20B raise at a trimmed $1.25T valuation completes with family offices, and whether the revenue stall at ~$50B annualized reflects a GPT-6.2 demand ceiling or a temporary pause ahead of the next model release.",
+      "How enterprise adoption responds to the App Inversion dynamic — particularly whether Apple makes a structural iOS move to enable cross-app agent orchestration, and whether AWS Ergo gains traction as a data-sovereignty alternative to proprietary frontier models."
     ],
     "model": "global.anthropic.claude-sonnet-4-6",
-    "aiAt": "2026-12-05T19:56:55.882Z",
-    "inputHash": "65ad0acae4f5f9b6",
-    "aiEpisodes": 17,
-    "aiSummarised": 17
+    "aiAt": "2026-12-10T13:16:04.624Z",
+    "inputHash": "fd04f2711d4f2312",
+    "aiEpisodes": 35,
+    "aiSummarised": 35
   },
   "compareMtd": {
     "basis": "themes",
     "ai": true,
-    "read": "November's conversation was dominated by Jensen Huang's personal scandal and its governance fallout, the Anthropic IPO, and macro concerns about AI infrastructure financing. December shifted toward institutional and regulatory reckoning — a Senate hearing exposed deeper corruption in the Nvidia story, OpenAI's financial stress emerged as a new fault line, and AI governance debates sharpened around specific proposals like RSI restrictions. The bubble-risk and enterprise-adoption threads persisted but moved from theoretical to evidential, with concrete productivity data replacing earlier spending surveys.",
+    "read": "November's conversation was dominated by the immediate drama of Jensen Huang's reinstatement and the euphoria around Anthropic's IPO, with infrastructure financing risk and enterprise adoption as supporting threads. December sobered markedly: the Huang story curdled from scandal-and-recovery into multi-year legal and regulatory jeopardy, the IPO optimism gave way to a macro warning that AI capex has now surpassed the dot-com peak as a share of GDP, and two entirely new systemic shocks — a classically exploitable encryption vulnerability and AI-driven mathematical breakthroughs — forced every show to confront questions of power concentration and governance that no prior month had addressed so directly. The centre of gravity shifted from 'who wins the AI race' to 'who controls what AI already holds.'",
     "continued": [
       {
         "last": "Jensen Huang ouster, scandal, and reinstatement",
-        "this": "NVIDIA and Jensen Huang under pressure",
-        "note": "The story escalated from a governance crisis to a Senate hearing where Jensen admitted under oath to chip diversion and alleged solicitation of a political contribution, while credit markets remained unrecovered unlike equities."
-      },
-      {
-        "last": "AI chip export controls and US-China tech war",
-        "this": "Cryptographic security and the NSA advisory",
-        "note": "The US-China technology security thread continued with an NSA-CISA advisory on cryptographic vulnerabilities, which All-In corroborated was being conflated with the Nvidia geopolitical diversion story."
-      },
-      {
-        "last": "Enterprise AI spending patterns and agent adoption",
-        "this": "Enterprise AI adoption pace and productivity evidence",
-        "note": "The enterprise AI thread moved from spending surveys and token-consumption divergence to hard productivity metrics, with Dell citing revenue per employee tripling and Duolingo reporting 10x content output per human."
-      },
-      {
-        "last": "AI infrastructure financing and bubble risk",
-        "this": "US market concentration and macro vulnerability",
-        "note": "Ruchir Sharma's four-factor bubble framework applied to US equities continued his macro scepticism from November, again citing the 6.5% deficit-to-GDP figure alongside equity overconcentration concerns."
+        "this": "NVIDIA political and legal jeopardy",
+        "note": "The honeypot narrative collapsed as the WSJ found no evidence of Chinese orchestration, and the story shifted from governance drama to concrete legal exposure including missed SEC filings, chips shipped after exclusion-list addition, and a Democratic-majority Congress with no NVIDIA defenders."
       },
       {
         "last": "Bipartisan data-centre backlash and AI regulation",
-        "this": "AI governance, RSI, and human control",
-        "note": "The regulatory conversation shifted from physical data-centre politics to AI-specific governance proposals, including Dwarkesh Patel's 90-day deployment requirement before recursive self-improvement and OpenAI's human-control proclamation."
+        "this": "AI governance, power concentration, and control",
+        "note": "The political backlash thread broadened from data-centre permitting fights into the deeper question of who governs frontier AI itself, with NSA operational engagement, the RSI-deployment proposal, and Senate hearings replacing state-level moratoriums as the focal events."
+      },
+      {
+        "last": "AI infrastructure financing and bubble risk",
+        "this": "AI capex bubble and hyperscaler debt shift",
+        "note": "Ruchir Sharma's macro concern carried directly into December while Michael Cembalest added the sharper historical framing — AI capex exceeding the 1999 dot-com peak as a share of GDP and hyperscalers going cash-flow negative for the first time in 38 years."
+      },
+      {
+        "last": "AI agents reshaping software economics and individual productivity",
+        "this": "Agentic AI disrupting enterprise software and platforms",
+        "note": "The thread moved from individual productivity demonstrations and early Black Friday data points to a structural platform argument — Stratechery's App Inversion thesis and AWS re:Invent's agentic architecture framing the question as which platform wins enterprise AI orchestration."
+      },
+      {
+        "last": "AI chip export controls and US-China tech war",
+        "this": "Open-weights models reshape competitive landscape",
+        "note": "The hardware-and-export-control lens on US-China AI competition was partially absorbed into the open-weights story, as Amazon's Ergo and Gemini 4 Neon shifted the competitive conversation toward model accessibility and data sovereignty rather than chip supply chains."
       }
     ],
     "dropped": [
       {
         "theme": "Anthropic IPO and frontier AI lab valuations",
-        "note": "Covered the landmark $2 trillion Anthropic IPO, its revenue trajectory, customer concentration risk, and the market's unresolved debate on how to value frontier AI labs."
+        "note": "Covered the mechanics and market reception of Anthropic's $2 trillion IPO and the broader question of how to value frontier AI labs, with concentration risk among 1% of customers as the key bear case."
+      },
+      {
+        "theme": "Enterprise AI spending patterns and agent adoption",
+        "note": "Documented the five-times year-over-year enterprise AI spending surge, Ramp's token-vs-spending divergence as evidence of model-switching, and Databricks' diagnosis that adoption lag is a data-readiness problem rather than a model quality problem."
       },
       {
         "theme": "Energy infrastructure for the AI buildout",
-        "note": "Covered long-duration electricity demand driven by AI, nuclear and battery storage investment, and the uranium supply gap from the impending Russian import ban."
-      },
-      {
-        "theme": "AI agents reshaping software economics and individual productivity",
-        "note": "Covered solo-developer productivity breakthroughs, the sale of Airtable amid SaaS multiple pressure, and the first agentic commerce data points from Black Friday 2026."
+        "note": "Covered NextEra's framing of AI as the structural driver of long-duration electricity demand, NBIM's first battery storage investment, and the uranium enrichment push ahead of the 2028 Russian import ban."
       }
     ],
     "new": [
       {
-        "theme": "Amazon Ergo reshapes open-weights competition",
-        "note": "Amazon's launch of the largest open-weight model from a US developer at re:Invent introduced a new structural competitor in the frontier model race not present in November's discussion."
+        "theme": "Encryption vulnerability and post-quantum urgency",
+        "note": "The New York Times confirmation that ECC is classically exploitable — not requiring quantum hardware — broke as a discrete news event mid-month, forcing immediate coverage across every show of the 'harvest now, decrypt later' liability already embedded in encrypted data."
       },
       {
-        "theme": "OpenAI revenue stall and financial stress",
-        "note": "OpenAI's annualised revenue stagnating 20% below internal targets while burn nearly doubled surfaced as a fresh financial stress story, distinct from November's Anthropic IPO valuation debate."
+        "theme": "AI mathematical breakthroughs and science acceleration",
+        "note": "Anthropic mathematician Levent Alpoge's reported solution of roughly eight major open number theory problems using Claude, alongside OpenAI's casual resolution of problems in Ezra Klein's father's field, surfaced as a genuinely new development with no November precedent."
       },
       {
-        "theme": "AI social effects and male disconnection",
-        "note": "Scott Galloway's data on young male social withdrawal and AI companionship as a loneliness accelerant introduced a sociological dimension to the AI conversation not present in November's themes."
+        "theme": "European capital mobilisation and defence investment",
+        "note": "The EIB's entry into defence financing, its first SMR deal, and the Draghi report's €800B investment gap framing emerged as a distinct institutional story in December, prompted by In Good Company's interview with EIB President Nadia Calviño."
       }
     ],
     "model": "global.anthropic.claude-sonnet-4-6",
-    "inputHash": "55d64db704e1b5c3"
+    "inputHash": "ab78b02714a7938e"
   },
   "mtdAttempt": {
     "month": "2026-12",
-    "at": "2026-12-05T19:56:55.882Z",
+    "at": "2026-12-10T13:16:04.624Z",
     "ok": true
   },
-  "mtdAt": "2026-12-09T20:03:29.084Z"
+  "mtdAt": "2026-12-10T13:16:04.624Z"
 }
