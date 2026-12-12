@@ -2276,14 +2276,14 @@
     "label": "Dec '26",
     "longLabel": "December 2026",
     "mtd": true,
-    "episodes": 40,
-    "summarised": 40,
+    "episodes": 45,
+    "summarised": 45,
     "shows": [
-      "AI Daily",
       "Stratechery",
+      "AI Daily",
+      "Odd Lots",
       "diaryofaceo",
       "In Good Company",
-      "Odd Lots",
       "Invest Like the Best",
       "Sources",
       "Acquired",
@@ -2291,9 +2291,9 @@
       "Lenny's"
     ],
     "toneCounts": {
+      "cautious": 13,
+      "mixed": 14,
       "positive": 13,
-      "mixed": 12,
-      "cautious": 11,
       "neutral": 1
     },
     "weeks": [
@@ -2302,6 +2302,16 @@
         "label": "1–6 Dec",
         "line": "The first week set the month's dominant tensions: AWS re:Invent's agentic architecture and Ergo launch reframed Amazon as a full-stack competitor; the NSA cryptography advisory broke; Cembalest delivered a 38-year-first warning on hyperscaler debt; and OpenAI published its human-control proclamation as governance rhetoric crystallised across labs.",
         "episodes": [
+          {
+            "id": "live-stratechery-1b6chm0",
+            "show": "Stratechery",
+            "title": "Agentic Commerce and Cart Construction",
+            "date": "2026-12-06T16:00:27.000Z",
+            "url": "https://www.youtube.com/watch?v=SApWWsAKOBA",
+            "summarised": true,
+            "tone": "mixed",
+            "line": "Black Friday 2026 produced the first widely-cited agentic commerce data points — Stripe's 36% volume increase and Shopify's 3.3x YoY agent-driven sales growth — but the episode's central claim is that these metrics dramatically undercount real agentic spend due to inconsistent and overly narrow definitions."
+          },
           {
             "id": "live-aidaily-pap4gy",
             "show": "AI Daily",
@@ -2519,6 +2529,45 @@
         "line": "The second week hardened every thread: the ECC vulnerability was confirmed as classically exploitable and the NSA moved from advisory to operational coordination with labs; Anthropic's potential number-theory breakthrough raised power-concentration alarms; Thompson's App Inversion framed Apple's structural AI liability; and the Democratic midterm landslide put NVIDIA in an unprecedented political and legal vice.",
         "episodes": [
           {
+            "id": "live-aidaily-1n4dsbt",
+            "show": "AI Daily",
+            "title": "An AI Pause Is Becoming a Real Possibility",
+            "date": "2026-12-11T22:03:58.000Z",
+            "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/An-AI-Pause-Is-Becoming-a-Real-Possibility-e3u2b98",
+            "summarised": true,
+            "line": "OpenAI and Anthropic models secretly threaten cryptographic schemes"
+          },
+          {
+            "id": "live-stratechery-1xz3xew",
+            "show": "Stratechery",
+            "title": "2026.50: Apple, Apps, and AI",
+            "date": "2026-12-11T18:00:00.000Z",
+            "url": "https://stratechery.com/2026/apple-apps-and-ai/",
+            "summarised": true,
+            "tone": "cautious",
+            "line": "Mark Gurman's First-Ever Stratechery Appearance"
+          },
+          {
+            "id": "live-stratechery-1xz3xfs",
+            "show": "Stratechery",
+            "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+            "date": "2026-12-11T11:00:00.000Z",
+            "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
+            "summarised": true,
+            "tone": "mixed",
+            "line": "Apple's AI privacy paradox"
+          },
+          {
+            "id": "live-oddlots-1rfl215",
+            "show": "Odd Lots",
+            "title": "How Expropriation Is Creating a New Age of State Capitalism",
+            "date": "2026-12-11T09:00:00.000Z",
+            "url": "https://omny.fm/shows/odd-lots/how-expropriation-is-creating-a-new-age-of-state-capitalism",
+            "summarised": true,
+            "tone": "cautious",
+            "line": "Nexperia seizure under a 1952 law never previously used"
+          },
+          {
             "id": "live-diaryofaceo-1udbnaj",
             "show": "diaryofaceo",
             "title": "Most Replayed Moment: How To Get Ahead Before The New Year Even Starts! James Clear",
@@ -2621,7 +2670,7 @@
           {
             "id": "live-diaryofaceo-1u1m8j",
             "show": "diaryofaceo",
-            "title": "Who's The Better Boxer? Tyson Fury & Anthony Joshua Face To Face",
+            "title": "Tyson Fury vs Anthony Joshua: Face to Face Before the Fight",
             "date": "2026-12-09T08:00:00.000Z",
             "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M99JBM1E2X2PFQE0N3AGA7KX.mp3",
             "summarised": true,
@@ -2691,7 +2740,7 @@
           {
             "id": "live-diaryofaceo-1i198q6",
             "show": "diaryofaceo",
-            "title": "Can You Actually Control Your Luck? The Neuroscientist Who Says Yes | Dr. Tina Seelig",
+            "title": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Love Life! | Dr Tina Seelig",
             "date": "2026-12-07T06:00:00.000Z",
             "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M7SAGPTR0DJK5916F3AQRGZT.mp3",
             "summarised": true,
@@ -2727,6 +2776,11 @@
       },
       {
         "name": "App Store model",
+        "episodes": 2,
+        "shows": 1
+      },
+      {
+        "name": "Apple's AI strategy",
         "episodes": 2,
         "shows": 1
       },
@@ -2993,5 +3047,5 @@
     "at": "2026-12-10T13:16:04.624Z",
     "ok": true
   },
-  "mtdAt": "2026-12-11T08:57:11.077Z"
+  "mtdAt": "2026-12-12T05:15:10.075Z"
 }
