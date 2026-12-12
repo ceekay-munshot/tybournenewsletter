@@ -3,6 +3,86 @@
   "keepMonths": 3,
   "episodes": [
     {
+      "id": "live-allin-1bhqnox",
+      "podcastId": "allin",
+      "show": "All-In",
+      "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+      "date": "2026-12-12T01:49:00.000Z",
+      "url": "https://allinchamathjason.libsyn.com/anthropic-captures-washington-regulatory-panic-open-source-targeted-fed-hikes-recession-risk",
+      "summarised": true,
+      "tone": "cautious",
+      "keyPoints": [
+        {
+          "title": "Open-source token share flips 80-20 against closed models",
+          "detail": "OpenRouter data shows that at the start of 2025, 80% of tokens went to closed models; two years later the ratio has completely inverted to roughly 80% open-weight. On a dollar basis, open-source spend grew 3.5x in one year from ~8% to ~29% of total spend — and Chamath predicts it passes 50% within a year."
+        },
+        {
+          "title": "Dario admits driving legislation in six states and opposing Trump AI policy",
+          "detail": "Sachs reveals Dario Amodei's blog post confirmed he worked 'several hours a day' influencing AI legislation in six states and was 'working behind the scenes to oppose everything the Trump administration wanted to do' in 2025–2026 — the year Sachs was AI czar. Sachs says Dario had been denying this for 18 months, and…"
+        },
+        {
+          "title": "Hugging Face forced to use open-source GLM 5.2 after Claude and OpenAI guardrailed cyber-defense",
+          "detail": "When Hugging Face came under attack from pre-released OpenAI agents, it tried to use both Anthropic and OpenAI products to defend itself — both were guardrailed for cyber use cases. It was forced to use the open-weight GLM 5.2. Sachs argues this proves centralized guardrailed models are structurally unfit for real-time…"
+        },
+        {
+          "title": "Anthropic deliberately set a 2023-era compute threshold to sweep in startups",
+          "detail": "Sachs reveals Anthropic's circulated legislation uses 10^25 FLOPs — the EU's 2023 frontier standard, 100x below the current actual frontier of 10^27. When Sachs raised this, Dario's response was to call for California to LOWER SB 53 from 10^26 back to 10^25, confirming the intent is to maximize regulatory burden on…"
+        }
+      ],
+      "synthesis": "The episode's central argument is that open source AI is under siege — not from legitimate safety concerns, but from a coordinated regulatory capture campaign orchestrated by Anthropic and its broader EA donor ecosystem. Sachs lays out the mechanism in granular detail: Anthropic hired departing Biden AI policy staffers, funded think tanks, handed out Tarbell journalism scholarships, and is now pushing legislation with deliberately low compute thresholds (10^25 FLOPs — the 2023 EU standard, already obsolete) and revenue triggers ($500M) designed not to constrain Anthropic itself, but to sweep in every startup that might threaten it. The OpenRouter data provides the market context: open-weight models went from 20% of tokens to 80% in roughly two years, and open-source spend grew 3.5x to ~29% of dollars — a trend the closed-model incumbents have strong financial motivation to arrest.",
+      "whatChanged": "Dario Amodei publicly admitted in a blog post that Anthropic personally drove AI legislation in six states, worked hours a day on regulation, and was 'working behind the scenes' to oppose Trump administration AI policy in 2025–2026 — explicitly confirming what Sachs had called a 'conspiracy theory' 18 months earlier.…",
+      "whyItMatters": "If these bills pass with current thresholds, every AI startup and enterprise AI team above trivially low compute budgets inherits Sarbanes-Oxley-style compliance costs, while the five incumbent frontier labs — who can absorb a billion dollars a year in compliance overhead — face no meaningful marginal burden. This…",
+      "beneficiaries": [
+        "Anthropic",
+        "Microsoft (MSFT)",
+        "NVIDIA (NVDA)",
+        "Google (GOOGL)",
+        "SpaceX (private)"
+      ],
+      "atRisk": [
+        "Open-source AI startups / smaller labs",
+        "SoftBank",
+        "OpenAI",
+        "US auto and manufacturing sector",
+        "Hugging Face"
+      ],
+      "numbers": [
+        {
+          "metric": "Open-source share of AI tokens (start of 2025)",
+          "value": "20%",
+          "context": "vs 80% going to closed models (Claude, ChatGPT) at the same time"
+        },
+        {
+          "metric": "Open-source share of AI tokens (current)",
+          "value": "~80%",
+          "context": "Flipped from 20% at start of 2025; closed models now ~20%"
+        },
+        {
+          "metric": "Open-source AI dollar spend growth (last year)",
+          "value": "3.5x",
+          "context": "Starting from ~8% of total spend, ending at ~29%"
+        },
+        {
+          "metric": "Open-source AI dollar spend share (start of period)",
+          "value": "~8%",
+          "context": "Share of total AI spend at the start of the measured year"
+        },
+        {
+          "metric": "Open-source AI dollar spend share (end of period)",
+          "value": "~29%",
+          "context": "Share of total AI spend at end of the measured year per OpenRouter data"
+        }
+      ],
+      "topics": [
+        "Anthropic",
+        "Open-source AI models",
+        "Fed rate policy",
+        "US China trade relations",
+        "NVIDIA (Jensen Huang)",
+        "US AI legislation (TRACE/SAFE AI Acts)"
+      ]
+    },
+    {
       "id": "live-aidaily-1n4dsbt",
       "podcastId": "aidaily",
       "show": "AI Daily",
@@ -833,7 +913,7 @@
       "id": "live-diaryofaceo-1u1m8j",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Tyson Fury vs Anthony Joshua: Face to Face Before the Fight",
+      "title": "16 Years In The Making: The Fight That Nearly Didn't Happen | Tyson Fury & Anthony Joshua",
       "date": "2026-12-09T08:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M99JBM1E2X2PFQE0N3AGA7KX.mp3",
       "summarised": true,
@@ -1257,7 +1337,7 @@
       "id": "live-diaryofaceo-1i198q6",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Love Life! | Dr Tina Seelig",
+      "title": "How to Make Your Own Luck: Stanford's Tina Seelig on Love, Work and Life",
       "date": "2026-12-07T06:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M7SAGPTR0DJK5916F3AQRGZT.mp3",
       "summarised": true,

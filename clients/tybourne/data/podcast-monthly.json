@@ -2276,22 +2276,22 @@
     "label": "Dec '26",
     "longLabel": "December 2026",
     "mtd": true,
-    "episodes": 45,
-    "summarised": 45,
+    "episodes": 46,
+    "summarised": 46,
     "shows": [
       "Stratechery",
       "AI Daily",
       "Odd Lots",
       "diaryofaceo",
       "In Good Company",
+      "All-In",
       "Invest Like the Best",
       "Sources",
       "Acquired",
-      "All-In",
       "Lenny's"
     ],
     "toneCounts": {
-      "cautious": 13,
+      "cautious": 14,
       "mixed": 14,
       "positive": 13,
       "neutral": 1
@@ -2529,6 +2529,16 @@
         "line": "The second week hardened every thread: the ECC vulnerability was confirmed as classically exploitable and the NSA moved from advisory to operational coordination with labs; Anthropic's potential number-theory breakthrough raised power-concentration alarms; Thompson's App Inversion framed Apple's structural AI liability; and the Democratic midterm landslide put NVIDIA in an unprecedented political and legal vice.",
         "episodes": [
           {
+            "id": "live-allin-1bhqnox",
+            "show": "All-In",
+            "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+            "date": "2026-12-12T01:49:00.000Z",
+            "url": "https://allinchamathjason.libsyn.com/anthropic-captures-washington-regulatory-panic-open-source-targeted-fed-hikes-recession-risk",
+            "summarised": true,
+            "tone": "cautious",
+            "line": "Dario Amodei publicly admitted in a blog post that Anthropic personally drove AI legislation in six states, worked hours a day on regulation, and was 'working behind the scenes' to oppose Trump administration AI policy in 2025–2026 — explicitly confirming what Sachs had called a 'conspiracy theory' 18 months earlier.…"
+          },
+          {
             "id": "live-aidaily-1n4dsbt",
             "show": "AI Daily",
             "title": "An AI Pause Is Becoming a Real Possibility",
@@ -2670,7 +2680,7 @@
           {
             "id": "live-diaryofaceo-1u1m8j",
             "show": "diaryofaceo",
-            "title": "Tyson Fury vs Anthony Joshua: Face to Face Before the Fight",
+            "title": "16 Years In The Making: The Fight That Nearly Didn't Happen | Tyson Fury & Anthony Joshua",
             "date": "2026-12-09T08:00:00.000Z",
             "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M99JBM1E2X2PFQE0N3AGA7KX.mp3",
             "summarised": true,
@@ -2740,7 +2750,7 @@
           {
             "id": "live-diaryofaceo-1i198q6",
             "show": "diaryofaceo",
-            "title": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Love Life! | Dr Tina Seelig",
+            "title": "How to Make Your Own Luck: Stanford's Tina Seelig on Love, Work and Life",
             "date": "2026-12-07T06:00:00.000Z",
             "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M7SAGPTR0DJK5916F3AQRGZT.mp3",
             "summarised": true,
@@ -2761,8 +2771,18 @@
     "topics": [
       {
         "name": "Anthropic",
-        "episodes": 6,
+        "episodes": 7,
+        "shows": 4
+      },
+      {
+        "name": "NVIDIA",
+        "episodes": 3,
         "shows": 3
+      },
+      {
+        "name": "OpenAI",
+        "episodes": 3,
+        "shows": 2
       },
       {
         "name": "AWS",
@@ -2770,22 +2790,12 @@
         "shows": 2
       },
       {
-        "name": "NVIDIA",
+        "name": "Google",
         "episodes": 2,
         "shows": 2
       },
       {
         "name": "App Store model",
-        "episodes": 2,
-        "shows": 1
-      },
-      {
-        "name": "Apple's AI strategy",
-        "episodes": 2,
-        "shows": 1
-      },
-      {
-        "name": "OpenAI",
         "episodes": 2,
         "shows": 1
       }
@@ -3047,5 +3057,5 @@
     "at": "2026-12-10T13:16:04.624Z",
     "ok": true
   },
-  "mtdAt": "2026-12-12T05:15:10.075Z"
+  "mtdAt": "2026-12-12T21:40:02.528Z"
 }
