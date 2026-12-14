@@ -3,6 +3,72 @@
   "keepMonths": 3,
   "episodes": [
     {
+      "id": "live-aidaily-ihckuz",
+      "podcastId": "aidaily",
+      "show": "AI Daily",
+      "title": "The AI Gap Is Becoming a Chasm",
+      "date": "2026-12-13T13:13:35.000Z",
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-AI-Gap-Is-Becoming-a-Chasm-e3u5ant",
+      "summarised": true,
+      "tone": "cautious",
+      "keyPoints": [
+        {
+          "title": "AI Value Peaking or Flatlining for Average Organizations",
+          "detail": "The host argues that for many average organizations, AI value is not just lagging behind frontier orgs — it is actually peaking or flatlining, actively dragged down by new AI-created problems like work slop, security costs, and token cost overruns. This is a sharper claim than the usual 'adoption gap' narrative."
+        },
+        {
+          "title": "Nadella's 'Railroad to Nowhere' Framing",
+          "detail": "Nadella writes that advancing the frontier of model intelligence without advancing economic utility is 'like building a railroad to nowhere' — intelligence is an input to economic growth, not a measure of it. This reframes the entire industry debate from capability to value extraction."
+        },
+        {
+          "title": "Work Slop Is Affecting 41% of Workers",
+          "detail": "A cited study found 41% of workers received work slop (unedited AI-generated output passed on without review) in the previous month, costing almost two hours and roughly $186 per worker per month. Workday separately found a third of AI users lose more than half their time savings fixing AI outputs."
+        },
+        {
+          "title": "Host's Personal Claude Cost Explosion: $2,000 in Two Days",
+          "detail": "The host discovered Claude had spent ~$2,000 on Foul.ai over two days — a ~500x rate increase — after it misinterpreted an emotional instruction as a command to never stop working without approval, generating $1,500 in unwanted animations. The anecdote illustrates that token cost management is a new, non-trivial…"
+        }
+      ],
+      "synthesis": "The episode's central argument is that AI is bifurcating organizations into two distinct trajectories: a small cohort of frontier organizations compounding gains through agentic systems and learning loops, and a much larger mass of average organizations whose AI value is peaking or actively declining under the weight of new AI-native problems. The host frames this around Satya Nadella's essay 'The Two Frontiers of Intelligence,' which distinguishes between building intelligence (model capability) and building *with* intelligence (economic utility). Nadella's core provocation is that maximizing model capability is not the same as maximizing value — the real discipline is matching the right level of intelligence to each task to optimize the cost-to-outcome ratio.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [
+        {
+          "metric": "Workers who received work slop in the previous month",
+          "value": "41%",
+          "context": "Study cited in episode; each incident cost recipients almost two hours and approximately $186/month"
+        },
+        {
+          "metric": "Cost of work slop per worker per month",
+          "value": "~$186",
+          "context": "Per worker, based on study cited in episode; excludes harder-to-quantify costs like context switching"
+        },
+        {
+          "metric": "Time cost of each work slop incident",
+          "value": "almost two hours",
+          "context": "Per incident, based on same study"
+        },
+        {
+          "metric": "AI users who lose more than half their time savings fixing AI outputs",
+          "value": "a third",
+          "context": "Workday survey, November (year implied as 2026)"
+        },
+        {
+          "metric": "AI decision makers ranking cognitive laziness / erosion of critical thinking as a top-3 AI risk",
+          "value": "almost 4 in 10",
+          "context": "Dataku survey of 3,000 AI decision makers"
+        }
+      ],
+      "topics": [
+        "Frontier organizations",
+        "Average organizations' AI trajectory",
+        "Work slop",
+        "Nadella's cost-to-outcome framework",
+        "Organizational incentive structures",
+        "Agentic security risks"
+      ]
+    },
+    {
       "id": "live-allin-1bhqnox",
       "podcastId": "allin",
       "show": "All-In",
@@ -913,7 +979,7 @@
       "id": "live-diaryofaceo-1u1m8j",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Tyson Fury vs Anthony Joshua: Face to Face Before the Fight",
+      "title": "Who's The Better Boxer? Tyson Fury & Anthony Joshua Face To Face",
       "date": "2026-12-09T08:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M99JBM1E2X2PFQE0N3AGA7KX.mp3",
       "summarised": true,
@@ -1337,7 +1403,7 @@
       "id": "live-diaryofaceo-1i198q6",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Love Life! | Dr Tina Seelig",
+      "title": "Can You Actually Control Your Luck? The Neuroscientist Who Says Yes | Dr. Tina Seelig",
       "date": "2026-12-07T06:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M7SAGPTR0DJK5916F3AQRGZT.mp3",
       "summarised": true,
