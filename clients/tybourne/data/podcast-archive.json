@@ -3,6 +3,205 @@
   "keepMonths": 3,
   "episodes": [
     {
+      "id": "live-stratechery-1xz3xk9",
+      "podcastId": "stratechery",
+      "show": "Stratechery",
+      "title": "AI Computers",
+      "date": "2026-12-14T11:45:43.000Z",
+      "url": "https://stratechery.com/2026/ai-computers/",
+      "summarised": true,
+      "tone": "mixed",
+      "keyPoints": [
+        {
+          "title": "231-pound computer declared the real 'AI computer'",
+          "detail": "The author argues that his new 231-pound workbench machine — with terrible performance and no keyboard, mouse, or touch — is more of an AI computer than the new MacBook Pro with M5 chips and an OLED screen. The claim inverts conventional hardware metrics entirely."
+        },
+        {
+          "title": "Alexa for Shopping called 'absurd'",
+          "detail": "The author argues it is 'absurd' to think any shopping bot can fill your carts, because the agent that should help you buy is the same one that helped you understand and craft the solution — not a separate transaction-layer service. This is a direct critique of Amazon's AI shopping strategy."
+        },
+        {
+          "title": "AI's real value is as a partner, not a purchaser",
+          "detail": "Drawing on 'Agentic Commerce' and 'Cart Construction,' the author frames AI's highest-value role as working with the user at a higher level of abstraction — like a skilled collaborator named 'Jim' — before any transaction happens. The transactional layer is downstream and secondary."
+        },
+        {
+          "title": "Bench computer framed as 'thickest thin client ever'",
+          "detail": "Riffing on his own 'Thin Is In' piece, the author calls the 231-pound machine the thickest thin client ever — physically massive but conceptually a thin client because its value is as an AI interface, not a compute node. The paradox neatly captures the inversion AI brings to hardware design."
+        }
+      ],
+      "synthesis": "The central argument of this episode is that the most consequential 'AI computer' of the moment is not Apple's new MacBook Pro — with its M5 Pro/Max chips and OLED screen — but a 231-pound workbench computer purpose-built for hands-on, in-context AI assistance. The author's thesis is that the real value of AI lies not in transactional shortcuts (like Alexa for Shopping) but in operating at a higher level of abstraction as a true partner, helping a human understand and craft solutions to real-world problems before any purchasing or execution happens.",
+      "whatChanged": "The author built a 231-pound, low-performance 'bench computer' as a purpose-built AI interface for physical workbench tasks — arguing this, not the M5 MacBook Pro, is the truest 'AI computer' today.",
+      "whyItMatters": "If the dominant AI interaction paradigm for physical/hands-on work requires ambient, always-on, voice-first hardware that is stationary and task-co-located, then the AI hardware market bifurcates — creating a category that Apple's current product roadmap (portable, high-performance, screen-centric) does not address,…",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [
+        {
+          "metric": "Weight of bench computer",
+          "value": "231 pounds",
+          "context": "Author's new workbench AI computer, contrasted with the lightweight new MacBook Pro"
+        },
+        {
+          "metric": "Taps required to take a photo on a phone for AI",
+          "value": "five taps",
+          "context": "Friction involved in using a smartphone as an AI interface at a physical workbench"
+        }
+      ],
+      "topics": [
+        "Apple MacBook Pro",
+        "Bench computer concept",
+        "Alexa for Shopping",
+        "Phone as AI interface",
+        "AI as partner/agent"
+      ]
+    },
+    {
+      "id": "live-oddlots-1rpjw1n",
+      "podcastId": "oddlots",
+      "show": "Odd Lots",
+      "title": "Lina Khan on the Right Way to Regulate AI",
+      "date": "2026-12-14T09:00:00.000Z",
+      "url": "https://omny.fm/shows/odd-lots/lina-khan-on-the-right-way-to-regulate-ai",
+      "summarised": true,
+      "tone": "cautious",
+      "keyPoints": [
+        {
+          "title": "Antitrust exemption ask is 'suspicious,' not necessary",
+          "detail": "Khan states that existing FTC/DOJ guidance issued well over a decade ago already permits industry safety coordination (e.g., on cybersecurity) without antitrust liability, making the AI labs' push for a broad exemption legally unjustified. She says it 'strikes me as suspicious when firms all start getting together…"
+        },
+        {
+          "title": "National champion argument undermined by NVIDIA export-control evasion",
+          "detail": "Khan argues the best evidence against the national champion defense is NVIDIA itself — the firm held up as the U.S. AI hardware champion is simultaneously the one 'supposedly sidestepping export controls,' showing monopolies serve shareholders, not the national interest."
+        },
+        {
+          "title": "Google using search monopoly to coerce AI training data consent",
+          "detail": "Khan describes reports that Google told publishers they could only opt out of AI model training data if they also opted out of being listed in search — a coercive bundling that exploits its search monopoly. She argues this directly contradicts the judge's weak remedy rationale that AI competition would discipline…"
+        },
+        {
+          "title": "Current FTC enforcement characterized as 'pay to play, more corrupt'",
+          "detail": "Khan says the libertarian/oligarchic wing of the Trump administration won out 'pretty decisively,' and that enforcement has 'redounded to a kind of pay to play, more corrupt system' — placing the critique beyond antitrust theory into institutional corruption territory."
+        }
+      ],
+      "synthesis": "Lina Khan's central argument is that AI is replaying tech monopoly formation — but with legacy incumbents co-opting the new wave through investment and coercive bundling rather than being displaced by it. The clearest example she cites is Google: found guilty of monopolizing search, handed a weak remedy on the assumption AI would discipline it, yet now reportedly conditioning publishers' search-listing opt-out on their consent to AI training data use. That single conduct pattern, if accurate, invalidates the judge's premise and raises the probability of a much more interventionist second act for search antitrust.",
+      "whatChanged": "The judge in the DOJ v. Google search monopolization case issued a strong liability finding but a weak remedy, explicitly reasoning that AI competition would naturally discipline Google — yet Google is now reportedly using its search monopoly to coerce publishers into accepting AI training data use, undermining the…",
+      "whyItMatters": "If Google can leverage search dominance to bootstrap AI market position unchecked, the competitive pressure that justified a light-touch remedy disappears, raising the probability of regulatory re-engagement (structural separation, interoperability mandates) that would directly affect Google's AI and search business…",
+      "beneficiaries": [
+        "Open-source / open-weights AI projects (e.g., Hugging Face ecosystem)",
+        "AI startups and new entrants",
+        "New York City (via NYC EDC deals)"
+      ],
+      "atRisk": [
+        "NVIDIA (NVDA)",
+        "Google (GOOGL)",
+        "Microsoft / OpenAI partnership",
+        "Amazon / Anthropic partnership"
+      ],
+      "numbers": [
+        {
+          "metric": "NYC investment in NYU quantum lab",
+          "value": "close to $30 million",
+          "context": "City investment as part of a deal that also includes a 15% share of future revenue from commercialized IP and board seats"
+        },
+        {
+          "metric": "NYC revenue share from NYU quantum lab IP",
+          "value": "15%",
+          "context": "Percentage of future commercialized IP revenue the city receives in exchange for the ~$30M investment"
+        },
+        {
+          "metric": "Texts received about running for president/political office",
+          "value": "under 10",
+          "context": "Lina Khan's estimate of texts received in 36 hours after AOC announced she is running, speculating Khan should run"
+        },
+        {
+          "metric": "Years since FTC/DOJ safety-coordination guidance was issued",
+          "value": "well over a decade ago",
+          "context": "Guidance noting industry coordination on cybersecurity/safety does not ordinarily violate antitrust laws"
+        }
+      ],
+      "topics": [
+        "AI antitrust exemption push",
+        "National champion strategy",
+        "Current FTC enforcement",
+        "Open-source / open-weights AI",
+        "NYC public investment model",
+        "Google's AI strategy"
+      ]
+    },
+    {
+      "id": "live-diaryofaceo-5kjdtd",
+      "podcastId": "diaryofaceo",
+      "show": "diaryofaceo",
+      "title": "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston",
+      "date": "2026-12-14T06:00:00.000Z",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M9GMS9TZ6928C9C3XN7QC1S4.mp3",
+      "summarised": true,
+      "tone": "mixed",
+      "keyPoints": [
+        {
+          "title": "Johnston's core claim: 65 facts about Jesus without opening the Bible",
+          "detail": "Johnston states he can establish 65 facts about the birth, life, miracles, death, burial, and resurrection of Jesus using only non-biblical sources — artifacts, Roman records, and archaeology — framing the Christian faith as uniquely testable among world religions."
+        },
+        {
+          "title": "Messianic prophecy probability: 1 in 10 to the 45th power",
+          "detail": "Johnston calculates that the mathematical probability of all 22 Isaiah messianic prophecies being fulfilled by chance in one historical individual is 1 in 10 to the 45th power, citing this as the response to Bartlett's 'law of large numbers' objection."
+        },
+        {
+          "title": "God omniscience and original sin: Bartlett's 'setup' argument",
+          "detail": "Bartlett argues that an omniscient God who created Adam and Eve knowing they would sin, then condemned all humanity for it, with hell as the penalty for non-belief, sounds 'immoral' — 'like a bit of a setup.' Johnston responds that genuine agency (not robotic programming) requires the possibility of disobedience, and…"
+        },
+        {
+          "title": "Shroud cannot be reproduced — STURP physicists from Sandia Labs and Los Alamos",
+          "detail": "Johnston claims physicists with weapons clearances from Sandia Labs and Los Alamos proved the shroud's image cannot be made by human hands and is only 0.02 microns thin, while the blood (which predates the image) absorbs all the way through — a distinction no medieval forger could have known or achieved."
+        }
+      ],
+      "synthesis": "The episode is structured as an extended evidential tour in which Dr. Jeremiah Johnston — Oxford-trained New Testament scholar and self-described 'Christian Indiana Jones' — attempts to move host Steven Bartlett from curious agnosticism toward conviction, entirely on historical and scientific grounds rather than faith. Johnston's central claim is that he can establish 65 facts about Jesus's life, death, and resurrection without opening the Bible, anchoring the case in physical artifacts (the Shroud of Turin, a first-century crucifixion nail, Roman coins, the Isaiah Scroll facsimile, the 'Jesus Cup'), Roman historical records, and the mathematical improbability of 22 Isaiah messianic prophecies all being fulfilled in one person — which he calculates at 1 in 10 to the 45th power.",
+      "whatChanged": "Johnston presents the Shroud of Turin not merely as a religious relic but as scientific proof of the physical bodily resurrection, citing STURP physicists from Sandia Labs and Los Alamos who concluded the image cannot be reproduced by human hands — directly contradicting the mainstream scientific consensus established…",
+      "whyItMatters": "If the shroud's authenticity debate is re-opened by credentialed scientists (as Johnston claims), it shifts the resurrection argument from pure theology into empirical science — a move that, if accepted, would have downstream effects on apologetics, Christian evangelism strategy, and potentially on how secular media…",
+      "beneficiaries": [
+        "Christian apologetics community",
+        "Dr. Jeremiah Johnston",
+        "Skeptical / agnostic listeners"
+      ],
+      "atRisk": [
+        "1988 radiocarbon dating consensus on the Shroud of Turin",
+        "Listeners with unexamined faith or unfaith"
+      ],
+      "numbers": [
+        {
+          "metric": "Number of podcast guests referenced",
+          "value": "700",
+          "context": "Steven Bartlett's total guest count on Diary of the CEO at time of recording"
+        },
+        {
+          "metric": "Daily Christian conversions worldwide",
+          "value": "70,000 people a day",
+          "context": "Johnston's figure for global rate of people coming to faith in Jesus Christ"
+        },
+        {
+          "metric": "Great Isaiah Scroll facsimiles in existence",
+          "value": "49",
+          "context": "Total number of facsimiles of the Great Isaiah Scroll worldwide"
+        },
+        {
+          "metric": "Great Isaiah Scroll length",
+          "value": "24 feet",
+          "context": "Physical length of the Great Isaiah Scroll"
+        },
+        {
+          "metric": "Isaiah scroll dating (copy)",
+          "value": "200 BC to 125 BC",
+          "context": "Date range of the Qumran copy of the Isaiah scroll discovered in 1947"
+        }
+      ],
+      "topics": [
+        "Shroud of Turin",
+        "Historical Jesus evidence",
+        "Biblical gender equality",
+        "Original sin / hell doctrine",
+        "Christian faith as life framework",
+        "Messianic prophecy argument"
+      ]
+    },
+    {
       "id": "live-aidaily-ihckuz",
       "podcastId": "aidaily",
       "show": "AI Daily",
@@ -979,7 +1178,7 @@
       "id": "live-diaryofaceo-1u1m8j",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Who's The Better Boxer? Tyson Fury & Anthony Joshua Face To Face",
+      "title": "Tyson Fury vs Anthony Joshua: Face to Face Before the Fight",
       "date": "2026-12-09T08:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M99JBM1E2X2PFQE0N3AGA7KX.mp3",
       "summarised": true,
@@ -1403,7 +1602,7 @@
       "id": "live-diaryofaceo-1i198q6",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Can You Actually Control Your Luck? The Neuroscientist Who Says Yes | Dr. Tina Seelig",
+      "title": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Love Life! | Dr Tina Seelig",
       "date": "2026-12-07T06:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M7SAGPTR0DJK5916F3AQRGZT.mp3",
       "summarised": true,
