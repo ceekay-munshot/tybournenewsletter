@@ -3,6 +3,256 @@
   "keepMonths": 3,
   "episodes": [
     {
+      "id": "live-aidaily-4l8pdl",
+      "podcastId": "aidaily",
+      "show": "AI Daily",
+      "title": "The Two Great Fears Driving the AI Debate",
+      "date": "2026-12-16T22:07:57.000Z",
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Two-Great-Fears-Driving-the-AI-Debate-e3uddio",
+      "summarised": true,
+      "tone": "cautious",
+      "keyPoints": [
+        {
+          "title": "UK PM Burnham's 'weeks or months' catastrophe warning",
+          "detail": "Andy Burnham told G20 reporters 'it is clear we are potentially months, possibly weeks away from quite a dangerous incident' — a claim the host explicitly questions, noting it rests on public fear rather than stated intelligence assessments, and is particularly consequential because the UK holds the G20 presidency."
+        },
+        {
+          "title": "LessWrong 'All I Want for Christmas is a Mass Casualty AI Incident' post",
+          "detail": "User Philip Harker posted an essay on LessWrong explicitly wishing for an AI-related event causing injuries and deaths to shift public opinion, framing it as a 'trade of lives' worth considering given existential AI risk. The post received negative karma and was retracted within days, but Taylor Lorenz warned it…"
+        },
+        {
+          "title": "Trump rejects global AI governance at G20",
+          "detail": "Trump told G20 leaders 'The United States totally rejects any attempt to construct a globalist regime or restrict or overregulate superintelligence,' explicitly rejecting Carney's Technology Stability Board and declaring that the US and China would decide the future of superintelligence between themselves."
+        },
+        {
+          "title": "Ramez Naam introduces 'P Orwell' as a counterweight to 'P doom'",
+          "detail": "Climate investor Ramez Naam coined the term P Orwell — the probability AI safety fears justify authoritarian policies — and said recent policy chatter had 'increased my P Orwell quite a bit,' analogizing proposed restrictions to banning the printing press or creating a government book registry."
+        }
+      ],
+      "synthesis": "The episode's central argument is that the AI policy debate has entered a new, more dangerous phase — not because AI catastrophe is imminent, but because apocalyptic rhetoric is driving policy that may itself be the greatest threat. G20 leaders in Miami, led by UK PM Andy Burnham and Finnish President Alexander Stubb, made near-certain predictions of AI catastrophe within weeks or months, while the structural basis for those claims — intelligence assessments, specific threat models — was largely absent. Host Nathaniel Whittemore pointedly asks whether governments acting on 'people's fears' rather than their own intelligence calculus is a sound basis for regulation.",
+      "whatChanged": "OpenAI formally proposed a new US federal AI regulatory agency (an 'FDA for AI') at the same moment the G20 convened with apocalyptic rhetoric and Congress introduced the TRACE Act's KYC requirements for open-weight models — marking the transition from AI policy debate to concrete legislative and institutional…",
+      "whyItMatters": "If a federal AI agency is established along OpenAI's proposed lines, or if open-source model distribution is gated behind identity verification, the regulatory architecture would almost certainly entrench incumbent frontier labs (OpenAI, Anthropic, Google DeepMind) while foreclosing open-source competition —…",
+      "beneficiaries": [
+        "OpenAI",
+        "Anthropic",
+        "AI insurance underwriters"
+      ],
+      "atRisk": [
+        "Open-source AI ecosystem (Hugging Face, Meta's open-weight models)",
+        "Foreign-born AI researchers in the US",
+        "Global AI governance frameworks"
+      ],
+      "numbers": [
+        {
+          "metric": "Peggy Noonan's predicted AI inflection year",
+          "value": "2027",
+          "context": "Wall Street Journal column predicting 'AI's Three Mile Island' will occur in 2027"
+        },
+        {
+          "metric": "Finnish President Stubb's AI catastrophe timeline",
+          "value": "within the next six months",
+          "context": "Prediction made to G20 leaders at the Miami summit"
+        },
+        {
+          "metric": "UK PM Burnham's dangerous incident timeline",
+          "value": "months, possibly weeks",
+          "context": "Statement to reporters at the G20 summit in Miami"
+        },
+        {
+          "metric": "OpenAI sponsorship pipeline",
+          "value": "Q1 fully booked; now in Q2 and Q3 of next year",
+          "context": "Host announcement about show sponsorship availability"
+        },
+        {
+          "metric": "LessWrong post proposed casualty threshold",
+          "value": "some injuries, perhaps some deaths",
+          "context": "Philip Harker's retracted post on the minimum AI incident size needed to shift public opinion"
+        }
+      ],
+      "topics": [
+        "G20 AI rhetoric",
+        "TRACE Act",
+        "OpenAI federal agency proposal",
+        "P Orwell / power concentration risk",
+        "insurance-based AI governance",
+        "open-source AI models"
+      ]
+    },
+    {
+      "id": "live-allin-d297gl",
+      "podcastId": "allin",
+      "show": "All-In",
+      "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+      "date": "2026-12-16T17:00:00.000Z",
+      "url": "https://allinchamathjason.libsyn.com/andy-jassy-amazons-ai-buildout-1t-aws-open-source-nyc-vs-amazon-the-data-center-fight",
+      "summarised": true,
+      "tone": "positive",
+      "keyPoints": [
+        {
+          "title": "AWS AI revenue 440x faster than original AWS cloud ramp",
+          "detail": "Jassy states AWS AI revenue already exceeds $25B annual run rate in its first three years, which he calculates as approximately 440 times faster than the $57M run rate AWS had in its own first three years — a figure he uses to anchor the trillion-dollar revenue projection."
+        },
+        {
+          "title": "$1 trillion AWS revenue target — first in business history",
+          "detail": "Jassy says Amazon believes AWS will surpass $1 trillion in annual revenue run rate over the next ten to twenty years, and that Amazon has a chance to have two trillion-dollar revenue businesses simultaneously (retail and AWS) — something that has never existed before."
+        },
+        {
+          "title": "Cyber risk from AI-accelerated vulnerability discovery is Jassy's top near-term concern",
+          "detail": "Jassy says the real and present danger is AI-powered vulnerability discovery: models are finding software flaws at an exponentially higher rate, but most large enterprises patch in weeks or months. He explicitly says this is 'not a theoretical risk,' contrasting it with the more distant sci-fi threat of malicious AI…"
+        },
+        {
+          "title": "Ergo: Amazon's open-weights model framed as geopolitical necessity",
+          "detail": "Jassy says all leading open-weights model providers have been Chinese companies, creating regulatory and practical risk for Western enterprises. Ergo — Amazon's new open-weights reasoning model — is explicitly designed to fill that gap, claiming best performance among open-weights models and pricing meaningfully below…"
+        }
+      ],
+      "synthesis": "Andy Jassy's central argument is that AWS is not merely a cloud business riding an AI wave — it is on a trajectory to become the first trillion-dollar revenue business in history, driven by a conviction that every enterprise application will be rebuilt around AI inference within three to five years. The data point anchoring this claim is striking: AWS AI revenue alone already runs at over $25B annually, which Jassy says is 440 times faster than what he thought was a fast start in AWS's first three years ($57M run rate). The two-sided barbell — frontier AI labs consuming massive compute on one end, enterprises extracting cost/productivity gains on the other — leaves the fat middle (production enterprise apps) almost entirely unrewritten, which Jassy frames as the largest untapped runway.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [
+        {
+          "metric": "AWS first three years revenue run rate (original cloud)",
+          "value": "$57M annual revenue run rate",
+          "context": "What Amazon considered a fast start in AWS's first three years, used as the baseline for the 440x comparison"
+        },
+        {
+          "metric": "AWS AI revenue annual run rate",
+          "value": "over $25B",
+          "context": "AI-specific AWS revenue in Q2; first three years of the generative AI wave; excludes non-AI AWS revenue"
+        },
+        {
+          "metric": "AI revenue growth vs. original AWS growth",
+          "value": "~440 times faster",
+          "context": "Comparing the first three years of GenAI AWS revenue ramp to the first three years of the original AWS cloud ramp"
+        },
+        {
+          "metric": "Amazon AWS revenue backlog",
+          "value": "roughly $580B",
+          "context": "Total AWS contracted backlog; Jassy notes it is well-diversified unlike some competitors where most backlog is concentrated in a couple of customers"
+        },
+        {
+          "metric": "Fortune 1000 Bedrock usage",
+          "value": "about 80%",
+          "context": "Share of Fortune 1000 companies using Amazon Bedrock in a meaningful way"
+        }
+      ],
+      "topics": [
+        "AWS AI growth",
+        "Open-source / open-weights AI",
+        "NYC Delivery Protection Act",
+        "Data center environmental criticism"
+      ]
+    },
+    {
+      "id": "live-sources-1tyx2tm",
+      "podcastId": "sources",
+      "show": "Sources",
+      "title": "Patrick and John Collison on OpenRouter and the future of Stripe",
+      "date": "2026-12-16T16:38:21.000Z",
+      "url": "https://sources.news/p/patrick-john-collison-ai-openrouter-future-stripe",
+      "summarised": true,
+      "tone": "mixed",
+      "keyPoints": [
+        {
+          "title": "OpenRouter acquisition price and explosive post-deal growth",
+          "detail": "Stripe bought OpenRouter for over $7 billion — its largest deal ever — and token volume on the platform is up 125% per week since the August announcement. This frames the entire conversation about Stripe's AI strategy."
+        },
+        {
+          "title": "Token fraud as the AI parallel to financial fraud",
+          "detail": "Patrick draws a precise symmetry: businesses already fight financial fraud on Stripe, and now they face 'token fraud' because tokens have fungible exchange value. He argues Stripe's 15-year institutional knowledge in financial fraud maps directly onto AI token governance."
+        },
+        {
+          "title": "2027 as the year of enterprise token capital allocation",
+          "detail": "John argues that until now, companies have been in a 'token spend leaderboard' phase — spending more without ROI frameworks — and predicts 2027 will be when CFOs demand real capital allocation discipline for AI token budgets, with OpenRouter positioned as the infrastructure layer for that."
+        },
+        {
+          "title": "New firm creation up ~80% YoY — most underreported macro dynamic",
+          "detail": "Patrick says Stripe's internal data shows new business launches are up roughly 80% year-over-year, and unlike the COVID-era inflection, average revenue per new firm has also grown substantially. He calls this the most underreported macroeconomic dynamic in the US."
+        }
+      ],
+      "synthesis": "Patrick and John Collison's central argument is that the AI moment is not something happening *to* humanity but a profound test of collective agency — and that Stripe's acquisition of OpenRouter ($7B+) is a direct bet on the thesis that intelligence allocation mirrors capital allocation. Just as companies spent years learning to optimize financial capital, John argues that 2027 will be the year CFOs demand ROI frameworks for token spend; right now, the dynamic resembles a CMO who was given a $10M marketing budget and comes back having spent $40M with vague claims of good ROI.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [
+        {
+          "metric": "Stripe acquisition price for OpenRouter",
+          "value": "over $7,000,000,000",
+          "context": "Described as the largest deal Stripe has ever done"
+        },
+        {
+          "metric": "OpenRouter token volume growth post-acquisition announcement",
+          "value": "up 125% per week",
+          "context": "From the time the deal was announced in August"
+        },
+        {
+          "metric": "Average number of AI models used per OpenRouter user",
+          "value": "12 models",
+          "context": "And growing; illustrates the multipolar AI usage pattern"
+        },
+        {
+          "metric": "Forbes AI 50 companies that are Stripe customers",
+          "value": "88%",
+          "context": "For revenue processing, cited as evidence of Stripe's centrality in the AI sector"
+        },
+        {
+          "metric": "New firm creation growth rate",
+          "value": "up ~80% year over year",
+          "context": "Stripe internal data; described as a complete discontinuity vs. historical baseline, observed globally over last ~18 months"
+        }
+      ],
+      "topics": [
+        "OpenRouter acquisition",
+        "New firm creation / entrepreneurship",
+        "Agentic commerce",
+        "Handoverism / AI control transfer",
+        "Public market constraints for high-growth companies"
+      ]
+    },
+    {
+      "id": "live-stratechery-1xz3ybu",
+      "podcastId": "stratechery",
+      "show": "Stratechery",
+      "title": "Skydive, The Transition Period, Claude Widgets",
+      "date": "2026-12-16T11:00:00.000Z",
+      "url": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
+      "summarised": true,
+      "tone": "mixed",
+      "keyPoints": [
+        {
+          "title": "Claude Widgets as a platform-layer insurgency",
+          "detail": "Anthropic's Claude Widgets embeds Claude directly into the UI layer of third-party apps, a quiet move the host frames as more strategically significant than any hardware stunt because it contests the OS-level chokepoint."
+        },
+        {
+          "title": "Claude Widgets is an embarrassment for Apple",
+          "detail": "The host explicitly labels Claude Widgets an embarrassment for Apple, pointing to the contrast between Anthropic's concrete AI-distribution move and Apple's failure to field a credible AI platform story."
+        },
+        {
+          "title": "The 'transition period' as a contested platform moment",
+          "detail": "The episode frames the current moment as a transition period where the dominant platform layer — OS vendor vs. AI model provider — is genuinely unsettled, with real money and leverage at stake."
+        },
+        {
+          "title": "Control of the UI layer as the new competitive prize",
+          "detail": "The non-obvious insight is that whoever owns the in-app UI layer owns the next platform; Claude Widgets is Anthropic's bid to claim that prize before Apple can respond."
+        }
+      ],
+      "synthesis": "The episode's central argument is that Skydive's strategic weight is less than its spectacle suggests, while Anthropic's Claude Widgets move is quietly the more consequential development — and a pointed embarrassment for Apple. The host reasons that Skydive, however technically dazzling, is ultimately a marketing and distribution play for whatever product it anchors, whereas Claude Widgets represents a structural platform shift: Anthropic inserting its model directly into the UI layer of third-party apps, a move that bypasses the traditional app-store gatekeeping that Apple has built its services revenue on.",
+      "whatChanged": "Anthropic launched Claude Widgets, embedding Claude's AI capabilities directly into the UI layer of third-party apps — a move the host frames as a concrete attempt to displace the OS as the dominant platform chokepoint, arriving precisely as Apple has failed to field a credible AI platform of its own.",
+      "whyItMatters": "If model providers can own the in-app UI layer at scale, Apple's services revenue model — which depends on being the indispensable distribution and framework layer — faces structural compression from below, independent of any hardware competition.",
+      "beneficiaries": [
+        "Anthropic"
+      ],
+      "atRisk": [
+        "Apple"
+      ],
+      "numbers": [],
+      "topics": [
+        "Skydive",
+        "Claude Widgets",
+        "Anthropic",
+        "Apple",
+        "AI transition period"
+      ]
+    },
+    {
       "id": "live-ingoodcompany-q0j0a3",
       "podcastId": "ingoodcompany",
       "show": "In Good Company",
@@ -430,7 +680,7 @@
       "show": "diaryofaceo",
       "title": "Was Jesus Real? New Testament Scholar Jeremiah Johnston on the Evidence",
       "date": "2026-12-14T06:00:00.000Z",
-      "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M9GMS9TZ6928C9C3XN7QC1S4.mp3",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M9GMS9TZ6928C9C3XN7QC1S4.mp3",
       "summarised": true,
       "tone": "mixed",
       "keyPoints": [
@@ -844,7 +1094,7 @@
       "show": "diaryofaceo",
       "title": "Most Replayed Moment: How To Get Ahead Before The New Year Even Starts! James Clear",
       "date": "2026-12-11T06:00:00.000Z",
-      "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M8YKEEQV24F16PJT79QN6CXG.mp3",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M8YKEEQV24F16PJT79QN6CXG.mp3",
       "summarised": true,
       "tone": "positive",
       "keyPoints": [
@@ -1478,7 +1728,7 @@
       "show": "diaryofaceo",
       "title": "16 Years In The Making: The Fight That Nearly Didn't Happen | Tyson Fury & Anthony Joshua",
       "date": "2026-12-09T08:00:00.000Z",
-      "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M99JBM1E2X2PFQE0N3AGA7KX.mp3",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M99JBM1E2X2PFQE0N3AGA7KX.mp3",
       "summarised": true,
       "tone": "positive",
       "keyPoints": [
@@ -1900,9 +2150,9 @@
       "id": "live-diaryofaceo-1i198q6",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Can You Actually Control Your Luck? The Neuroscientist Who Says Yes | Dr. Tina Seelig",
+      "title": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Love Life! | Dr Tina Seelig",
       "date": "2026-12-07T06:00:00.000Z",
-      "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M7SAGPTR0DJK5916F3AQRGZT.mp3",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M7SAGPTR0DJK5916F3AQRGZT.mp3",
       "summarised": true,
       "keyPoints": [
         {
