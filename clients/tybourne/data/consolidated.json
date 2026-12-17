@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:48:26.675Z",
+  "generatedAt": "2026-12-17T04:50:35.223Z",
   "client": {
     "id": "tybourne",
     "name": "Tybourne Global Holdings",
@@ -2868,15 +2868,124 @@
       "comparison": "QoQ",
       "thisPeriodLabel": "Q4 '26 (QTD)",
       "lastPeriodLabel": "Q3 '26",
-      "thisValue": 2.33,
+      "thisValue": 2.34,
       "lastValue": 2.45,
-      "changePct": -0.04897959183673473,
-      "changeAbs": -0.1200000000000001,
+      "changePct": -0.0448979591836736,
+      "changeAbs": -0.11000000000000032,
       "direction": "down",
-      "asOf": "2026-12-14T00:00:00.000Z",
+      "asOf": "2026-12-15T00:00:00.000Z",
       "isStale": false,
-      "breakdown": [],
-      "summary": "Quarter-on-quarter input price down 4.9% (output -3.2%). List prices are otherwise flat month-to-month.",
+      "breakdown": [
+        {
+          "label": "DeepSeek",
+          "thisValue": 0.235,
+          "lastValue": 0.27712264150943394,
+          "changePct": -0.152,
+          "direction": "down",
+          "bigMove": true,
+          "prevChangePct": 0.052,
+          "prevDirection": "up",
+          "prevValue": 0.26342456417246574,
+          "series": [
+            {
+              "label": "Q3 '26",
+              "value": null,
+              "changePct": 0.052,
+              "changeAbs": null,
+              "direction": "up"
+            },
+            {
+              "label": "Q4 '26 (QTD)",
+              "value": 0.235,
+              "changePct": -0.152,
+              "changeAbs": null,
+              "direction": "down"
+            }
+          ]
+        },
+        {
+          "label": "Google",
+          "thisValue": 0.62,
+          "lastValue": 0.625,
+          "changePct": -0.008,
+          "direction": "down",
+          "bigMove": false,
+          "prevChangePct": -0.002,
+          "prevDirection": "down",
+          "prevValue": 0.62625250501002,
+          "series": [
+            {
+              "label": "Q3 '26",
+              "value": null,
+              "changePct": -0.002,
+              "changeAbs": null,
+              "direction": "down"
+            },
+            {
+              "label": "Q4 '26 (QTD)",
+              "value": 0.62,
+              "changePct": -0.008,
+              "changeAbs": null,
+              "direction": "down"
+            }
+          ]
+        },
+        {
+          "label": "OpenAI",
+          "thisValue": 4.258,
+          "lastValue": 4.253746253746254,
+          "changePct": 0.001,
+          "direction": "up",
+          "bigMove": false,
+          "prevChangePct": 0,
+          "prevDirection": "flat",
+          "prevValue": 4.253746253746254,
+          "series": [
+            {
+              "label": "Q3 '26",
+              "value": null,
+              "changePct": 0,
+              "changeAbs": null,
+              "direction": "flat"
+            },
+            {
+              "label": "Q4 '26 (QTD)",
+              "value": 4.258,
+              "changePct": 0.001,
+              "changeAbs": null,
+              "direction": "up"
+            }
+          ]
+        },
+        {
+          "label": "Anthropic",
+          "thisValue": 5.102,
+          "lastValue": 5.102,
+          "changePct": 0,
+          "direction": "flat",
+          "bigMove": false,
+          "prevChangePct": 0,
+          "prevDirection": "flat",
+          "prevValue": 5.102,
+          "series": [
+            {
+              "label": "Q3 '26",
+              "value": null,
+              "changePct": 0,
+              "changeAbs": null,
+              "direction": "flat"
+            },
+            {
+              "label": "Q4 '26 (QTD)",
+              "value": 5.102,
+              "changePct": 0,
+              "changeAbs": null,
+              "direction": "flat"
+            }
+          ]
+        }
+      ],
+      "summary": "Quarter-on-quarter input price down 4.5% (output -3.1%); biggest move: DeepSeek -15.2%. List prices are otherwise flat month-to-month.",
       "sourceName": "pricepertoken.com / getdeploying.com",
       "sourceUrl": "https://ai-compute-pricing.pages.dev/",
       "dashboardUrl": "https://ai-compute-pricing.pages.dev/",
@@ -2917,14 +3026,123 @@
           "available": true,
           "thisPeriodLabel": "Q4 '26 (QTD)",
           "lastPeriodLabel": "Q3 '26",
-          "thisValue": 2.33,
+          "thisValue": 2.34,
           "lastValue": 2.45,
-          "changePct": -0.04897959183673473,
-          "changeAbs": -0.1200000000000001,
+          "changePct": -0.0448979591836736,
+          "changeAbs": -0.11000000000000032,
           "direction": "down",
           "bigMove": false,
-          "breakdown": [],
-          "summary": "Quarter-on-quarter input price down 4.9% (output -3.2%). List prices are otherwise flat month-to-month.",
+          "breakdown": [
+            {
+              "label": "DeepSeek",
+              "thisValue": 0.235,
+              "lastValue": 0.27712264150943394,
+              "changePct": -0.152,
+              "direction": "down",
+              "bigMove": true,
+              "prevChangePct": 0.052,
+              "prevDirection": "up",
+              "prevValue": 0.26342456417246574,
+              "series": [
+                {
+                  "label": "Q3 '26",
+                  "value": null,
+                  "changePct": 0.052,
+                  "changeAbs": null,
+                  "direction": "up"
+                },
+                {
+                  "label": "Q4 '26 (QTD)",
+                  "value": 0.235,
+                  "changePct": -0.152,
+                  "changeAbs": null,
+                  "direction": "down"
+                }
+              ]
+            },
+            {
+              "label": "Google",
+              "thisValue": 0.62,
+              "lastValue": 0.625,
+              "changePct": -0.008,
+              "direction": "down",
+              "bigMove": false,
+              "prevChangePct": -0.002,
+              "prevDirection": "down",
+              "prevValue": 0.62625250501002,
+              "series": [
+                {
+                  "label": "Q3 '26",
+                  "value": null,
+                  "changePct": -0.002,
+                  "changeAbs": null,
+                  "direction": "down"
+                },
+                {
+                  "label": "Q4 '26 (QTD)",
+                  "value": 0.62,
+                  "changePct": -0.008,
+                  "changeAbs": null,
+                  "direction": "down"
+                }
+              ]
+            },
+            {
+              "label": "OpenAI",
+              "thisValue": 4.258,
+              "lastValue": 4.253746253746254,
+              "changePct": 0.001,
+              "direction": "up",
+              "bigMove": false,
+              "prevChangePct": 0,
+              "prevDirection": "flat",
+              "prevValue": 4.253746253746254,
+              "series": [
+                {
+                  "label": "Q3 '26",
+                  "value": null,
+                  "changePct": 0,
+                  "changeAbs": null,
+                  "direction": "flat"
+                },
+                {
+                  "label": "Q4 '26 (QTD)",
+                  "value": 4.258,
+                  "changePct": 0.001,
+                  "changeAbs": null,
+                  "direction": "up"
+                }
+              ]
+            },
+            {
+              "label": "Anthropic",
+              "thisValue": 5.102,
+              "lastValue": 5.102,
+              "changePct": 0,
+              "direction": "flat",
+              "bigMove": false,
+              "prevChangePct": 0,
+              "prevDirection": "flat",
+              "prevValue": 5.102,
+              "series": [
+                {
+                  "label": "Q3 '26",
+                  "value": null,
+                  "changePct": 0,
+                  "changeAbs": null,
+                  "direction": "flat"
+                },
+                {
+                  "label": "Q4 '26 (QTD)",
+                  "value": 5.102,
+                  "changePct": 0,
+                  "changeAbs": null,
+                  "direction": "flat"
+                }
+              ]
+            }
+          ],
+          "summary": "Quarter-on-quarter input price down 4.5% (output -3.1%); biggest move: DeepSeek -15.2%. List prices are otherwise flat month-to-month.",
           "prevLabel": "Q2 '26",
           "prevValue": 2.39,
           "prevChangePct": 0.02510460251046027,
@@ -2940,9 +3158,9 @@
             },
             {
               "label": "Q4 '26 (QTD)",
-              "value": 2.33,
-              "changePct": -0.04897959183673473,
-              "changeAbs": -0.1200000000000001,
+              "value": 2.34,
+              "changePct": -0.0448979591836736,
+              "changeAbs": -0.11000000000000032,
               "direction": "down"
             }
           ]
@@ -2950,7 +3168,12 @@
       ],
       "breakdownNoun": "provider",
       "changeNoun": "Price change",
-      "insights": [],
+      "insights": [
+        {
+          "title": "Biggest price cut — DeepSeek",
+          "body": "-15.2% input · share +16.98pp"
+        }
+      ],
       "prevLabel": "Q2 '26",
       "prevValue": 2.39,
       "prevChangePct": 0.02510460251046027,
@@ -2966,9 +3189,9 @@
         },
         {
           "label": "Q4 '26 (QTD)",
-          "value": 2.33,
-          "changePct": -0.04897959183673473,
-          "changeAbs": -0.1200000000000001,
+          "value": 2.34,
+          "changePct": -0.0448979591836736,
+          "changeAbs": -0.11000000000000032,
           "direction": "down"
         }
       ]
@@ -14407,7 +14630,7 @@
       "changePct": 0.20586815971357914,
       "changeAbs": 43125209118908,
       "direction": "up",
-      "asOf": "2026-12-16T23:48:10.239Z",
+      "asOf": "2026-12-17T04:50:16.601Z",
       "isStale": false,
       "breakdown": [
         {
@@ -16062,7 +16285,7 @@
             "Top Gemini model on OpenRouter: Gemini 4 Neon 1118, ranked #13 by tokens.",
             "Consumer app downloads (UBS): Gemini 25.9% — #2 behind ChatGPT null% and ahead of Claude null%."
           ],
-          "asOf": "2026-12-16T23:48:10.314Z"
+          "asOf": "2026-12-17T04:50:16.721Z"
         }
       ],
       "prevLabel": "Oct '26",
