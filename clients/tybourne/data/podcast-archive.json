@@ -3,6 +3,123 @@
   "keepMonths": 3,
   "episodes": [
     {
+      "id": "live-stratechery-1xz3yeo",
+      "podcastId": "stratechery",
+      "show": "Stratechery",
+      "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+      "date": "2026-12-17T11:00:00.000Z",
+      "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+      "summarised": true,
+      "tone": "positive",
+      "keyPoints": [
+        {
+          "title": "Bezos's succession condition: only Jassy",
+          "detail": "Jeff Bezos stated he would only step down as Amazon CEO if Andy Jassy were willing to take the job, making Jassy's acceptance a literal precondition of the transition. Jassy adds he would have felt like a hypocrite declining, underscoring the weight of personal obligation."
+        },
+        {
+          "title": "Jassy calls AI Amazon's biggest-ever opportunity",
+          "detail": "Jassy explicitly states that AI is the biggest opportunity Amazon has ever seen — a claim that encompasses a company that invented modern e-commerce and built AWS into a ~$100B revenue business. The framing is meant to justify the scale of current AI infrastructure investment."
+        },
+        {
+          "title": "COVID overbuild as a stress-test of Amazon's investment philosophy",
+          "detail": "Jassy addresses Amazon's well-documented capacity overbuild during COVID directly, and the interview frames his answer as a window into how Amazon thinks about large, uncertain capital bets — with direct implications for how to interpret today's AI capex cycle."
+        },
+        {
+          "title": "Agentic commerce debate: customer benefit vs. Amazon's interests",
+          "detail": "Ben Thompson pushes back hard on whether Amazon's agentic commerce approach genuinely serves customers or is designed to protect Amazon's advertising and discovery revenue. The exchange is framed as a debate, not a softball, and ends without full resolution."
+        }
+      ],
+      "synthesis": "Andy Jassy's interview with Stratechery traces a surprisingly coherent line from his early career as a sports-obsessed kid from outside New York City, through his role as Jeff Bezos's technical assistant, to the founding of AWS, and finally to succeeding Bezos as CEO in 2021 — a succession Bezos himself conditioned on Jassy's willingness to take the role. The through-line is a belief in long-horizon, infrastructure-scale bets: AWS was built on the conviction that undifferentiated heavy lifting was holding back every developer, and Jassy draws an explicit parallel to Amazon's current AI infrastructure investment, arguing it represents the biggest opportunity the company has ever seen.",
+      "whatChanged": "Amazon CEO Andy Jassy publicly frames AI as 'the biggest opportunity Amazon has ever seen' and explicitly draws a parallel between today's AI infrastructure spending and the founding logic of AWS — signaling that Amazon's AI capex posture is a deliberate, long-horizon bet, not a reactive one.",
+      "whyItMatters": "If Jassy's framing holds, AWS's AI infrastructure build-out is structurally analogous to the original AWS land-grab: early, expensive, and potentially winner-take-most — meaning investors who discount current capex as wasteful may be mis-pricing the duration and defensibility of Amazon's AI infrastructure moat.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [],
+      "topics": [
+        "AI investment",
+        "AWS origin & legacy",
+        "Anthropic relationship",
+        "COVID overbuild",
+        "Amazon grocery strategy"
+      ]
+    },
+    {
+      "id": "live-oddlots-pivjtf",
+      "podcastId": "oddlots",
+      "show": "Odd Lots",
+      "title": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+      "date": "2026-12-17T09:00:00.000Z",
+      "url": "https://omny.fm/shows/odd-lots/how-modal-is-building-cloud-infrastructure-for-ai-compute",
+      "summarised": true,
+      "tone": "mixed",
+      "keyPoints": [
+        {
+          "title": "No GPU spot market exists, per a top-100 global compute buyer",
+          "detail": "Bernhardson says he has never encountered the spot market that analysts constantly reference, calling the numbers on rental indices directionally plausible but individually meaningless — analogous to inferring real-estate rents from hotel prices."
+        },
+        {
+          "title": "Prepayment on GPU deals has surged from 0% to 50% in two years",
+          "detail": "Two years ago three-year deals required no prepayment; six months ago the standard was 30%; now neoclouds are demanding 40–50% on three-year deals and 50% on five-year deals, transferring credit-market stress directly onto compute consumers."
+        },
+        {
+          "title": "Modal considering direct GPU ownership as rental economics shift",
+          "detail": "Rising prepayments have made ownership 'quite compelling' on both capital efficiency and margin grounds; Modal, currently a pure renter, is actively evaluating buying GPUs outright since it can charge ~2x the per-watt rate of a neocloud."
+        },
+        {
+          "title": "Chinese-lab Southeast Asia loophole being closed, chips returning to market",
+          "detail": "Chinese labs trained models on NVIDIA hardware in Singapore, Malaysia, Thailand, and Japan to circumvent export controls; new enforcement is unwinding those arrangements, creating a temporary pricing easing in Southeast Asian compute markets that Modal is actively exploiting."
+        }
+      ],
+      "synthesis": "Modal's CEO Eric Bernhardson offers a rare ground-level view of the GPU compute market from the perspective of a top-100 global compute buyer — and the picture is far messier than the clean 'GPU scarcity' narrative suggests. The so-called GPU spot market doesn't exist: what analysts and indices track bears little resemblance to the deals Modal actually executes, which happen through WhatsApp groups, golf-course introductions, and quote matrices from random counterparties in countries like Malaysia. The market is structurally fragmented, with roughly 300 neoclouds today, many of them former crypto miners, and no fungible spot-price benchmark that a buyer like Modal would recognize.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [
+        {
+          "metric": "AI financing forecast for 2027",
+          "value": "still going up",
+          "context": "Citigroup chart cited by Tracy Alloway; CapEx forecasts rising even after market sell-off"
+        },
+        {
+          "metric": "AI capital raised in 2026 (across high yield, investment grade, loans, ABS)",
+          "value": "more than a trillion dollars",
+          "context": "Total AI sector financing across all debt instruments in 2026"
+        },
+        {
+          "metric": "Number of neocloud providers today",
+          "value": "300",
+          "context": "Total neoclouds operating globally as of December 2024"
+        },
+        {
+          "metric": "Number of cloud providers Modal sources from",
+          "value": "about 30",
+          "context": "Mix of hyperscalers and neoclouds used by Modal for capacity"
+        },
+        {
+          "metric": "GPU provisioning time for 100 GPUs",
+          "value": "a few seconds",
+          "context": "Modal's on-demand provisioning capability for small clusters"
+        }
+      ],
+      "topics": [
+        "GPU spot market transparency",
+        "Modal sandbox growth",
+        "Neocloud credit health",
+        "AI use-case diversity",
+        "AI cybersecurity risk",
+        "NVIDIA market strategy"
+      ]
+    },
+    {
+      "id": "live-diaryofaceo-1ena06",
+      "podcastId": "diaryofaceo",
+      "show": "diaryofaceo",
+      "title": "This 1 Hidden Part Of Your Brain Is The Reason You'll FAIL Your New Year's Goals! | Joe Hudson",
+      "date": "2026-12-17T06:00:00.000Z",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M7TPJNK8WSX7Z4ZKN9BT99MR.mp3",
+      "summarised": false,
+      "notes": "Why do we repeat the exact same self destructive habits year after year after year? Executive coach Joe Hudson reveals why New Year's resolutions and personal change fail, unpacking the psychology that keeps us stuck and how to finally break free. Joe Hudson is a highly sought after executive coach and former venture capitalist who has transformed the lives of top tier entrepreneurs, politicians, and business titans…"
+    },
+    {
       "id": "live-aidaily-4l8pdl",
       "podcastId": "aidaily",
       "show": "AI Daily",
@@ -391,6 +508,72 @@
       ]
     },
     {
+      "id": "live-lennys-urgset",
+      "podcastId": "lennys",
+      "show": "Lenny's",
+      "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+      "date": "2026-12-15T13:31:52.000Z",
+      "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+      "summarised": true,
+      "tone": "positive",
+      "keyPoints": [
+        {
+          "title": "Slow cadence was consciously abandoned",
+          "detail": "Melvin explains the team explicitly recognised that the slow Gemini 2.5–3.1 release cadence 'doesn't work for us' and intentionally returned to the rapid back-to-back iteration rhythm, running 3.6, 3.7, 3.8 as practice rounds before the Gemini 4 series."
+        },
+        {
+          "title": "Explicit 2% capability sacrifice for better feel",
+          "detail": "Melvin reveals that when a trade-off arose between 2% more capability and a nicer-feeling model, the team deliberately chose the latter — the first time their internal leaderboard had more behavior metrics than capability metrics."
+        },
+        {
+          "title": "Hallucination reduced from double-digit to lower single-digit percentage",
+          "detail": "Melvin states hallucination was at a 'very high double-digit percentage' at Argon launch and has been driven to 'lower single digits' by Neon, with a stated goal of reaching zero — a direct response to Theo's public criticism."
+        },
+        {
+          "title": "Open-weight gap is the largest it has ever been",
+          "detail": "Melvin states that the capability gap between open and closed-weight frontier models is currently at its widest ever, following a period mid-year when open models were nearly at parity. He expects it will narrow again but cannot say when."
+        }
+      ],
+      "synthesis": "Melvin, head of post-training on Gemini at Google DeepMind, makes a compelling case that Neon's breakout success was not a sudden transformation but the payoff of a deliberately accelerated iteration cycle — the team consciously rejected the slow Gemini 2.5–3.1 cadence and returned to the rapid back-to-back-to-back release rhythm of the Gemini 1 era, running 3.6, 3.7, and 3.8 as 'practice rounds' before the Argon–Carbon–Hydrogen–Neon series. The model pre-training had already been announced as the 'most ambitious run' Google had started; post-training was prepared in advance so all the pieces could click simultaneously when the checkpoint was ready. Zero team attrition throughout the perceived 'Google is cooked' period is itself a signal of internal conviction.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [
+        {
+          "metric": "Gemini rapid iteration series count",
+          "value": "3.6, 3.7, 3.8 — three models",
+          "context": "Released in quick succession as 'practice rounds' before the Gemini 4 generation"
+        },
+        {
+          "metric": "Gemini 4-generation post-training release cadence",
+          "value": "Argon, Carbon, Hydrogen, Neon — within two to three weeks of…",
+          "context": "Demonstrating how fast the post-training machinery can operate on a given pre-trained checkpoint"
+        },
+        {
+          "metric": "Post-training cycle time per model",
+          "value": "A couple of weeks",
+          "context": "For a standard model size with typical objectives; larger models or more ambitious objectives take longer"
+        },
+        {
+          "metric": "Neon hallucination rate (claimed improvement)",
+          "value": "From very high double-digit percentage down to lower single…",
+          "context": "Reduction attributed to explicit behavioral targeting in post-training for Neon vs. Argon"
+        },
+        {
+          "metric": "Internal Google engineer testers",
+          "value": "100,000 engineers",
+          "context": "Used as a sophisticated internal dogfooding population to generate behavioral metrics and subjective quality signals"
+        }
+      ],
+      "topics": [
+        "Gemini Neon",
+        "Google DeepMind team",
+        "Open-weight models",
+        "AI safety / alignment",
+        "AI design quality",
+        "Twitter/X feedback"
+      ]
+    },
+    {
       "id": "live-iltb-g0ci7n",
       "podcastId": "iltb",
       "show": "Invest Like the Best",
@@ -678,7 +861,7 @@
       "id": "live-diaryofaceo-5kjdtd",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Was Jesus Real? New Testament Scholar Jeremiah Johnston on the Evidence",
+      "title": "Did Jesus Really Rise From The Dead? I Have Physical Proof | Dr Jeremiah Johnston",
       "date": "2026-12-14T06:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M9GMS9TZ6928C9C3XN7QC1S4.mp3",
       "summarised": true,
@@ -747,6 +930,81 @@
         "Original sin / hell doctrine",
         "Christian faith as life framework",
         "Messianic prophecy argument"
+      ]
+    },
+    {
+      "id": "live-lennys-a3c9kp",
+      "podcastId": "lennys",
+      "show": "Lenny's",
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "date": "2026-12-13T13:31:59.000Z",
+      "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "summarised": true,
+      "tone": "cautious",
+      "keyPoints": [
+        {
+          "title": "'AI allows us to do dumb things faster'",
+          "detail": "Patton's sharpest one-liner of the episode: AI will build any idea as fast as you want but does not ensure you are solving a real user problem or measuring whether anyone uses what you built. This is his central thesis — AI is a multiplier on existing behavior, good or bad."
+        },
+        {
+          "title": "AI-accelerated product failure: 2.65M-user company ships hated product",
+          "detail": "Patton describes a client from earlier in 2025: a company with 2.65 million daily users dismissed internal team warnings about timeline, cut staff, hired an outside consultancy to build with Claude, shipped on time, and users hated it. The failure was entirely a product thinking failure, not a technical one — AI just…"
+        },
+        {
+          "title": "Dancing bearware: vibe coding excitement is not product quality",
+          "detail": "Patton invokes Alan Cooper's 'dancing bear' metaphor: you're shocked a bear can dance, not impressed by the dancing. He applies it directly to vibe coding — people are excited their prompt produced working software, not that the software is good or solves a problem. They ship without validation, often building things…"
+        },
+        {
+          "title": "Agile Manifesto was written by 15 consultants — and that explains its blind spot",
+          "detail": "Patton, who personally knows the 17 signatories and was present in the Agile community at its founding, notes approximately 15 of 17 were consultants whose job was client satisfaction, not product success. This is why the manifesto optimizes for building fast and collaboratively rather than building something valuable…"
+        }
+      ],
+      "synthesis": "Jeff Patton's central argument is that AI is a force multiplier for bad product thinking, not a cure for it. His most pointed claim: 'AI allows us to do dumb things faster.' He illustrates this with a real case from earlier this year — a company with 2.65 million daily-active users used AI (Claude, via an outside consultancy) to accelerate a major product overhaul after leadership dismissed internal team warnings. They shipped it, and users hated it. The failure wasn't a technology failure; it was a product thinking failure at the leadership level, with AI simply enabling it to happen faster and bigger.",
+      "whatChanged": "AI-accelerated development has made the foundational product failure mode (shipping things users don't want) faster and cheaper to execute, as illustrated by a live 2025 case: a 2.65M-user company used Claude via a consultancy to ship a major product overhaul over internal team objections — and users hated it.",
+      "whyItMatters": "If AI lowers the marginal cost of building to near-zero while the cost of product discovery (user research, outcome measurement) stays constant, teams and organizations that skip discovery will accelerate into bad outcomes faster — increasing write-down risk on AI-built features and raising the premium on the human…",
+      "beneficiaries": [
+        "Product coaches and discovery-focused consultants (e.g., Jeff Patton)",
+        "User research and product analytics platforms",
+        "WorkOS"
+      ],
+      "atRisk": [
+        "Feature-factory product organizations",
+        "Vibe-coded / AI-built products without user validation"
+      ],
+      "numbers": [
+        {
+          "metric": "Company user base at time of failed AI-built product release",
+          "value": "2.65 million users",
+          "context": "Company used Claude via an outside consultancy to build a major product update over internal team objections; users hated the result upon release"
+        },
+        {
+          "metric": "Number of Agile Manifesto signatories",
+          "value": "17",
+          "context": "The manifesto was written at a ski resort outside Salt Lake City in 2001"
+        },
+        {
+          "metric": "Estimated share of Agile Manifesto signatories who were consultants",
+          "value": "15 of 17",
+          "context": "Patton's point that the manifesto was written by people whose 'product' was consulting, not software — explaining its bias toward speed over value"
+        },
+        {
+          "metric": "Years Patton has been teaching story mapping / output-outcome-impact model",
+          "value": "close to 20 years",
+          "context": "How long the language and framework has been in use, predating the current AI wave"
+        },
+        {
+          "metric": "Years since User Story Mapping book was published",
+          "value": "12 years ago",
+          "context": "Patton says it needs an update but the foundational content is still valid"
+        }
+      ],
+      "topics": [
+        "AI in product development",
+        "product thinking foundations",
+        "Agile as practiced today",
+        "User Story Mapping",
+        "feature-factory organizations",
+        "leadership-driven culture change"
       ]
     },
     {

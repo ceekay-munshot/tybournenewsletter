@@ -2276,8 +2276,8 @@
     "label": "Dec '26",
     "longLabel": "December 2026",
     "mtd": true,
-    "episodes": 59,
-    "summarised": 59,
+    "episodes": 64,
+    "summarised": 63,
     "shows": [
       "Stratechery",
       "AI Daily",
@@ -2286,14 +2286,14 @@
       "In Good Company",
       "All-In",
       "Invest Like the Best",
+      "Lenny's",
       "Sources",
-      "Acquired",
-      "Lenny's"
+      "Acquired"
     ],
     "toneCounts": {
-      "cautious": 18,
-      "positive": 14,
-      "mixed": 20,
+      "positive": 16,
+      "mixed": 21,
+      "cautious": 19,
       "neutral": 1
     },
     "weeks": [
@@ -2528,6 +2528,16 @@
         "label": "7–13 Dec",
         "line": "The second week hardened every thread: the ECC vulnerability was confirmed as classically exploitable and the NSA moved from advisory to operational coordination with labs; Anthropic's potential number-theory breakthrough raised power-concentration alarms; Thompson's App Inversion framed Apple's structural AI liability; and the Democratic midterm landslide put NVIDIA in an unprecedented political and legal vice.",
         "episodes": [
+          {
+            "id": "live-lennys-a3c9kp",
+            "show": "Lenny's",
+            "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+            "date": "2026-12-13T13:31:59.000Z",
+            "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+            "summarised": true,
+            "tone": "cautious",
+            "line": "AI-accelerated development has made the foundational product failure mode (shipping things users don't want) faster and cheaper to execute, as illustrated by a live 2025 case: a 2.65M-user company used Claude via a consultancy to ship a major product overhaul over internal team objections — and users hated it."
+          },
           {
             "id": "live-aidaily-ihckuz",
             "show": "AI Daily",
@@ -2783,6 +2793,35 @@
         "line": null,
         "episodes": [
           {
+            "id": "live-stratechery-1xz3yeo",
+            "show": "Stratechery",
+            "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+            "date": "2026-12-17T11:00:00.000Z",
+            "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+            "summarised": true,
+            "tone": "positive",
+            "line": "Amazon CEO Andy Jassy publicly frames AI as 'the biggest opportunity Amazon has ever seen' and explicitly draws a parallel between today's AI infrastructure spending and the founding logic of AWS — signaling that Amazon's AI capex posture is a deliberate, long-horizon bet, not a reactive one."
+          },
+          {
+            "id": "live-oddlots-pivjtf",
+            "show": "Odd Lots",
+            "title": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+            "date": "2026-12-17T09:00:00.000Z",
+            "url": "https://omny.fm/shows/odd-lots/how-modal-is-building-cloud-infrastructure-for-ai-compute",
+            "summarised": true,
+            "tone": "mixed",
+            "line": "No GPU spot market exists, per a top-100 global compute buyer"
+          },
+          {
+            "id": "live-diaryofaceo-1ena06",
+            "show": "diaryofaceo",
+            "title": "This 1 Hidden Part Of Your Brain Is The Reason You'll FAIL Your New Year's Goals! | Joe Hudson",
+            "date": "2026-12-17T06:00:00.000Z",
+            "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M7TPJNK8WSX7Z4ZKN9BT99MR.mp3",
+            "summarised": false,
+            "line": "Why do we repeat the exact same self destructive habits year after year after year? Executive coach Joe Hudson reveals why New Year's resolutions and personal change fail, unpacking the psychology…"
+          },
+          {
             "id": "live-aidaily-4l8pdl",
             "show": "AI Daily",
             "title": "The Two Great Fears Driving the AI Debate",
@@ -2843,6 +2882,16 @@
             "line": "OpenAI released Skydive, a rebuilt computer-use interface achieving 210 clicks per second (17–26x faster than prior versions) via live desktop video streaming, marking the first production system that credibly delivers real-time AI-controlled computer operation at a speed exceeding human capability."
           },
           {
+            "id": "live-lennys-urgset",
+            "show": "Lenny's",
+            "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+            "date": "2026-12-15T13:31:52.000Z",
+            "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+            "summarised": true,
+            "tone": "positive",
+            "line": "Slow cadence was consciously abandoned"
+          },
+          {
             "id": "live-iltb-g0ci7n",
             "show": "Invest Like the Best",
             "title": "Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]",
@@ -2893,7 +2942,7 @@
           {
             "id": "live-diaryofaceo-5kjdtd",
             "show": "diaryofaceo",
-            "title": "Was Jesus Real? New Testament Scholar Jeremiah Johnston on the Evidence",
+            "title": "Did Jesus Really Rise From The Dead? I Have Physical Proof | Dr Jeremiah Johnston",
             "date": "2026-12-14T06:00:00.000Z",
             "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M9GMS9TZ6928C9C3XN7QC1S4.mp3",
             "summarised": true,
@@ -3192,5 +3241,5 @@
     "at": "2026-12-10T13:16:04.624Z",
     "ok": true
   },
-  "mtdAt": "2026-12-16T23:48:27.849Z"
+  "mtdAt": "2026-12-17T12:28:57.092Z"
 }
