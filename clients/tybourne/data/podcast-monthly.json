@@ -2276,8 +2276,8 @@
     "label": "Dec '26",
     "longLabel": "December 2026",
     "mtd": true,
-    "episodes": 68,
-    "summarised": 68,
+    "episodes": 70,
+    "summarised": 70,
     "shows": [
       "Stratechery",
       "AI Daily",
@@ -2291,10 +2291,10 @@
       "Acquired"
     ],
     "toneCounts": {
+      "positive": 17,
+      "neutral": 2,
       "mixed": 25,
-      "positive": 16,
-      "cautious": 19,
-      "neutral": 1
+      "cautious": 19
     },
     "weeks": [
       {
@@ -2793,6 +2793,26 @@
         "line": "The third week shifted toward concrete products and policy institutions: OpenAI's Skydive computer-use agent and GPT-6.3 Astra's 95% cost reduction were the product highlights; the G20 Miami summit produced apocalyptic political rhetoric on AI safety; and Jassy's AWS interview, the Collisons on OpenRouter, and Todd Combs on JPMorgan's Strategic Resiliency Initiative provided the investment-grade framing.",
         "episodes": [
           {
+            "id": "live-stratechery-1xz3z1f",
+            "show": "Stratechery",
+            "title": "2026.51: Widgets and Workbenches",
+            "date": "2026-12-18T18:00:00.000Z",
+            "url": "https://stratechery.com/2026/widgets-and-workbenches/",
+            "summarised": true,
+            "tone": "positive",
+            "line": "Anthropic released Claude Widgets for iOS and macOS Home Screens, and OpenAI released Skydive (voice-activated computer use) — both on the same day Thompson published his thesis that AI, not the smartphone, will be the new computing constant."
+          },
+          {
+            "id": "live-stratechery-1xz3z2a",
+            "show": "Stratechery",
+            "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
+            "date": "2026-12-18T11:00:00.000Z",
+            "url": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
+            "summarised": true,
+            "tone": "neutral",
+            "line": "Sharp Tech is publishing video for the first time, expanding from audio-only to YouTube and Spotify video distribution — a format shift the show explicitly flags as new."
+          },
+          {
             "id": "live-oddlots-zjd0fr",
             "show": "Odd Lots",
             "title": "Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
@@ -2855,7 +2875,7 @@
           {
             "id": "live-diaryofaceo-1ena06",
             "show": "diaryofaceo",
-            "title": "Why New Year's Resolutions Fail: Joe Hudson on Shame and Your Brain",
+            "title": "Why Do We Sabotage Our Own Goals? The Brain Science Behind New Year's Failure | Joe Hudson",
             "date": "2026-12-17T06:00:00.000Z",
             "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M7TPJNK8WSX7Z4ZKN9BT99MR.mp3",
             "summarised": true,
@@ -2982,7 +3002,7 @@
           {
             "id": "live-diaryofaceo-5kjdtd",
             "show": "diaryofaceo",
-            "title": "Shroud of Turin: New Testament Scholar Jeremiah Johnston on the Evidence",
+            "title": "Did Jesus Really Rise From The Dead? I Have Physical Proof | Dr Jeremiah Johnston",
             "date": "2026-12-14T06:00:00.000Z",
             "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M9GMS9TZ6928C9C3XN7QC1S4.mp3",
             "summarised": true,
@@ -2995,13 +3015,13 @@
     "topics": [
       {
         "name": "Anthropic",
-        "episodes": 9,
+        "episodes": 10,
         "shows": 5
       },
       {
         "name": "OpenAI",
-        "episodes": 6,
-        "shows": 3
+        "episodes": 7,
+        "shows": 4
       },
       {
         "name": "NVIDIA",
@@ -3014,12 +3034,12 @@
         "shows": 3
       },
       {
-        "name": "Agentic commerce",
-        "episodes": 2,
-        "shows": 2
+        "name": "Sharp Tech video launch",
+        "episodes": 3,
+        "shows": 1
       },
       {
-        "name": "AWS",
+        "name": "Agentic commerce",
         "episodes": 2,
         "shows": 2
       }
@@ -3294,5 +3314,5 @@
     "at": "2026-12-17T21:50:34.844Z",
     "ok": true
   },
-  "mtdAt": "2026-12-18T12:04:34.019Z"
+  "mtdAt": "2026-12-18T21:40:06.109Z"
 }

@@ -3,6 +3,104 @@
   "keepMonths": 3,
   "episodes": [
     {
+      "id": "live-stratechery-1xz3z1f",
+      "podcastId": "stratechery",
+      "show": "Stratechery",
+      "title": "2026.51: Widgets and Workbenches",
+      "date": "2026-12-18T18:00:00.000Z",
+      "url": "https://stratechery.com/2026/widgets-and-workbenches/",
+      "summarised": true,
+      "tone": "positive",
+      "keyPoints": [
+        {
+          "title": "Thompson's 300-lb Workbench as a Conceptual Statement",
+          "detail": "Ben Thompson revealed his latest personal computer is a 300-pound workbench — not as a practical device recommendation, but as a deliberate provocation to illustrate that the goal is AI ubiquity across all devices, not portability of a single device. The stunt reframes the entire smartphone-centricity debate."
+        },
+        {
+          "title": "Simultaneous Claude Widgets and Skydive Launches Validate AI-Everywhere Thesis",
+          "detail": "On the exact day Thompson's article on the future of devices ran, Anthropic released Claude Widgets for iOS/macOS Home Screens and OpenAI released Skydive for voice-activated computer use. The coincidence was treated as striking real-world confirmation that the interface paradigm is shifting toward ambient AI."
+        },
+        {
+          "title": "Andy Jassy Interview as Capstone — But Debate Stays Open Through 2027",
+          "detail": "The Stratechery Interview with Amazon CEO Andy Jassy was positioned as a capstone to two months of agent and e-commerce coverage, yet Sharp explicitly says the debates over agentic commerce and the future of advertising will continue throughout 2027 — the interview closes a chapter without resolving the core tension."
+        },
+        {
+          "title": "Phone as 'One Device Among Many' — Not the Center",
+          "detail": "Thompson explicitly stakes out the position that the phone will not remain the center of a person's computing life, putting him in a distinct camp versus those who believe smartphone centrality is durable. This is framed as a defining fork in tech world thinking, not a minor nuance."
+        }
+      ],
+      "synthesis": "The central argument of this episode is that AI is dissolving device hierarchy — the assumption that the smartphone will remain the singular hub of personal computing is being replaced by a model where the AI itself is the constant, and devices are merely access points. Ben Thompson argues this shift is analogous to the historical arc from terminal to PC to phone, with the next step being AI ubiquity across a constellation of devices rather than consolidation onto one. His purchase of a 300-pound workbench computer is a deliberate provocation: not a serious form-factor proposal, but a demonstration that the relevant variable is no longer portability of the device but portability of the AI layer.",
+      "whatChanged": "Anthropic released Claude Widgets for iOS and macOS Home Screens, and OpenAI released Skydive (voice-activated computer use) — both on the same day Thompson published his thesis that AI, not the smartphone, will be the new computing constant.",
+      "whyItMatters": "If AI becomes the persistent, ambient layer accessible across all devices rather than an app anchored to the phone, the platform leverage of smartphone OS gatekeepers (Apple, Google) is structurally challenged, while AI-native companies embedding directly into OS surfaces capture the new interface layer.",
+      "beneficiaries": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "atRisk": [
+        "Smartphone-centric platforms (Apple, Google)",
+        "Traditional advertising businesses"
+      ],
+      "numbers": [
+        {
+          "metric": "Thompson's workbench computer weight (illustrative)",
+          "value": "300 pounds",
+          "context": "Used as a conceptual provocation to argue that device portability is no longer the key variable — AI ubiquity is."
+        },
+        {
+          "metric": "Jassy Amazon CEO tenure start",
+          "value": "2021",
+          "context": "Year Andy Jassy took over from Jeff Bezos as Amazon CEO, referenced as background in the Stratechery interview."
+        },
+        {
+          "metric": "Agentic commerce debate horizon",
+          "value": "throughout 2027",
+          "context": "Andrew Sharp's forecast for how long the debates over agentic commerce and advertising business futures will continue."
+        }
+      ],
+      "topics": [
+        "AI as ambient layer",
+        "Claude Widgets",
+        "OpenAI Skydive",
+        "Agentic commerce future",
+        "Smartphone centrality"
+      ]
+    },
+    {
+      "id": "live-stratechery-1xz3z2a",
+      "podcastId": "stratechery",
+      "show": "Stratechery",
+      "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
+      "date": "2026-12-18T11:00:00.000Z",
+      "url": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
+      "summarised": true,
+      "tone": "neutral",
+      "keyPoints": [
+        {
+          "title": "Sharp Tech Goes Video for the First Time",
+          "detail": "The show announces it is launching video distribution for the first time, available on both YouTube and Spotify — a notable format expansion for a Stratechery-network show built around audio."
+        },
+        {
+          "title": "Episode Topics: OpenAI's Skydive and Claude Widgets",
+          "detail": "The episode title flags 'OpenAI's Skydive' and 'Claude Widgets' as distinct discussion beats, implying competitive analysis of OpenAI and Anthropic's evolving product surfaces, though no detail is given in the notes."
+        },
+        {
+          "title": "Physical World Moats as a Discussion Theme",
+          "detail": "The title includes 'Physical World Moats,' suggesting an argument about where defensible competitive advantages exist for tech companies operating in physical rather than purely digital contexts."
+        }
+      ],
+      "synthesis": "This episode marks a format milestone for Sharp Tech: the show is launching video for the first time, available on both YouTube and Spotify. The show notes are largely logistical and promotional, announcing the new video format rather than delivering substantive analytical content in written form.",
+      "whatChanged": "Sharp Tech is publishing video for the first time, expanding from audio-only to YouTube and Spotify video distribution — a format shift the show explicitly flags as new.",
+      "whyItMatters": "Video distribution on YouTube and Spotify opens Sharp Tech to discovery algorithms and audiences that do not use traditional podcast players, potentially accelerating subscriber growth and broadening the competitive set Sharp Tech operates in.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [],
+      "topics": [
+        "Sharp Tech video launch",
+        "OpenAI & Claude",
+        "Subscriber feed & Passport"
+      ]
+    },
+    {
       "id": "live-oddlots-zjd0fr",
       "podcastId": "oddlots",
       "show": "Odd Lots",
@@ -385,7 +483,7 @@
       "id": "live-diaryofaceo-1ena06",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Why New Year's Resolutions Fail: Joe Hudson on Shame and Your Brain",
+      "title": "Why Do We Sabotage Our Own Goals? The Brain Science Behind New Year's Failure | Joe Hudson",
       "date": "2026-12-17T06:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M7TPJNK8WSX7Z4ZKN9BT99MR.mp3",
       "summarised": true,
@@ -1181,7 +1279,7 @@
       "id": "live-diaryofaceo-5kjdtd",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Shroud of Turin: New Testament Scholar Jeremiah Johnston on the Evidence",
+      "title": "Did Jesus Really Rise From The Dead? I Have Physical Proof | Dr Jeremiah Johnston",
       "date": "2026-12-14T06:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M9GMS9TZ6928C9C3XN7QC1S4.mp3",
       "summarised": true,
