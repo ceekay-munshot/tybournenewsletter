@@ -3,6 +3,130 @@
   "keepMonths": 3,
   "episodes": [
     {
+      "id": "live-allin-3v3sk9",
+      "podcastId": "allin",
+      "show": "All-In",
+      "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
+      "date": "2026-12-19T00:45:00.000Z",
+      "url": "https://allinchamathjason.libsyn.com/lutnick-testifies-market-rallies-rsi-potential-buffetts-leaked-will",
+      "summarised": true,
+      "keyPoints": [
+        {
+          "title": "Warren's BIS Gotcha Backfires Live",
+          "detail": "Senator Warren cited a report claiming $1.2B in smuggled chips as evidence of Commerce's failure; Lutnick immediately revealed it was a BIS report authored and released by his own department, and that it led to indictments — turning her evidence into proof of his enforcement. No follow-up came."
+        },
+        {
+          "title": "Lutnick Triggers 12% NVIDIA Rally",
+          "detail": "Jason dubbed the day's market moves the 'Lutnick rally': NVIDIA up nearly 12%, Nasdaq over 4%, S&P over 3%, after Lutnick's testimony defused the chip-smuggling narrative that had weighed on AI hardware stocks."
+        },
+        {
+          "title": "Anthropic RSI Chart: One Month of Work in 3.8 Hours",
+          "detail": "Chamath presented an Anthropic-published benchmark showing all work performed by its 5,300 employees across the entire month of March was replicated by AI in 3.8 hours in October — which he argues makes the entire chip/memory stock valuation a binary fork-in-the-road bet worth ~$3T in market cap."
+        },
+        {
+          "title": "Buffett Gives Wife 0.06% of $160B Estate",
+          "detail": "Warren Buffett's leaked will gives his wife $100M, each of three children $20M, each of nine grandchildren $500K, and his long-term assistant $3M — totaling just 0.14% of his ~$160B fortune. The other 99.86% goes to charitable foundations his children must distribute by 2034."
+        }
+      ],
+      "synthesis": "The episode's central argument is that the congressional feeding frenzy around NVIDIA chip smuggling and Howard Lutnick's Commerce Department is a politically motivated theater, not a genuine national-security inquiry. Sachs, Freeberg, and Chamath all converge on the same diagnosis: senators arrived with guilt as their premise, cited journalism from anonymous sources rather than evidence, and when Lutnick rebutted every charge with concrete facts — pointing BIS enforcement reports back at Warren, noting that the Biden administration allowed the H-800 and H-20 chips to China on an unlimited basis, and crediting the Trump administration with closing the remote-access loophole — there were simply no follow-up questions. The 12% single-day NVIDIA rally (Nasdaq +4%, S&P +3%) that Jason dubbed the 'Lutnick rally' reflects the market's relief that the existential narrative was deflated.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [
+        {
+          "metric": "NVIDIA single-day stock move",
+          "value": "up almost 12%",
+          "context": "Day of Howard Lutnick's Senate hearing; hosts called it the 'Lutnick rally'"
+        },
+        {
+          "metric": "Nasdaq single-day move",
+          "value": "over 4%",
+          "context": "Same day as NVIDIA rally following Lutnick hearing"
+        },
+        {
+          "metric": "S&P 500 single-day move",
+          "value": "over 3%",
+          "context": "Same day as NVIDIA rally following Lutnick hearing"
+        },
+        {
+          "metric": "Alleged value of smuggled chips/hardware reaching China",
+          "value": "$1,200,000,000 (over 18 months)",
+          "context": "Cited by Senator Elizabeth Warren at the hearing, sourced from CBS report referencing State Department; Lutnick identified it as a BIS enforcement report"
+        },
+        {
+          "metric": "Number of NVIDIA A-800 chips used to train Iranian satellite model (CNBC claim)",
+          "value": "16 chips",
+          "context": "Sachs called this implausible — frontier models require thousands to hundreds of thousands of chips; A-800 is Ampere architecture, less powerful than…"
+        }
+      ],
+      "topics": []
+    },
+    {
+      "id": "live-aidaily-1l9fect",
+      "podcastId": "aidaily",
+      "show": "AI Daily",
+      "title": "AI Is Moving Faster Than Science Can Keep Up",
+      "date": "2026-12-18T20:45:11.000Z",
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Is-Moving-Faster-Than-Science-Can-Keep-Up-e3ui0rh",
+      "summarised": true,
+      "tone": "mixed",
+      "keyPoints": [
+        {
+          "title": "Model Seven's 10x leap in biological discovery",
+          "detail": "Switching from Model Four to Model Seven in the final four weeks of the Claude Conjectures project caused top-rated leads per billion output tokens to jump ~10x, and roughly 75% of all 270 curated conjectures were found in those final four weeks alone. The scaling curve across all six models tested showed roughly a 50x…"
+        },
+        {
+          "title": "Single Model Seven agent beats 100 Opus 5-five agents",
+          "detail": "Per numbers on page 49 of Anthropic's paper, one Model Seven agent outperforms 100 Opus 5-five agents on Anthropic's biological discovery benchmark, nearly matches 30 Mythos 5-two agents, and 10 Model Seven agents match 100 Mythos 5-two agents — a stark illustration of the internal-vs-public model capability gap."
+        },
+        {
+          "title": "Power concentration: labs as arbiters of science",
+          "detail": "Researcher Anshul Kodaj warned that frontier AI companies with grant programs risk warping scientific community incentives, writing that the scientific community must maintain a 'strong counterbalance' or 'we simply surrender to the will of the big shots running these companies, who more than often have incredibly…"
+        },
+        {
+          "title": "Anthropic filing patents while outsourcing wet-lab work",
+          "detail": "Former Claude Science creator Alec argued that Anthropic is 'relegating the entire community of scientists to a bunch of hands' — their brains are supplanted by Model Seven, while they do the expensive experimental validation, and Anthropic files patents on the juiciest biotech leads. He called it farming out work to…"
+        }
+      ],
+      "synthesis": "Anthropic's Claude Conjectures initiative is the first large-scale attempt to systematize the ideation stage of biological science using AI agents, and the numbers behind it reveal both its extraordinary potential and its fundamental limits. Working with an unreleased internal model called 'Model Seven,' Anthropic's agents processed 2.3 million AI-generated leads, funnel-filtered them to 270 curated conjectures, and found that roughly 75% of all top-rated discoveries came in just the final four weeks after switching from Model Four to Model Seven — a 10x jump per billion tokens. That geometric scaling, combined with benchmarks showing a single Model Seven agent outperforming 100 Opus 5-five agents, is the core of the bull case: intelligence applied to pattern-recognition in genomics may be a genuinely unbounded force.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [
+        {
+          "metric": "Muse token allowance ($20 tier per week)",
+          "value": "500,000,000 tokens",
+          "context": "Meta's $20/month Muse tier; described as a subsidy larger than other labs are offering"
+        },
+        {
+          "metric": "OpenAI device expected launch delay",
+          "value": "March or April at the earliest",
+          "context": "Previously expected February; pushed back due to supply chain complexities"
+        },
+        {
+          "metric": "OpenAI device expected price point",
+          "value": "north of $300",
+          "context": "Per The Information's sources on the donut-shaped personal agent device"
+        },
+        {
+          "metric": "Mistral Five Flash parameter count",
+          "value": "422 billion parameters",
+          "context": "Larger of the two Mistral Five variants released Thursday"
+        },
+        {
+          "metric": "Mistral Five Nano parameter count",
+          "value": "95 billion parameters",
+          "context": "Smaller Mistral Five variant; deployable on a single H100"
+        }
+      ],
+      "topics": [
+        "Anthropic Claude Conjectures",
+        "AI in biology long-term",
+        "Lab power concentration",
+        "OpenAI hardware device",
+        "Mistral Five models",
+        "US chip export enforcement"
+      ]
+    },
+    {
       "id": "live-stratechery-1xz3z1f",
       "podcastId": "stratechery",
       "show": "Stratechery",
@@ -483,7 +607,7 @@
       "id": "live-diaryofaceo-1ena06",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Why Do We Sabotage Our Own Goals? The Brain Science Behind New Year's Failure | Joe Hudson",
+      "title": "This 1 Hidden Part Of Your Brain Is The Reason You'll FAIL Your New Year's Goals! | Joe Hudson",
       "date": "2026-12-17T06:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M7TPJNK8WSX7Z4ZKN9BT99MR.mp3",
       "summarised": true,
@@ -1279,7 +1403,7 @@
       "id": "live-diaryofaceo-5kjdtd",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Did Jesus Really Rise From The Dead? I Have Physical Proof | Dr Jeremiah Johnston",
+      "title": "Was Jesus Real? New Testament Scholar Jeremiah Johnston on the Evidence",
       "date": "2026-12-14T06:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M9GMS9TZ6928C9C3XN7QC1S4.mp3",
       "summarised": true,
