@@ -3,6 +3,72 @@
   "keepMonths": 3,
   "episodes": [
     {
+      "id": "live-aidaily-1nhqm1n",
+      "podcastId": "aidaily",
+      "show": "AI Daily",
+      "title": "12 Ways Real People Are Using AI",
+      "date": "2026-12-20T13:08:33.000Z",
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/12-Ways-Real-People-Are-Using-AI-e3ul8g4",
+      "summarised": true,
+      "tone": "mixed",
+      "keyPoints": [
+        {
+          "title": "K-12 superintendent builds production app with no prior coding experience",
+          "detail": "The superintendent of Ellsworth Community School, a rural Michigan K-12 district, used AI to build a custom student behavior app — learning GitHub, Supabase, and production deployment along the way. In the first month, 100% of secondary teachers used it, versus roughly 50% on the prior commercial system, and a version…"
+        },
+        {
+          "title": "Cybersecurity engineer's 50+ AI tools find over $100K in annual AWS waste",
+          "detail": "A principal infrastructure engineer at a 1,000–5,000-person cybersecurity firm built more than 50 tools with Cursor and Claude Code over the summer and fall. The tools surfaced unused AWS resources worth over $100,000 a year that were then removed, and reduced time-to-patch and last-minute end-of-support scrambles."
+        },
+        {
+          "title": "AI makes it easy to create 'activity that feels like progress' — the overbuilding trap",
+          "detail": "The Morocco real estate team's initial pipeline had four or five agents passing work to each other with hundreds of numbered rules. Cards routed to an unread email (zero cards answered for a week), jobs showed success while failing, and a backup failed silently for weeks. The fix was radical simplification: one loop,…"
+        },
+        {
+          "title": "Educare co-founder: 'I confused building infrastructure with actually growing the business'",
+          "detail": "The two co-founders of Educare, running a continuing-education business entirely with AI and no staff, found that capabilities grew faster than revenue because AI didn't solve finding customers, brand-building, or product-market fit. The co-founder's blunt self-diagnosis is the clearest articulation in the episode of…"
+        }
+      ],
+      "synthesis": "The episode's central argument is that the gap between AI capability and practical deployment is not technical — it's institutional. Across 12 real-world case studies submitted by community members, a consistent pattern emerges: a non-traditional builder (a school superintendent, a transit dispatch manager, a 73-year-old contractor, a solo surgeon) uses AI coding tools like Claude Code and Codex to build something genuinely useful, often replacing commercial software and saving real money or time. The technical barriers have collapsed; the organizational, compliance, and regulatory ones have not.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [
+        {
+          "metric": "Secondary teacher adoption rate — new Lancer Behavioral Support app",
+          "value": "100%",
+          "context": "First month of deployment at Ellsworth Community School, vs. roughly 50% on the prior commercial system"
+        },
+        {
+          "metric": "Secondary teacher adoption rate — prior commercial behavior app",
+          "value": "roughly 50%",
+          "context": "Baseline at Ellsworth Community School before the custom app was deployed"
+        },
+        {
+          "metric": "Classroom incidents logged in first month",
+          "value": "about 100",
+          "context": "Logged by teachers in Lancer Behavioral Support during the first month of live use"
+        },
+        {
+          "metric": "Office referrals logged in first month",
+          "value": "15",
+          "context": "Logged via Lancer Behavioral Support in the first month, used by student support team for interventions"
+        },
+        {
+          "metric": "Number of AI tools built by cybersecurity infrastructure engineer",
+          "value": "more than 50",
+          "context": "Built over the summer and fall using Cursor and Claude Code (Sonnet and Opus models)"
+        }
+      ],
+      "topics": [
+        "AI as individual builder tool",
+        "institutional / compliance barriers",
+        "overbuilding and agent complexity",
+        "player/public hostility to AI content",
+        "model stacking / architecture patterns",
+        "published AI case studies"
+      ]
+    },
+    {
       "id": "live-allin-3v3sk9",
       "podcastId": "allin",
       "show": "All-In",
@@ -607,7 +673,7 @@
       "id": "live-diaryofaceo-1ena06",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "This 1 Hidden Part Of Your Brain Is The Reason You'll FAIL Your New Year's Goals! | Joe Hudson",
+      "title": "Why Do We Sabotage Our Own Goals? The Brain Science Behind New Year's Failure | Joe Hudson",
       "date": "2026-12-17T06:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M7TPJNK8WSX7Z4ZKN9BT99MR.mp3",
       "summarised": true,
@@ -1328,6 +1394,56 @@
       ]
     },
     {
+      "id": "live-stratechery-1lij4va",
+      "podcastId": "stratechery",
+      "show": "Stratechery",
+      "title": "AI Computers",
+      "date": "2026-12-14T11:45:43.000Z",
+      "url": "https://www.youtube.com/watch?v=dLkKtVchXYU",
+      "summarised": true,
+      "tone": "mixed",
+      "keyPoints": [
+        {
+          "title": "231-Pound Machine Called the Real 'AI Computer'",
+          "detail": "Thompson declares his newest computer is a 231-pound bench workstation with terrible performance and no keyboard, mouse, or touch interface — contrasting it directly with the new MacBook Pro. His point is that 'AI computer' should be defined by use-case fit, not specs."
+        },
+        {
+          "title": "Alexa for Shopping Dismissed as 'Absurd'",
+          "detail": "Thompson explicitly calls it absurd to think any separate shopping bot can fill your carts, because the right purchasing agent is the one that already helped you understand and design the solution. This is a pointed rejection of Amazon's agentic commerce strategy."
+        },
+        {
+          "title": "The 'Partner, Not Purchaser' Paradigm Shift",
+          "detail": "Thompson frames the new AI paradigm as a digital partner (like a knowledgeable collaborator named Jim) who works with you to solve a problem and then constructs purchasing carts as a downstream step — not a transactional bot. This is the connective tissue linking his Agentic Commerce and Cart Construction essays."
+        },
+        {
+          "title": "Thickest Thin Client: Extending the 'Thin Is In' Thesis",
+          "detail": "Thompson explicitly calls the 231-pound bench computer the 'thickest thin client you've ever seen,' extending his earlier 'Thin Is In' thesis into physical workspace AI. The machine's own compute is poor; its intelligence is entirely offloaded to AI in the cloud."
+        }
+      ],
+      "synthesis": "The central argument of this episode is that AI's real value lies not in transactional shortcuts but in working as a genuine partner at a higher level of abstraction — and that this requires rethinking what a 'computer' even is. Ben Thompson makes this case by contrasting the new Apple MacBook Pro (powerful M5 Pro/Max chips, OLED screen, lighter than its predecessor) with his actual newest 'computer': a 231-pound bench workstation that has terrible performance, no keyboard, mouse, or touch interface. The punchline is that the heavy, dumb-looking bench machine is, in Thompson's framing, more of an AI computer than any MacBook Pro, because it is purpose-built for the moment *after* orders arrive and real-world physical work begins.",
+      "beneficiaries": [],
+      "atRisk": [],
+      "numbers": [
+        {
+          "metric": "Weight of Thompson's bench 'AI computer'",
+          "value": "231 pounds",
+          "context": "Contrasted with the lighter new MacBook Pro; described as the 'thickest thin client you've ever seen'"
+        },
+        {
+          "metric": "Number of taps to take a photo on a phone for AI use",
+          "value": "five taps",
+          "context": "Illustrating the friction of using a smartphone as an AI interface during hands-on physical work at a workbench"
+        }
+      ],
+      "topics": [
+        "Apple MacBook Pro M5",
+        "bench/workroom AI computer",
+        "Alexa for Shopping",
+        "smartphone as AI interface",
+        "agentic AI as partner"
+      ]
+    },
+    {
       "id": "live-oddlots-1rpjw1n",
       "podcastId": "oddlots",
       "show": "Odd Lots",
@@ -1403,7 +1519,7 @@
       "id": "live-diaryofaceo-5kjdtd",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Was Jesus Real? New Testament Scholar Jeremiah Johnston on the Evidence",
+      "title": "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston",
       "date": "2026-12-14T06:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M9GMS9TZ6928C9C3XN7QC1S4.mp3",
       "summarised": true,

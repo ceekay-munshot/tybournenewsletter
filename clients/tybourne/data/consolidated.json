@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:56:05.613Z",
+  "generatedAt": "2026-12-20T21:10:35.311Z",
   "client": {
     "id": "tybourne",
     "name": "Tybourne Global Holdings",
@@ -2875,67 +2875,12 @@
       "direction": "down",
       "asOf": "2026-12-18T00:00:00.000Z",
       "isStale": false,
-      "breakdown": [
-        {
-          "label": "Google",
-          "thisValue": 0.631,
-          "lastValue": 0.6360887096774194,
-          "changePct": -0.008,
-          "direction": "down",
-          "bigMove": false,
-          "prevChangePct": -0.002,
-          "prevDirection": "down",
-          "prevValue": 0.6373634365505204,
-          "series": [
-            {
-              "label": "Q3 '26",
-              "value": null,
-              "changePct": -0.002,
-              "changeAbs": null,
-              "direction": "down"
-            },
-            {
-              "label": "Q4 '26 (QTD)",
-              "value": 0.631,
-              "changePct": -0.008,
-              "changeAbs": null,
-              "direction": "down"
-            }
-          ]
-        },
-        {
-          "label": "Anthropic",
-          "thisValue": 5.107,
-          "lastValue": 5.107,
-          "changePct": 0,
-          "direction": "flat",
-          "bigMove": false,
-          "prevChangePct": 0,
-          "prevDirection": "flat",
-          "prevValue": 5.107,
-          "series": [
-            {
-              "label": "Q3 '26",
-              "value": null,
-              "changePct": 0,
-              "changeAbs": null,
-              "direction": "flat"
-            },
-            {
-              "label": "Q4 '26 (QTD)",
-              "value": 5.107,
-              "changePct": 0,
-              "changeAbs": null,
-              "direction": "flat"
-            }
-          ]
-        }
-      ],
-      "summary": "Quarter-on-quarter input price down 4.9% (output -3.3%); biggest move: Google -0.8%. List prices are otherwise flat month-to-month.",
+      "breakdown": [],
+      "summary": "Quarter-on-quarter input price down 4.9% (output -3.3%). List prices are otherwise flat month-to-month.",
       "sourceName": "pricepertoken.com / getdeploying.com",
       "sourceUrl": "https://ai-compute-pricing.pages.dev/",
       "dashboardUrl": "https://ai-compute-pricing.pages.dev/",
-      "notes": "Equal-weighted basket of comparable frontier models ($/1M tokens), input price. List prices reset quarterly — month-to-month they are flat. The per-provider breakdown shows the quarterly movers; output-price change is noted in the summary. NOTE: the pricing source reported a degraded fetch this run, so some providers may be missing from the breakdown — it refreshes automatically.",
+      "notes": "Equal-weighted basket of comparable frontier models ($/1M tokens), input price. List prices reset quarterly — month-to-month they are flat. The per-provider breakdown shows the quarterly movers; output-price change is noted in the summary.",
       "status": "ok",
       "views": [
         {
@@ -2978,63 +2923,8 @@
           "changeAbs": -0.1200000000000001,
           "direction": "down",
           "bigMove": false,
-          "breakdown": [
-            {
-              "label": "Google",
-              "thisValue": 0.631,
-              "lastValue": 0.6360887096774194,
-              "changePct": -0.008,
-              "direction": "down",
-              "bigMove": false,
-              "prevChangePct": -0.002,
-              "prevDirection": "down",
-              "prevValue": 0.6373634365505204,
-              "series": [
-                {
-                  "label": "Q3 '26",
-                  "value": null,
-                  "changePct": -0.002,
-                  "changeAbs": null,
-                  "direction": "down"
-                },
-                {
-                  "label": "Q4 '26 (QTD)",
-                  "value": 0.631,
-                  "changePct": -0.008,
-                  "changeAbs": null,
-                  "direction": "down"
-                }
-              ]
-            },
-            {
-              "label": "Anthropic",
-              "thisValue": 5.107,
-              "lastValue": 5.107,
-              "changePct": 0,
-              "direction": "flat",
-              "bigMove": false,
-              "prevChangePct": 0,
-              "prevDirection": "flat",
-              "prevValue": 5.107,
-              "series": [
-                {
-                  "label": "Q3 '26",
-                  "value": null,
-                  "changePct": 0,
-                  "changeAbs": null,
-                  "direction": "flat"
-                },
-                {
-                  "label": "Q4 '26 (QTD)",
-                  "value": 5.107,
-                  "changePct": 0,
-                  "changeAbs": null,
-                  "direction": "flat"
-                }
-              ]
-            }
-          ],
-          "summary": "Quarter-on-quarter input price down 4.9% (output -3.3%); biggest move: Google -0.8%. List prices are otherwise flat month-to-month.",
+          "breakdown": [],
+          "summary": "Quarter-on-quarter input price down 4.9% (output -3.3%). List prices are otherwise flat month-to-month.",
           "prevLabel": "Q2 '26",
           "prevValue": 2.39,
           "prevChangePct": 0.02510460251046027,
@@ -14517,7 +14407,7 @@
       "changePct": 0.20586815971357914,
       "changeAbs": 43125209118908,
       "direction": "up",
-      "asOf": "2026-12-20T16:55:50.072Z",
+      "asOf": "2026-12-20T21:10:18.358Z",
       "isStale": false,
       "breakdown": [
         {
@@ -16172,7 +16062,7 @@
             "Top Gemini model on OpenRouter: Gemini 4 Neon 1118, ranked #15 by tokens.",
             "Consumer app downloads (UBS): Gemini 25.9% — #2 behind ChatGPT null% and ahead of Claude null%."
           ],
-          "asOf": "2026-12-20T16:55:50.169Z"
+          "asOf": "2026-12-20T21:10:18.428Z"
         }
       ],
       "prevLabel": "Oct '26",
@@ -20553,7 +20443,7 @@
       "changePct": null,
       "changeAbs": 45,
       "direction": "flat",
-      "asOf": "2026-12-19T00:45:00.000Z",
+      "asOf": "2026-12-20T13:08:33.000Z",
       "isStale": false,
       "breakdown": [
         {
@@ -20564,14 +20454,14 @@
           "direction": "flat"
         },
         {
-          "label": "All-In",
+          "label": "AI Daily",
           "thisValue": 4,
           "lastValue": null,
           "changePct": null,
           "direction": "flat"
         },
         {
-          "label": "AI Daily",
+          "label": "All-In",
           "thisValue": 4,
           "lastValue": null,
           "changePct": null,
@@ -20635,6 +20525,7 @@
         }
       ],
       "highlights": [
+        "K-12 superintendent builds production app with no prior coding experience",
         "Warren's BIS Gotcha Backfires Live",
         "Model Seven's 10x leap in biological discovery",
         "Thompson's 300-lb Workbench as a Conceptual Statement",
@@ -20643,12 +20534,12 @@
         "Rick Rubin's depressive episode triggered by a single ambiguous phone call",
         "$700B in planned AI capex discussed in February, $500B in AI bonds by September",
         "OpenAI Q4 revenue 42% behind target; $20B round still unclosed",
-        "Bezos's succession condition: only Jassy",
-        "No GPU spot market exists, per a top-100 global compute buyer"
+        "Bezos's succession condition: only Jassy"
       ],
       "tone": "Tone across 47 episodes — 17 mixed, 13 positive, 8 cautious, 1 neutral",
       "thisTone": "17 mixed, 13 positive, 8 cautious, 1 neutral",
       "newHighlights": [
+        "K-12 superintendent builds production app with no prior coding experience",
         "Warren's BIS Gotcha Backfires Live",
         "Model Seven's 10x leap in biological discovery",
         "Thompson's 300-lb Workbench as a Conceptual Statement",
@@ -20657,10 +20548,9 @@
         "Rick Rubin's depressive episode triggered by a single ambiguous phone call",
         "$700B in planned AI capex discussed in February, $500B in AI bonds by September",
         "OpenAI Q4 revenue 42% behind target; $20B round still unclosed",
-        "Bezos's succession condition: only Jassy",
-        "No GPU spot market exists, per a top-100 global compute buyer"
+        "Bezos's succession condition: only Jassy"
       ],
-      "summary": "Q4 '26 (QTD): 47 investor-podcast episodes across 11 shows. The recurring threads — Warren's BIS Gotcha Backfires Live; Model Seven's 10x leap in biological discovery; Thompson's 300-lb Workbench as a Conceptual Statement; Sharp Tech Goes Video for the First Time. Sentiment ran 17 mixed, 13 positive, 8 cautious, 1 neutral. Last quarter (Q3 '26) ran 2 episodes. New to the conversation this quarter: Warren's BIS Gotcha Backfires Live; Model Seven's 10x leap in biological discovery; Thompson's 300-lb Workbench as a Conceptual Statement.",
+      "summary": "Q4 '26 (QTD): 47 investor-podcast episodes across 11 shows. The recurring threads — K-12 superintendent builds production app with no prior coding experience; Warren's BIS Gotcha Backfires Live; Model Seven's 10x leap in biological discovery; Thompson's 300-lb Workbench as a Conceptual Statement. Sentiment ran 17 mixed, 13 positive, 8 cautious, 1 neutral. Last quarter (Q3 '26) ran 2 episodes. New to the conversation this quarter: K-12 superintendent builds production app with no prior coding experience; Warren's BIS Gotcha Backfires Live; Model Seven's 10x leap in biological discovery.",
       "sourceName": "Investor podcasts",
       "sourceUrl": "https://podcast-afg.pages.dev/",
       "dashboardUrl": "https://podcast-afg.pages.dev/",
