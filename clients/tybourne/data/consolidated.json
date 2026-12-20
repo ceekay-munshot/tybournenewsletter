@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:56:07.481Z",
+  "generatedAt": "2026-12-20T03:51:44.370Z",
   "client": {
     "id": "tybourne",
     "name": "Tybourne Global Holdings",
@@ -2877,61 +2877,34 @@
       "isStale": false,
       "breakdown": [
         {
-          "label": "OpenAI",
-          "thisValue": 4.197,
-          "lastValue": 4.1928071928071935,
-          "changePct": 0.001,
-          "direction": "up",
+          "label": "Google",
+          "thisValue": 0.629,
+          "lastValue": 0.6340725806451613,
+          "changePct": -0.008,
+          "direction": "down",
           "bigMove": false,
-          "prevChangePct": 0,
-          "prevDirection": "flat",
-          "prevValue": 4.1928071928071935,
+          "prevChangePct": -0.002,
+          "prevDirection": "down",
+          "prevValue": 0.6353432671795203,
           "series": [
             {
               "label": "Q3 '26",
               "value": null,
-              "changePct": 0,
+              "changePct": -0.002,
               "changeAbs": null,
-              "direction": "flat"
+              "direction": "down"
             },
             {
               "label": "Q4 '26 (QTD)",
-              "value": 4.197,
-              "changePct": 0.001,
+              "value": 0.629,
+              "changePct": -0.008,
               "changeAbs": null,
-              "direction": "up"
-            }
-          ]
-        },
-        {
-          "label": "Anthropic",
-          "thisValue": 5.106,
-          "lastValue": 5.106,
-          "changePct": 0,
-          "direction": "flat",
-          "bigMove": false,
-          "prevChangePct": 0,
-          "prevDirection": "flat",
-          "prevValue": 5.106,
-          "series": [
-            {
-              "label": "Q3 '26",
-              "value": null,
-              "changePct": 0,
-              "changeAbs": null,
-              "direction": "flat"
-            },
-            {
-              "label": "Q4 '26 (QTD)",
-              "value": 5.106,
-              "changePct": 0,
-              "changeAbs": null,
-              "direction": "flat"
+              "direction": "down"
             }
           ]
         }
       ],
-      "summary": "Quarter-on-quarter input price down 4.9% (output -3.2%); biggest move: OpenAI +0.1%. List prices are otherwise flat month-to-month.",
+      "summary": "Quarter-on-quarter input price down 4.9% (output -3.2%); biggest move: Google -0.8%. List prices are otherwise flat month-to-month.",
       "sourceName": "pricepertoken.com / getdeploying.com",
       "sourceUrl": "https://ai-compute-pricing.pages.dev/",
       "dashboardUrl": "https://ai-compute-pricing.pages.dev/",
@@ -2980,61 +2953,34 @@
           "bigMove": false,
           "breakdown": [
             {
-              "label": "OpenAI",
-              "thisValue": 4.197,
-              "lastValue": 4.1928071928071935,
-              "changePct": 0.001,
-              "direction": "up",
+              "label": "Google",
+              "thisValue": 0.629,
+              "lastValue": 0.6340725806451613,
+              "changePct": -0.008,
+              "direction": "down",
               "bigMove": false,
-              "prevChangePct": 0,
-              "prevDirection": "flat",
-              "prevValue": 4.1928071928071935,
+              "prevChangePct": -0.002,
+              "prevDirection": "down",
+              "prevValue": 0.6353432671795203,
               "series": [
                 {
                   "label": "Q3 '26",
                   "value": null,
-                  "changePct": 0,
+                  "changePct": -0.002,
                   "changeAbs": null,
-                  "direction": "flat"
+                  "direction": "down"
                 },
                 {
                   "label": "Q4 '26 (QTD)",
-                  "value": 4.197,
-                  "changePct": 0.001,
+                  "value": 0.629,
+                  "changePct": -0.008,
                   "changeAbs": null,
-                  "direction": "up"
-                }
-              ]
-            },
-            {
-              "label": "Anthropic",
-              "thisValue": 5.106,
-              "lastValue": 5.106,
-              "changePct": 0,
-              "direction": "flat",
-              "bigMove": false,
-              "prevChangePct": 0,
-              "prevDirection": "flat",
-              "prevValue": 5.106,
-              "series": [
-                {
-                  "label": "Q3 '26",
-                  "value": null,
-                  "changePct": 0,
-                  "changeAbs": null,
-                  "direction": "flat"
-                },
-                {
-                  "label": "Q4 '26 (QTD)",
-                  "value": 5.106,
-                  "changePct": 0,
-                  "changeAbs": null,
-                  "direction": "flat"
+                  "direction": "down"
                 }
               ]
             }
           ],
-          "summary": "Quarter-on-quarter input price down 4.9% (output -3.2%); biggest move: OpenAI +0.1%. List prices are otherwise flat month-to-month.",
+          "summary": "Quarter-on-quarter input price down 4.9% (output -3.2%); biggest move: Google -0.8%. List prices are otherwise flat month-to-month.",
           "prevLabel": "Q2 '26",
           "prevValue": 2.39,
           "prevChangePct": 0.02510460251046027,
@@ -14517,7 +14463,7 @@
       "changePct": 0.20586815971357914,
       "changeAbs": 43125209118908,
       "direction": "up",
-      "asOf": "2026-12-19T20:55:50.897Z",
+      "asOf": "2026-12-20T03:51:27.958Z",
       "isStale": false,
       "breakdown": [
         {
@@ -16169,10 +16115,10 @@
           "body": "OpenRouter measures one slice (developer API routing, cost-sensitive). On the slices that track Google’s actual business, Gemini is strong — the share drop here is a routing story, not a collapse.",
           "bullets": [
             "OpenRouter developer tokens: Google share 3.0% → 4.4% (+1.3pp), 11.0T routed — down, but far from gone.",
-            "Top Gemini model on OpenRouter: Gemini 4 Neon 1118, ranked #14 by tokens.",
+            "Top Gemini model on OpenRouter: Gemini 4 Neon 1118, ranked #15 by tokens.",
             "Consumer app downloads (UBS): Gemini 25.9% — #2 behind ChatGPT null% and ahead of Claude null%."
           ],
-          "asOf": "2026-12-19T20:55:50.971Z"
+          "asOf": "2026-12-20T03:51:28.031Z"
         }
       ],
       "prevLabel": "Oct '26",
@@ -20548,10 +20494,10 @@
       "comparison": "QoQ",
       "thisPeriodLabel": "Q4 '26 (QTD)",
       "lastPeriodLabel": "Q3 '26",
-      "thisValue": 47,
+      "thisValue": 51,
       "lastValue": 2,
       "changePct": null,
-      "changeAbs": 45,
+      "changeAbs": 49,
       "direction": "flat",
       "asOf": "2026-12-19T00:45:00.000Z",
       "isStale": false,
@@ -20606,6 +20552,13 @@
           "direction": "flat"
         },
         {
+          "label": "Lenny's",
+          "thisValue": 4,
+          "lastValue": null,
+          "changePct": null,
+          "direction": "flat"
+        },
+        {
           "label": "Invest Like the Best",
           "thisValue": 4,
           "lastValue": null,
@@ -20646,8 +20599,8 @@
         "Bezos's succession condition: only Jassy",
         "No GPU spot market exists, per a top-100 global compute buyer"
       ],
-      "tone": "Tone across 47 episodes — 17 mixed, 13 positive, 8 cautious, 1 neutral",
-      "thisTone": "17 mixed, 13 positive, 8 cautious, 1 neutral",
+      "tone": "Tone across 51 episodes — 18 mixed, 14 positive, 9 cautious, 1 neutral",
+      "thisTone": "18 mixed, 14 positive, 9 cautious, 1 neutral",
       "newHighlights": [
         "Warren's BIS Gotcha Backfires Live",
         "Model Seven's 10x leap in biological discovery",
@@ -20660,11 +20613,11 @@
         "Bezos's succession condition: only Jassy",
         "No GPU spot market exists, per a top-100 global compute buyer"
       ],
-      "summary": "Q4 '26 (QTD): 47 investor-podcast episodes across 11 shows. The recurring threads — Warren's BIS Gotcha Backfires Live; Model Seven's 10x leap in biological discovery; Thompson's 300-lb Workbench as a Conceptual Statement; Sharp Tech Goes Video for the First Time. Sentiment ran 17 mixed, 13 positive, 8 cautious, 1 neutral. Last quarter (Q3 '26) ran 2 episodes. New to the conversation this quarter: Warren's BIS Gotcha Backfires Live; Model Seven's 10x leap in biological discovery; Thompson's 300-lb Workbench as a Conceptual Statement.",
+      "summary": "Q4 '26 (QTD): 51 investor-podcast episodes across 12 shows. The recurring threads — Warren's BIS Gotcha Backfires Live; Model Seven's 10x leap in biological discovery; Thompson's 300-lb Workbench as a Conceptual Statement; Sharp Tech Goes Video for the First Time. Sentiment ran 18 mixed, 14 positive, 9 cautious, 1 neutral. Last quarter (Q3 '26) ran 2 episodes. New to the conversation this quarter: Warren's BIS Gotcha Backfires Live; Model Seven's 10x leap in biological discovery; Thompson's 300-lb Workbench as a Conceptual Statement.",
       "sourceName": "Investor podcasts",
       "sourceUrl": "https://podcast-afg.pages.dev/",
       "dashboardUrl": "https://podcast-afg.pages.dev/",
-      "notes": "47 investor-podcast episodes analysed this quarter across 11 shows. A qualitative read of the quarter's narrative, not a quantitative mover.",
+      "notes": "51 investor-podcast episodes analysed this quarter across 12 shows. A qualitative read of the quarter's narrative, not a quantitative mover.",
       "status": "ok"
     }
   ]
