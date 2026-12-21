@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:10:35.311Z",
+  "generatedAt": "2026-12-21T04:14:52.093Z",
   "client": {
     "id": "tybourne",
     "name": "Tybourne Global Holdings",
@@ -441,437 +441,16 @@
         {
           "comparison": "WoW",
           "label": "Week",
-          "available": true,
-          "thisPeriodLabel": "Dec 14-20",
-          "lastPeriodLabel": "Dec 7-13",
+          "available": false,
+          "unavailableReason": "No like-for-like cohort for this window yet.",
+          "thisPeriodLabel": "Dec 21-27",
+          "lastPeriodLabel": "Dec 14-20",
           "thisValue": null,
           "lastValue": null,
-          "changePct": 0.00004368528248404766,
+          "changePct": null,
           "changeAbs": null,
           "direction": "flat",
-          "bigMove": false,
-          "breakdown": [
-            {
-              "label": "Server",
-              "thisValue": 1364.5164775051123,
-              "lastValue": 1369.7665593047036,
-              "changePct": -0.0027071128752725717,
-              "direction": "down",
-              "bigMove": false,
-              "sub": [
-                {
-                  "label": "Intel",
-                  "thisValue": 1207.7365046604527,
-                  "lastValue": 1207.5362383488682,
-                  "changePct": 0.00016584704063076378,
-                  "direction": "flat",
-                  "bigMove": false,
-                  "prevValue": 1210.4641611185086,
-                  "prevChangePct": -0.0024188430055912848,
-                  "prevChangeAbs": null,
-                  "prevDirection": "down",
-                  "series": [
-                    {
-                      "label": "Nov 23-29",
-                      "value": 1209.2272902796271,
-                      "changePct": -0.00018794442792301116,
-                      "changeAbs": null,
-                      "direction": "flat"
-                    },
-                    {
-                      "label": "Nov 30-Dec 6",
-                      "value": 1210.4641611185086,
-                      "changePct": 0.0010228605067252672,
-                      "changeAbs": null,
-                      "direction": "up"
-                    },
-                    {
-                      "label": "Dec 7-13",
-                      "value": 1207.5362383488682,
-                      "changePct": -0.0024188430055912848,
-                      "changeAbs": null,
-                      "direction": "down"
-                    },
-                    {
-                      "label": "Dec 14-20",
-                      "value": 1207.7365046604527,
-                      "changePct": 0.00016584704063076378,
-                      "changeAbs": null,
-                      "direction": "flat"
-                    }
-                  ]
-                },
-                {
-                  "label": "AMD",
-                  "thisValue": 1883.2026431718061,
-                  "lastValue": 1906.4844933920706,
-                  "changePct": -0.012211927398811799,
-                  "direction": "down",
-                  "bigMove": false,
-                  "prevValue": 1910.7529515418503,
-                  "prevChangePct": -0.0022339141992874594,
-                  "prevChangeAbs": null,
-                  "prevDirection": "down",
-                  "series": [
-                    {
-                      "label": "Nov 23-29",
-                      "value": 1945.3532599118944,
-                      "changePct": -0.031665709468612226,
-                      "changeAbs": null,
-                      "direction": "down"
-                    },
-                    {
-                      "label": "Nov 30-Dec 6",
-                      "value": 1910.7529515418503,
-                      "changePct": -0.017786131230278963,
-                      "changeAbs": null,
-                      "direction": "down"
-                    },
-                    {
-                      "label": "Dec 7-13",
-                      "value": 1906.4844933920706,
-                      "changePct": -0.0022339141992874594,
-                      "changeAbs": null,
-                      "direction": "down"
-                    },
-                    {
-                      "label": "Dec 14-20",
-                      "value": 1883.2026431718061,
-                      "changePct": -0.012211927398811799,
-                      "changeAbs": null,
-                      "direction": "down"
-                    }
-                  ]
-                }
-              ],
-              "prevValue": 1373.0056288343558,
-              "prevChangePct": -0.0023759198572978614,
-              "prevChangeAbs": null,
-              "prevDirection": "down",
-              "series": [
-                {
-                  "label": "Nov 23-29",
-                  "value": 1380.0867944785277,
-                  "changePct": -0.007494133246160692,
-                  "changeAbs": null,
-                  "direction": "down"
-                },
-                {
-                  "label": "Nov 30-Dec 6",
-                  "value": 1373.0056288343558,
-                  "changePct": -0.0033428257144403365,
-                  "changeAbs": null,
-                  "direction": "down"
-                },
-                {
-                  "label": "Dec 7-13",
-                  "value": 1369.7665593047036,
-                  "changePct": -0.0023759198572978614,
-                  "changeAbs": null,
-                  "direction": "down"
-                },
-                {
-                  "label": "Dec 14-20",
-                  "value": 1364.5164775051123,
-                  "changePct": -0.0027071128752725717,
-                  "changeAbs": null,
-                  "direction": "down"
-                }
-              ]
-            },
-            {
-              "label": "Laptop",
-              "thisValue": 351.5911013215859,
-              "lastValue": 351.5911013215859,
-              "changePct": 0,
-              "direction": "flat",
-              "bigMove": false,
-              "sub": [
-                {
-                  "label": "Intel",
-                  "thisValue": 395.4417171717172,
-                  "lastValue": 395.4417171717172,
-                  "changePct": 0,
-                  "direction": "flat",
-                  "bigMove": false,
-                  "prevValue": 395.4417171717172,
-                  "prevChangePct": 0,
-                  "prevChangeAbs": null,
-                  "prevDirection": "flat",
-                  "series": [
-                    {
-                      "label": "Nov 23-29",
-                      "value": 395.4417171717172,
-                      "changePct": 0,
-                      "changeAbs": null,
-                      "direction": "flat"
-                    },
-                    {
-                      "label": "Nov 30-Dec 6",
-                      "value": 395.4417171717172,
-                      "changePct": 0,
-                      "changeAbs": null,
-                      "direction": "flat"
-                    },
-                    {
-                      "label": "Dec 7-13",
-                      "value": 395.4417171717172,
-                      "changePct": 0,
-                      "changeAbs": null,
-                      "direction": "flat"
-                    },
-                    {
-                      "label": "Dec 14-20",
-                      "value": 395.4417171717172,
-                      "changePct": 0,
-                      "changeAbs": null,
-                      "direction": "flat"
-                    }
-                  ]
-                },
-                {
-                  "label": "AMD",
-                  "thisValue": 52.19724137931034,
-                  "lastValue": 52.19724137931034,
-                  "changePct": 0,
-                  "direction": "flat",
-                  "bigMove": false,
-                  "prevValue": 52.19724137931034,
-                  "prevChangePct": 0,
-                  "prevChangeAbs": null,
-                  "prevDirection": "flat",
-                  "series": [
-                    {
-                      "label": "Nov 23-29",
-                      "value": 52.19724137931034,
-                      "changePct": 0,
-                      "changeAbs": null,
-                      "direction": "flat"
-                    },
-                    {
-                      "label": "Nov 30-Dec 6",
-                      "value": 52.19724137931034,
-                      "changePct": 0,
-                      "changeAbs": null,
-                      "direction": "flat"
-                    },
-                    {
-                      "label": "Dec 7-13",
-                      "value": 52.19724137931034,
-                      "changePct": 0,
-                      "changeAbs": null,
-                      "direction": "flat"
-                    },
-                    {
-                      "label": "Dec 14-20",
-                      "value": 52.19724137931034,
-                      "changePct": 0,
-                      "changeAbs": null,
-                      "direction": "flat"
-                    }
-                  ]
-                }
-              ],
-              "prevValue": 351.5911013215859,
-              "prevChangePct": 0,
-              "prevChangeAbs": null,
-              "prevDirection": "flat",
-              "series": [
-                {
-                  "label": "Nov 23-29",
-                  "value": 351.5911013215859,
-                  "changePct": 0,
-                  "changeAbs": null,
-                  "direction": "flat"
-                },
-                {
-                  "label": "Nov 30-Dec 6",
-                  "value": 351.5911013215859,
-                  "changePct": 0,
-                  "changeAbs": null,
-                  "direction": "flat"
-                },
-                {
-                  "label": "Dec 7-13",
-                  "value": 351.5911013215859,
-                  "changePct": 0,
-                  "changeAbs": null,
-                  "direction": "flat"
-                },
-                {
-                  "label": "Dec 14-20",
-                  "value": 351.5911013215859,
-                  "changePct": 0,
-                  "changeAbs": null,
-                  "direction": "flat"
-                }
-              ]
-            },
-            {
-              "label": "Desktop",
-              "thisValue": 191.0692429022082,
-              "lastValue": 190.64638012618295,
-              "changePct": 0.0021731783088325116,
-              "direction": "up",
-              "bigMove": false,
-              "sub": [
-                {
-                  "label": "Intel",
-                  "thisValue": 197.42860837438423,
-                  "lastValue": 196.84834975369458,
-                  "changePct": 0.0029477444002742187,
-                  "direction": "up",
-                  "bigMove": false,
-                  "prevValue": 195.82671182266012,
-                  "prevChangePct": 0.005217050940219267,
-                  "prevChangeAbs": null,
-                  "prevDirection": "up",
-                  "series": [
-                    {
-                      "label": "Nov 23-29",
-                      "value": 195.87874384236454,
-                      "changePct": -0.0005788407927680651,
-                      "changeAbs": null,
-                      "direction": "down"
-                    },
-                    {
-                      "label": "Nov 30-Dec 6",
-                      "value": 195.82671182266012,
-                      "changePct": -0.0002656338236796819,
-                      "changeAbs": null,
-                      "direction": "flat"
-                    },
-                    {
-                      "label": "Dec 7-13",
-                      "value": 196.84834975369458,
-                      "changePct": 0.005217050940219267,
-                      "changeAbs": null,
-                      "direction": "up"
-                    },
-                    {
-                      "label": "Dec 14-20",
-                      "value": 197.42860837438423,
-                      "changePct": 0.0029477444002742187,
-                      "changeAbs": null,
-                      "direction": "up"
-                    }
-                  ]
-                },
-                {
-                  "label": "AMD",
-                  "thisValue": 179.7451096491228,
-                  "lastValue": 179.60252192982458,
-                  "changePct": 0.0007939071109143841,
-                  "direction": "up",
-                  "bigMove": false,
-                  "prevValue": 179.85875,
-                  "prevChangePct": -0.0014246071996798638,
-                  "prevChangeAbs": null,
-                  "prevDirection": "down",
-                  "series": [
-                    {
-                      "label": "Nov 23-29",
-                      "value": 179.74807017543858,
-                      "changePct": 0.0019578274960343704,
-                      "changeAbs": null,
-                      "direction": "up"
-                    },
-                    {
-                      "label": "Nov 30-Dec 6",
-                      "value": 179.85875,
-                      "changePct": 0.0006157497237849927,
-                      "changeAbs": null,
-                      "direction": "up"
-                    },
-                    {
-                      "label": "Dec 7-13",
-                      "value": 179.60252192982458,
-                      "changePct": -0.0014246071996798638,
-                      "changeAbs": null,
-                      "direction": "down"
-                    },
-                    {
-                      "label": "Dec 14-20",
-                      "value": 179.7451096491228,
-                      "changePct": 0.0007939071109143841,
-                      "changeAbs": null,
-                      "direction": "up"
-                    }
-                  ]
-                }
-              ],
-              "prevValue": 190.08429022082018,
-              "prevChangePct": 0.002828568202211378,
-              "prevChangeAbs": null,
-              "prevDirection": "up",
-              "series": [
-                {
-                  "label": "Nov 23-29",
-                  "value": 190.07780757097794,
-                  "changePct": 0.0003333995382208234,
-                  "changeAbs": null,
-                  "direction": "flat"
-                },
-                {
-                  "label": "Nov 30-Dec 6",
-                  "value": 190.08429022082018,
-                  "changePct": 0.00005133060663884461,
-                  "changeAbs": null,
-                  "direction": "flat"
-                },
-                {
-                  "label": "Dec 7-13",
-                  "value": 190.64638012618295,
-                  "changePct": 0.002828568202211378,
-                  "changeAbs": null,
-                  "direction": "up"
-                },
-                {
-                  "label": "Dec 14-20",
-                  "value": 191.0692429022082,
-                  "changePct": 0.0021731783088325116,
-                  "changeAbs": null,
-                  "direction": "up"
-                }
-              ]
-            }
-          ],
-          "summary": "Week-on-week CPU street price up 0.0% across server / laptop / desktop (Intel & AMD).",
-          "prevLabel": "Nov 30-Dec 6",
-          "prevValue": null,
-          "prevChangePct": 0.000510705564078738,
-          "prevChangeAbs": null,
-          "prevDirection": "up",
-          "series": [
-            {
-              "label": "Nov 23-29",
-              "value": null,
-              "changePct": -0.002792766558949111,
-              "changeAbs": null,
-              "direction": "down"
-            },
-            {
-              "label": "Nov 30-Dec 6",
-              "value": null,
-              "changePct": -0.0012956717911462169,
-              "changeAbs": null,
-              "direction": "down"
-            },
-            {
-              "label": "Dec 7-13",
-              "value": null,
-              "changePct": 0.000510705564078738,
-              "changeAbs": null,
-              "direction": "up"
-            },
-            {
-              "label": "Dec 14-20",
-              "value": null,
-              "changePct": 0.00004368528248404766,
-              "changeAbs": null,
-              "direction": "flat"
-            }
-          ]
+          "breakdown": []
         },
         {
           "comparison": "MoM",
@@ -2873,14 +2452,42 @@
       "changePct": -0.04897959183673473,
       "changeAbs": -0.1200000000000001,
       "direction": "down",
-      "asOf": "2026-12-18T00:00:00.000Z",
+      "asOf": "2026-12-19T00:00:00.000Z",
       "isStale": false,
-      "breakdown": [],
-      "summary": "Quarter-on-quarter input price down 4.9% (output -3.3%). List prices are otherwise flat month-to-month.",
+      "breakdown": [
+        {
+          "label": "Google",
+          "thisValue": 0.631,
+          "lastValue": 0.6360887096774194,
+          "changePct": -0.008,
+          "direction": "down",
+          "bigMove": false,
+          "prevChangePct": -0.002,
+          "prevDirection": "down",
+          "prevValue": 0.6373634365505204,
+          "series": [
+            {
+              "label": "Q3 '26",
+              "value": null,
+              "changePct": -0.002,
+              "changeAbs": null,
+              "direction": "down"
+            },
+            {
+              "label": "Q4 '26 (QTD)",
+              "value": 0.631,
+              "changePct": -0.008,
+              "changeAbs": null,
+              "direction": "down"
+            }
+          ]
+        }
+      ],
+      "summary": "Quarter-on-quarter input price down 4.9% (output -3.3%); biggest move: Google -0.8%. List prices are otherwise flat month-to-month.",
       "sourceName": "pricepertoken.com / getdeploying.com",
       "sourceUrl": "https://ai-compute-pricing.pages.dev/",
       "dashboardUrl": "https://ai-compute-pricing.pages.dev/",
-      "notes": "Equal-weighted basket of comparable frontier models ($/1M tokens), input price. List prices reset quarterly — month-to-month they are flat. The per-provider breakdown shows the quarterly movers; output-price change is noted in the summary.",
+      "notes": "Equal-weighted basket of comparable frontier models ($/1M tokens), input price. List prices reset quarterly — month-to-month they are flat. The per-provider breakdown shows the quarterly movers; output-price change is noted in the summary. NOTE: the pricing source reported a degraded fetch this run, so some providers may be missing from the breakdown — it refreshes automatically.",
       "status": "ok",
       "views": [
         {
@@ -2923,8 +2530,36 @@
           "changeAbs": -0.1200000000000001,
           "direction": "down",
           "bigMove": false,
-          "breakdown": [],
-          "summary": "Quarter-on-quarter input price down 4.9% (output -3.3%). List prices are otherwise flat month-to-month.",
+          "breakdown": [
+            {
+              "label": "Google",
+              "thisValue": 0.631,
+              "lastValue": 0.6360887096774194,
+              "changePct": -0.008,
+              "direction": "down",
+              "bigMove": false,
+              "prevChangePct": -0.002,
+              "prevDirection": "down",
+              "prevValue": 0.6373634365505204,
+              "series": [
+                {
+                  "label": "Q3 '26",
+                  "value": null,
+                  "changePct": -0.002,
+                  "changeAbs": null,
+                  "direction": "down"
+                },
+                {
+                  "label": "Q4 '26 (QTD)",
+                  "value": 0.631,
+                  "changePct": -0.008,
+                  "changeAbs": null,
+                  "direction": "down"
+                }
+              ]
+            }
+          ],
+          "summary": "Quarter-on-quarter input price down 4.9% (output -3.3%); biggest move: Google -0.8%. List prices are otherwise flat month-to-month.",
           "prevLabel": "Q2 '26",
           "prevValue": 2.39,
           "prevChangePct": 0.02510460251046027,
@@ -3864,7 +3499,7 @@
                       "direction": "flat"
                     },
                     {
-                      "label": "wk 14 Dec (WTD)",
+                      "label": "wk 21 Dec (WTD)",
                       "value": null,
                       "changePct": null,
                       "changeAbs": null,
@@ -3906,7 +3541,7 @@
                       "direction": "flat"
                     },
                     {
-                      "label": "wk 14 Dec (WTD)",
+                      "label": "wk 21 Dec (WTD)",
                       "value": null,
                       "changePct": null,
                       "changeAbs": null,
@@ -3948,7 +3583,7 @@
                       "direction": "flat"
                     },
                     {
-                      "label": "wk 14 Dec (WTD)",
+                      "label": "wk 21 Dec (WTD)",
                       "value": null,
                       "changePct": null,
                       "changeAbs": null,
@@ -3990,7 +3625,7 @@
                       "direction": "flat"
                     },
                     {
-                      "label": "wk 14 Dec (WTD)",
+                      "label": "wk 21 Dec (WTD)",
                       "value": null,
                       "changePct": null,
                       "changeAbs": null,
@@ -4027,7 +3662,7 @@
                   "direction": "flat"
                 },
                 {
-                  "label": "wk 14 Dec (WTD)",
+                  "label": "wk 21 Dec (WTD)",
                   "value": null,
                   "changePct": null,
                   "changeAbs": null,
@@ -4069,7 +3704,7 @@
                   "direction": "flat"
                 },
                 {
-                  "label": "wk 14 Dec (WTD)",
+                  "label": "wk 21 Dec (WTD)",
                   "value": null,
                   "changePct": null,
                   "changeAbs": null,
@@ -4119,7 +3754,7 @@
                       "direction": "flat"
                     },
                     {
-                      "label": "wk 14 Dec (WTD)",
+                      "label": "wk 21 Dec (WTD)",
                       "value": null,
                       "changePct": null,
                       "changeAbs": null,
@@ -4161,7 +3796,7 @@
                       "direction": "flat"
                     },
                     {
-                      "label": "wk 14 Dec (WTD)",
+                      "label": "wk 21 Dec (WTD)",
                       "value": null,
                       "changePct": null,
                       "changeAbs": null,
@@ -4203,7 +3838,7 @@
                       "direction": "flat"
                     },
                     {
-                      "label": "wk 14 Dec (WTD)",
+                      "label": "wk 21 Dec (WTD)",
                       "value": null,
                       "changePct": null,
                       "changeAbs": null,
@@ -4245,7 +3880,7 @@
                       "direction": "flat"
                     },
                     {
-                      "label": "wk 14 Dec (WTD)",
+                      "label": "wk 21 Dec (WTD)",
                       "value": null,
                       "changePct": null,
                       "changeAbs": null,
@@ -4287,7 +3922,7 @@
                       "direction": "flat"
                     },
                     {
-                      "label": "wk 14 Dec (WTD)",
+                      "label": "wk 21 Dec (WTD)",
                       "value": null,
                       "changePct": null,
                       "changeAbs": null,
@@ -4324,7 +3959,7 @@
                   "direction": "flat"
                 },
                 {
-                  "label": "wk 14 Dec (WTD)",
+                  "label": "wk 21 Dec (WTD)",
                   "value": null,
                   "changePct": null,
                   "changeAbs": null,
@@ -4366,7 +4001,7 @@
                   "direction": "flat"
                 },
                 {
-                  "label": "wk 14 Dec (WTD)",
+                  "label": "wk 21 Dec (WTD)",
                   "value": null,
                   "changePct": null,
                   "changeAbs": null,
@@ -4408,7 +4043,7 @@
                   "direction": "flat"
                 },
                 {
-                  "label": "wk 14 Dec (WTD)",
+                  "label": "wk 21 Dec (WTD)",
                   "value": null,
                   "changePct": null,
                   "changeAbs": null,
@@ -4458,7 +4093,7 @@
                       "direction": "flat"
                     },
                     {
-                      "label": "wk 14 Dec (WTD)",
+                      "label": "wk 21 Dec (WTD)",
                       "value": null,
                       "changePct": null,
                       "changeAbs": null,
@@ -4495,7 +4130,7 @@
                   "direction": "flat"
                 },
                 {
-                  "label": "wk 14 Dec (WTD)",
+                  "label": "wk 21 Dec (WTD)",
                   "value": null,
                   "changePct": null,
                   "changeAbs": null,
@@ -4537,7 +4172,7 @@
                   "direction": "flat"
                 },
                 {
-                  "label": "wk 14 Dec (WTD)",
+                  "label": "wk 21 Dec (WTD)",
                   "value": null,
                   "changePct": null,
                   "changeAbs": null,
@@ -4579,7 +4214,7 @@
                   "direction": "flat"
                 },
                 {
-                  "label": "wk 14 Dec (WTD)",
+                  "label": "wk 21 Dec (WTD)",
                   "value": null,
                   "changePct": null,
                   "changeAbs": null,
@@ -4621,7 +4256,7 @@
                   "direction": "flat"
                 },
                 {
-                  "label": "wk 14 Dec (WTD)",
+                  "label": "wk 21 Dec (WTD)",
                   "value": null,
                   "changePct": null,
                   "changeAbs": null,
@@ -4657,14 +4292,14 @@
               "direction": "flat"
             },
             {
-              "label": "wk 14 Dec (WTD)",
+              "label": "wk 21 Dec (WTD)",
               "value": null,
               "changePct": null,
               "changeAbs": null,
               "direction": "flat"
             }
           ],
-          "summary": "Week-on-week like-for-like price down 0.3% (wk 5 Oct → wk 12 Oct) across 2 solidly-priced categories. No Graybar price has been captured since 19 Oct, so wk 14 Dec (WTD) is blank until captures resume."
+          "summary": "Week-on-week like-for-like price down 0.3% (wk 5 Oct → wk 12 Oct) across 2 solidly-priced categories. No Graybar price has been captured since 19 Oct, so wk 21 Dec (WTD) is blank until captures resume."
         },
         {
           "comparison": "MoM",
@@ -14402,22 +14037,22 @@
       "comparison": "MoM",
       "thisPeriodLabel": "Dec '26 (MTD)",
       "lastPeriodLabel": "Nov '26",
-      "thisValue": 252604951779975,
-      "lastValue": 209479742661067,
-      "changePct": 0.20586815971357914,
-      "changeAbs": 43125209118908,
+      "thisValue": 565334957679115,
+      "lastValue": 420759885167553,
+      "changePct": 0.3436046961891103,
+      "changeAbs": 144575072511562,
       "direction": "up",
-      "asOf": "2026-12-20T21:10:18.358Z",
+      "asOf": "2026-12-21T04:14:33.997Z",
       "isStale": false,
       "breakdown": [
         {
           "label": "DeepSeek",
-          "thisValue": 101727728753907,
-          "lastValue": 81036098478884,
-          "changePct": 0.2553384314326871,
+          "thisValue": 279675119056404,
+          "lastValue": 163035217010300,
+          "changePct": 0.7154276492221622,
           "direction": "up",
           "bigMove": true,
-          "note": "share 38.7% → 40.3% (+1.6pp)",
+          "note": "share 38.7% → 49.5% (+10.7pp)",
           "prevValue": null,
           "prevChangePct": 1.0687196544351243,
           "prevChangeAbs": null,
@@ -14446,8 +14081,8 @@
             },
             {
               "label": "Dec '26 (MTD)",
-              "value": 101727728753907,
-              "changePct": 0.2553384314326871,
+              "value": 279675119056404,
+              "changePct": 0.7154276492221622,
               "changeAbs": null,
               "direction": "up"
             }
@@ -14455,12 +14090,12 @@
         },
         {
           "label": "Others",
-          "thisValue": 53985905601813,
-          "lastValue": 38359313435053,
-          "changePct": 0.40737413596355754,
+          "thisValue": 110180244504181,
+          "lastValue": 82317188844417,
+          "changePct": 0.33848405236999,
           "direction": "up",
           "bigMove": true,
-          "note": "share 18.3% → 21.4% (+3.1pp)",
+          "note": "share 19.6% → 19.5% (-0.1pp)",
           "series": [
             {
               "label": "Sep '26",
@@ -14485,8 +14120,8 @@
             },
             {
               "label": "Dec '26 (MTD)",
-              "value": 53985905601813,
-              "changePct": 0.40737413596355754,
+              "value": 110180244504181,
+              "changePct": 0.33848405236999,
               "changeAbs": null,
               "direction": "up"
             }
@@ -14494,12 +14129,12 @@
         },
         {
           "label": "Anthropic",
-          "thisValue": 21760953477229,
-          "lastValue": 13614420912030,
-          "changePct": 0.5983752535519558,
+          "thisValue": 39636822061124,
+          "lastValue": 28332900935363,
+          "changePct": 0.3989680107783208,
           "direction": "up",
           "bigMove": true,
-          "note": "share 6.5% → 8.6% (+2.1pp)",
+          "note": "share 6.7% → 7.0% (+0.3pp)",
           "prevValue": null,
           "prevChangePct": 0.3721981083729274,
           "prevChangeAbs": null,
@@ -14528,51 +14163,8 @@
             },
             {
               "label": "Dec '26 (MTD)",
-              "value": 21760953477229,
-              "changePct": 0.5983752535519558,
-              "changeAbs": null,
-              "direction": "up"
-            }
-          ]
-        },
-        {
-          "label": "Z.ai",
-          "thisValue": 20704101371296,
-          "lastValue": 18074873020022,
-          "changePct": 0.14546317135182837,
-          "direction": "up",
-          "bigMove": false,
-          "note": "share 8.6% → 8.2% (-0.4pp)",
-          "prevValue": null,
-          "prevChangePct": 0.13886261085218898,
-          "prevChangeAbs": null,
-          "prevDirection": "up",
-          "series": [
-            {
-              "label": "Sep '26",
-              "value": 70877490624609,
-              "changePct": 0.7198477774221568,
-              "changeAbs": null,
-              "direction": "up"
-            },
-            {
-              "label": "Oct '26",
-              "value": 76929537729015,
-              "changePct": 0.08538743472818013,
-              "changeAbs": null,
-              "direction": "up"
-            },
-            {
-              "label": "Nov '26",
-              "value": 87612174189718,
-              "changePct": 0.13886261085218898,
-              "changeAbs": null,
-              "direction": "up"
-            },
-            {
-              "label": "Dec '26 (MTD)",
-              "value": 20704101371296,
-              "changePct": 0.14546317135182837,
+              "value": 39636822061124,
+              "changePct": 0.3989680107783208,
               "changeAbs": null,
               "direction": "up"
             }
@@ -14580,12 +14172,12 @@
         },
         {
           "label": "OpenAI",
-          "thisValue": 18946704538324,
-          "lastValue": 18640002084744,
-          "changePct": 0.01645399245051706,
+          "thisValue": 39095230026704,
+          "lastValue": 36656275772353,
+          "changePct": 0.06653578965571061,
           "direction": "up",
-          "bigMove": false,
-          "note": "share 8.9% → 7.5% (-1.4pp)",
+          "bigMove": true,
+          "note": "share 8.7% → 6.9% (-1.8pp)",
           "prevValue": null,
           "prevChangePct": 0.2620558277213939,
           "prevChangeAbs": null,
@@ -14614,8 +14206,51 @@
             },
             {
               "label": "Dec '26 (MTD)",
-              "value": 18946704538324,
-              "changePct": 0.01645399245051706,
+              "value": 39095230026704,
+              "changePct": 0.06653578965571061,
+              "changeAbs": null,
+              "direction": "up"
+            }
+          ]
+        },
+        {
+          "label": "Z.ai",
+          "thisValue": 36703182567019,
+          "lastValue": 35050017558301,
+          "changePct": 0.047165882469764296,
+          "direction": "up",
+          "bigMove": true,
+          "note": "share 8.3% → 6.5% (-1.8pp)",
+          "prevValue": null,
+          "prevChangePct": 0.13886261085218898,
+          "prevChangeAbs": null,
+          "prevDirection": "up",
+          "series": [
+            {
+              "label": "Sep '26",
+              "value": 70877490624609,
+              "changePct": 0.7198477774221568,
+              "changeAbs": null,
+              "direction": "up"
+            },
+            {
+              "label": "Oct '26",
+              "value": 76929537729015,
+              "changePct": 0.08538743472818013,
+              "changeAbs": null,
+              "direction": "up"
+            },
+            {
+              "label": "Nov '26",
+              "value": 87612174189718,
+              "changePct": 0.13886261085218898,
+              "changeAbs": null,
+              "direction": "up"
+            },
+            {
+              "label": "Dec '26 (MTD)",
+              "value": 36703182567019,
+              "changePct": 0.047165882469764296,
               "changeAbs": null,
               "direction": "up"
             }
@@ -14623,12 +14258,12 @@
         },
         {
           "label": "Google (Gemini)",
-          "thisValue": 11002376030600,
-          "lastValue": 6326245034598,
-          "changePct": 0.7391637488634115,
+          "thisValue": 21188891687596,
+          "lastValue": 13468731915049,
+          "changePct": 0.5731912863987622,
           "direction": "up",
           "bigMove": true,
-          "note": "share 3.0% → 4.4% (+1.3pp)",
+          "note": "share 3.2% → 3.7% (+0.5pp)",
           "prevValue": null,
           "prevChangePct": 0.698304893887242,
           "prevChangeAbs": null,
@@ -14657,10 +14292,96 @@
             },
             {
               "label": "Dec '26 (MTD)",
-              "value": 11002376030600,
-              "changePct": 0.7391637488634115,
+              "value": 21188891687596,
+              "changePct": 0.5731912863987622,
               "changeAbs": null,
               "direction": "up"
+            }
+          ]
+        },
+        {
+          "label": "Tencent",
+          "thisValue": 15305246417824,
+          "lastValue": 39150747513860,
+          "changePct": -0.6090688584577933,
+          "direction": "down",
+          "bigMove": true,
+          "note": "share 9.3% → 2.7% (-6.6pp)",
+          "prevValue": null,
+          "prevChangePct": 3.383245566709469,
+          "prevChangeAbs": null,
+          "prevDirection": "up",
+          "series": [
+            {
+              "label": "Sep '26",
+              "value": 58737069102417,
+              "changePct": 0.07398453136167012,
+              "changeAbs": null,
+              "direction": "up"
+            },
+            {
+              "label": "Oct '26",
+              "value": 45633262746016,
+              "changePct": -0.2230926152197435,
+              "changeAbs": null,
+              "direction": "down"
+            },
+            {
+              "label": "Nov '26",
+              "value": 200021796625963,
+              "changePct": 3.383245566709469,
+              "changeAbs": null,
+              "direction": "up"
+            },
+            {
+              "label": "Dec '26 (MTD)",
+              "value": 15305246417824,
+              "changePct": -0.6090688584577933,
+              "changeAbs": null,
+              "direction": "down"
+            }
+          ]
+        },
+        {
+          "label": "Nvidia",
+          "thisValue": 14347174724640,
+          "lastValue": 16279115974408,
+          "changePct": -0.11867605420375145,
+          "direction": "down",
+          "bigMove": false,
+          "note": "share 3.9% → 2.5% (-1.3pp)",
+          "prevValue": null,
+          "prevChangePct": 0.3077062363755553,
+          "prevChangeAbs": null,
+          "prevDirection": "up",
+          "series": [
+            {
+              "label": "Sep '26",
+              "value": 23747454049188,
+              "changePct": -0.039435216356106674,
+              "changeAbs": null,
+              "direction": "down"
+            },
+            {
+              "label": "Oct '26",
+              "value": 31581391459273,
+              "changePct": 0.32988535924139906,
+              "changeAbs": null,
+              "direction": "up"
+            },
+            {
+              "label": "Nov '26",
+              "value": 41299182564709,
+              "changePct": 0.3077062363755553,
+              "changeAbs": null,
+              "direction": "up"
+            },
+            {
+              "label": "Dec '26 (MTD)",
+              "value": 14347174724640,
+              "changePct": -0.11867605420375145,
+              "changeAbs": null,
+              "direction": "down"
             }
           ]
         },
@@ -14671,7 +14392,7 @@
           "changePct": 0.42248657056777333,
           "direction": "up",
           "bigMove": true,
-          "note": "share 3.1% → 3.6% (+0.6pp)",
+          "note": "share 1.5% → 1.6% (+0.1pp)",
           "series": [
             {
               "label": "Sep '26",
@@ -14702,95 +14423,9 @@
               "direction": "up"
             }
           ]
-        },
-        {
-          "label": "Tencent",
-          "thisValue": 8540158245160,
-          "lastValue": 18799112200431,
-          "changePct": -0.5457148106725911,
-          "direction": "down",
-          "bigMove": true,
-          "note": "share 9.0% → 3.4% (-5.6pp)",
-          "prevValue": null,
-          "prevChangePct": 3.383245566709469,
-          "prevChangeAbs": null,
-          "prevDirection": "up",
-          "series": [
-            {
-              "label": "Sep '26",
-              "value": 58737069102417,
-              "changePct": 0.07398453136167012,
-              "changeAbs": null,
-              "direction": "up"
-            },
-            {
-              "label": "Oct '26",
-              "value": 45633262746016,
-              "changePct": -0.2230926152197435,
-              "changeAbs": null,
-              "direction": "down"
-            },
-            {
-              "label": "Nov '26",
-              "value": 200021796625963,
-              "changePct": 3.383245566709469,
-              "changeAbs": null,
-              "direction": "up"
-            },
-            {
-              "label": "Dec '26 (MTD)",
-              "value": 8540158245160,
-              "changePct": -0.5457148106725911,
-              "changeAbs": null,
-              "direction": "down"
-            }
-          ]
-        },
-        {
-          "label": "Nvidia",
-          "thisValue": 6733977128023,
-          "lastValue": 8159987851803,
-          "changePct": -0.17475647631814967,
-          "direction": "down",
-          "bigMove": false,
-          "note": "share 3.9% → 2.7% (-1.2pp)",
-          "prevValue": null,
-          "prevChangePct": 0.3077062363755553,
-          "prevChangeAbs": null,
-          "prevDirection": "up",
-          "series": [
-            {
-              "label": "Sep '26",
-              "value": 23747454049188,
-              "changePct": -0.039435216356106674,
-              "changeAbs": null,
-              "direction": "down"
-            },
-            {
-              "label": "Oct '26",
-              "value": 31581391459273,
-              "changePct": 0.32988535924139906,
-              "changeAbs": null,
-              "direction": "up"
-            },
-            {
-              "label": "Nov '26",
-              "value": 41299182564709,
-              "changePct": 0.3077062363755553,
-              "changeAbs": null,
-              "direction": "up"
-            },
-            {
-              "label": "Dec '26 (MTD)",
-              "value": 6733977128023,
-              "changePct": -0.17475647631814967,
-              "changeAbs": null,
-              "direction": "down"
-            }
-          ]
         }
       ],
-      "summary": "Month-to-date routed tokens up 20.6% to 252.6T over the first 1 week of Dec '26, against the same 1 week of Nov '26 — 6 providers grew volume, 2 shrank, and share shifted toward lower-cost open-weight models.",
+      "summary": "Month-to-date routed tokens up 34.4% to 565.3T over the first 2 weeks of Dec '26, against the same 2 weeks of Nov '26 — 6 providers grew volume, 2 shrank, and share shifted toward lower-cost open-weight models.",
       "sourceName": "OpenRouter / UBS / SEC",
       "sourceUrl": "https://google-dash-git.pages.dev/",
       "dashboardUrl": "https://google-dash-git.pages.dev/",
@@ -14801,34 +14436,27 @@
           "comparison": "WoW",
           "label": "Week",
           "available": true,
-          "thisPeriodLabel": "wk 7 Dec",
-          "lastPeriodLabel": "wk 30 Nov",
-          "thisValue": 252604951779975,
-          "lastValue": 236635851974675,
-          "changePct": 0.06748385619525239,
+          "thisPeriodLabel": "wk 14 Dec",
+          "lastPeriodLabel": "wk 7 Dec",
+          "thisValue": 312730005899140,
+          "lastValue": 252604951779975,
+          "changePct": 0.23802009301676466,
           "direction": "up",
           "bigMove": false,
           "breakdown": [
             {
               "label": "DeepSeek",
-              "thisValue": 101727728753907,
-              "lastValue": 105268367725529,
-              "changePct": -0.033634405549572775,
-              "direction": "down",
+              "thisValue": 177947390302497,
+              "lastValue": 101727728753907,
+              "changePct": 0.7492515804906602,
+              "direction": "up",
               "bigMove": true,
-              "note": "share 44.5% → 40.3% (-4.2pp)",
-              "prevValue": 120032656669163,
-              "prevChangePct": -0.12300226749398459,
+              "note": "share 40.3% → 56.9% (+16.6pp)",
+              "prevValue": 105268367725529,
+              "prevChangePct": -0.033634405549572775,
               "prevChangeAbs": null,
               "prevDirection": "down",
               "series": [
-                {
-                  "label": "wk 16 Nov",
-                  "value": 86735091378114,
-                  "changePct": 0.05775638728218189,
-                  "changeAbs": null,
-                  "direction": "up"
-                },
                 {
                   "label": "wk 23 Nov",
                   "value": 120032656669163,
@@ -14849,25 +14477,25 @@
                   "changePct": -0.033634405549572775,
                   "changeAbs": null,
                   "direction": "down"
+                },
+                {
+                  "label": "wk 14 Dec",
+                  "value": 177947390302497,
+                  "changePct": 0.7492515804906602,
+                  "changeAbs": null,
+                  "direction": "up"
                 }
               ]
             },
             {
               "label": "Others",
-              "thisValue": 53985905601813,
-              "lastValue": 38312211682093,
-              "changePct": 0.4091043881720311,
-              "direction": "up",
+              "thisValue": 40694195756784,
+              "lastValue": 43319575560284,
+              "changePct": -0.060604929054452354,
+              "direction": "down",
               "bigMove": true,
-              "note": "share 16.2% → 21.4% (+5.2pp)",
+              "note": "share 17.1% → 13.0% (-4.1pp)",
               "series": [
-                {
-                  "label": "wk 16 Nov",
-                  "value": null,
-                  "changePct": 0.01782800776718291,
-                  "changeAbs": null,
-                  "direction": "up"
-                },
                 {
                   "label": "wk 23 Nov",
                   "value": null,
@@ -14877,126 +14505,40 @@
                 },
                 {
                   "label": "wk 30 Nov",
-                  "value": 38312211682093,
+                  "value": null,
                   "changePct": 0.08755308870474206,
                   "changeAbs": null,
                   "direction": "up"
                 },
                 {
                   "label": "wk 7 Dec",
-                  "value": 53985905601813,
+                  "value": null,
                   "changePct": 0.4091043881720311,
                   "changeAbs": null,
                   "direction": "up"
-                }
-              ]
-            },
-            {
-              "label": "Anthropic",
-              "thisValue": 21760953477229,
-              "lastValue": 18422713931212,
-              "changePct": 0.18120237650552187,
-              "direction": "up",
-              "bigMove": false,
-              "note": "share 7.8% → 8.6% (+0.8pp)",
-              "prevValue": 14605180873404,
-              "prevChangePct": 0.26138211439474324,
-              "prevChangeAbs": null,
-              "prevDirection": "up",
-              "series": [
+                },
                 {
-                  "label": "wk 16 Nov",
-                  "value": 14656626464019,
-                  "changePct": -0.00420244204672931,
+                  "label": "wk 14 Dec",
+                  "value": 40694195756784,
+                  "changePct": -0.060604929054452354,
                   "changeAbs": null,
                   "direction": "down"
-                },
-                {
-                  "label": "wk 23 Nov",
-                  "value": 14605180873404,
-                  "changePct": -0.003510056747457906,
-                  "changeAbs": null,
-                  "direction": "down"
-                },
-                {
-                  "label": "wk 30 Nov",
-                  "value": 18422713931212,
-                  "changePct": 0.26138211439474324,
-                  "changeAbs": null,
-                  "direction": "up"
-                },
-                {
-                  "label": "wk 7 Dec",
-                  "value": 21760953477229,
-                  "changePct": 0.18120237650552187,
-                  "changeAbs": null,
-                  "direction": "up"
-                }
-              ]
-            },
-            {
-              "label": "Z.ai",
-              "thisValue": 20704101371296,
-              "lastValue": 18131727802194,
-              "changePct": 0.14187139787035266,
-              "direction": "up",
-              "bigMove": false,
-              "note": "share 7.7% → 8.2% (+0.5pp)",
-              "prevValue": 17547905608283,
-              "prevChangePct": 0.033270192292088864,
-              "prevChangeAbs": null,
-              "prevDirection": "up",
-              "series": [
-                {
-                  "label": "wk 16 Nov",
-                  "value": 16882523220940,
-                  "changePct": -0.005456290350290606,
-                  "changeAbs": null,
-                  "direction": "down"
-                },
-                {
-                  "label": "wk 23 Nov",
-                  "value": 17547905608283,
-                  "changePct": 0.039412496499202344,
-                  "changeAbs": null,
-                  "direction": "up"
-                },
-                {
-                  "label": "wk 30 Nov",
-                  "value": 18131727802194,
-                  "changePct": 0.033270192292088864,
-                  "changeAbs": null,
-                  "direction": "up"
-                },
-                {
-                  "label": "wk 7 Dec",
-                  "value": 20704101371296,
-                  "changePct": 0.14187139787035266,
-                  "changeAbs": null,
-                  "direction": "up"
                 }
               ]
             },
             {
               "label": "OpenAI",
-              "thisValue": 18946704538324,
-              "lastValue": 18821961814805,
-              "changePct": 0.006627509116551269,
+              "thisValue": 20148525488380,
+              "lastValue": 18946704538324,
+              "changePct": 0.06343166156547408,
               "direction": "up",
               "bigMove": false,
-              "note": "share 8.0% → 7.5% (-0.5pp)",
-              "prevValue": 16316691327110,
-              "prevChangePct": 0.15354034941707337,
+              "note": "share 7.5% → 6.4% (-1.1pp)",
+              "prevValue": 18821961814805,
+              "prevChangePct": 0.006627509116551269,
               "prevChangeAbs": null,
               "prevDirection": "up",
               "series": [
-                {
-                  "label": "wk 16 Nov",
-                  "value": 17559530280371,
-                  "changePct": -0.025351713409645475,
-                  "changeAbs": null,
-                  "direction": "down"
-                },
                 {
                   "label": "wk 23 Nov",
                   "value": 16316691327110,
@@ -15017,29 +14559,154 @@
                   "changePct": 0.006627509116551269,
                   "changeAbs": null,
                   "direction": "up"
+                },
+                {
+                  "label": "wk 14 Dec",
+                  "value": 20148525488380,
+                  "changePct": 0.06343166156547408,
+                  "changeAbs": null,
+                  "direction": "up"
+                }
+              ]
+            },
+            {
+              "label": "Anthropic",
+              "thisValue": 17875868583895,
+              "lastValue": 21760953477229,
+              "changePct": -0.17853468127669192,
+              "direction": "down",
+              "bigMove": true,
+              "note": "share 8.6% → 5.7% (-2.9pp)",
+              "prevValue": 18422713931212,
+              "prevChangePct": 0.18120237650552187,
+              "prevChangeAbs": null,
+              "prevDirection": "up",
+              "series": [
+                {
+                  "label": "wk 23 Nov",
+                  "value": 14605180873404,
+                  "changePct": -0.003510056747457906,
+                  "changeAbs": null,
+                  "direction": "down"
+                },
+                {
+                  "label": "wk 30 Nov",
+                  "value": 18422713931212,
+                  "changePct": 0.26138211439474324,
+                  "changeAbs": null,
+                  "direction": "up"
+                },
+                {
+                  "label": "wk 7 Dec",
+                  "value": 21760953477229,
+                  "changePct": 0.18120237650552187,
+                  "changeAbs": null,
+                  "direction": "up"
+                },
+                {
+                  "label": "wk 14 Dec",
+                  "value": 17875868583895,
+                  "changePct": -0.17853468127669192,
+                  "changeAbs": null,
+                  "direction": "down"
+                }
+              ]
+            },
+            {
+              "label": "Z.ai",
+              "thisValue": 15999081195723,
+              "lastValue": 20704101371296,
+              "changePct": -0.2272506346059531,
+              "direction": "down",
+              "bigMove": true,
+              "note": "share 8.2% → 5.1% (-3.1pp)",
+              "prevValue": 18131727802194,
+              "prevChangePct": 0.14187139787035266,
+              "prevChangeAbs": null,
+              "prevDirection": "up",
+              "series": [
+                {
+                  "label": "wk 23 Nov",
+                  "value": 17547905608283,
+                  "changePct": 0.039412496499202344,
+                  "changeAbs": null,
+                  "direction": "up"
+                },
+                {
+                  "label": "wk 30 Nov",
+                  "value": 18131727802194,
+                  "changePct": 0.033270192292088864,
+                  "changeAbs": null,
+                  "direction": "up"
+                },
+                {
+                  "label": "wk 7 Dec",
+                  "value": 20704101371296,
+                  "changePct": 0.14187139787035266,
+                  "changeAbs": null,
+                  "direction": "up"
+                },
+                {
+                  "label": "wk 14 Dec",
+                  "value": 15999081195723,
+                  "changePct": -0.2272506346059531,
+                  "changeAbs": null,
+                  "direction": "down"
+                }
+              ]
+            },
+            {
+              "label": "Meta",
+              "thisValue": 15500143145584,
+              "lastValue": 19869376675152,
+              "changePct": -0.21989786599757918,
+              "direction": "down",
+              "bigMove": true,
+              "note": "share 7.9% → 5.0% (-2.9pp)",
+              "series": [
+                {
+                  "label": "wk 23 Nov",
+                  "value": null,
+                  "changePct": null,
+                  "changeAbs": null,
+                  "direction": "flat"
+                },
+                {
+                  "label": "wk 30 Nov",
+                  "value": null,
+                  "changePct": null,
+                  "changeAbs": null,
+                  "direction": "flat"
+                },
+                {
+                  "label": "wk 7 Dec",
+                  "value": null,
+                  "changePct": null,
+                  "changeAbs": null,
+                  "direction": "flat"
+                },
+                {
+                  "label": "wk 14 Dec",
+                  "value": 15500143145584,
+                  "changePct": -0.21989786599757918,
+                  "changeAbs": null,
+                  "direction": "down"
                 }
               ]
             },
             {
               "label": "Google (Gemini)",
-              "thisValue": 11002376030600,
-              "lastValue": 10961641623466,
-              "changePct": 0.003716086379507091,
-              "direction": "up",
+              "thisValue": 10186515656996,
+              "lastValue": 11002376030600,
+              "changePct": -0.0741531075955698,
+              "direction": "down",
               "bigMove": false,
-              "note": "share 4.6% → 4.4% (-0.3pp)",
-              "prevValue": 11097700489553,
-              "prevChangePct": -0.012260095342731696,
+              "note": "share 4.4% → 3.3% (-1.1pp)",
+              "prevValue": 10961641623466,
+              "prevChangePct": 0.003716086379507091,
               "prevChangeAbs": null,
-              "prevDirection": "down",
+              "prevDirection": "up",
               "series": [
-                {
-                  "label": "wk 16 Nov",
-                  "value": 9666166658556,
-                  "changePct": 0.3533334845895645,
-                  "changeAbs": null,
-                  "direction": "up"
-                },
                 {
                   "label": "wk 23 Nov",
                   "value": 11097700489553,
@@ -15060,90 +14727,11 @@
                   "changePct": 0.003716086379507091,
                   "changeAbs": null,
                   "direction": "up"
-                }
-              ]
-            },
-            {
-              "label": "Moonshot (Kimi)",
-              "thisValue": 9203046633623,
-              "lastValue": 5782777699684,
-              "changePct": 0.5914577927015767,
-              "direction": "up",
-              "bigMove": true,
-              "note": "share 2.4% → 3.6% (+1.2pp)",
-              "prevValue": 5623222182029,
-              "prevChangePct": 0.02837439327311594,
-              "prevChangeAbs": null,
-              "prevDirection": "up",
-              "series": [
-                {
-                  "label": "wk 16 Nov",
-                  "value": null,
-                  "changePct": null,
-                  "changeAbs": null,
-                  "direction": "flat"
                 },
                 {
-                  "label": "wk 23 Nov",
-                  "value": 5623222182029,
-                  "changePct": 0.06795119378591859,
-                  "changeAbs": null,
-                  "direction": "up"
-                },
-                {
-                  "label": "wk 30 Nov",
-                  "value": 5782777699684,
-                  "changePct": 0.02837439327311594,
-                  "changeAbs": null,
-                  "direction": "up"
-                },
-                {
-                  "label": "wk 7 Dec",
-                  "value": 9203046633623,
-                  "changePct": 0.5914577927015767,
-                  "changeAbs": null,
-                  "direction": "up"
-                }
-              ]
-            },
-            {
-              "label": "Tencent",
-              "thisValue": 8540158245160,
-              "lastValue": 12453389954922,
-              "changePct": -0.3142302396316883,
-              "direction": "down",
-              "bigMove": true,
-              "note": "share 5.3% → 3.4% (-1.9pp)",
-              "prevValue": 32484112004484,
-              "prevChangePct": -0.6166313564858115,
-              "prevChangeAbs": null,
-              "prevDirection": "down",
-              "series": [
-                {
-                  "label": "wk 16 Nov",
-                  "value": 115933547152697,
-                  "changePct": 4.696522435039822,
-                  "changeAbs": null,
-                  "direction": "up"
-                },
-                {
-                  "label": "wk 23 Nov",
-                  "value": 32484112004484,
-                  "changePct": -0.719804035999184,
-                  "changeAbs": null,
-                  "direction": "down"
-                },
-                {
-                  "label": "wk 30 Nov",
-                  "value": 12453389954922,
-                  "changePct": -0.6166313564858115,
-                  "changeAbs": null,
-                  "direction": "down"
-                },
-                {
-                  "label": "wk 7 Dec",
-                  "value": 8540158245160,
-                  "changePct": -0.3142302396316883,
+                  "label": "wk 14 Dec",
+                  "value": 10186515656996,
+                  "changePct": -0.0741531075955698,
                   "changeAbs": null,
                   "direction": "down"
                 }
@@ -15151,24 +14739,17 @@
             },
             {
               "label": "Nvidia",
-              "thisValue": 6733977128023,
-              "lastValue": 8481059740770,
-              "changePct": -0.20599814954120124,
-              "direction": "down",
+              "thisValue": 7613197596617,
+              "lastValue": 6733977128023,
+              "changePct": 0.13056481361292158,
+              "direction": "up",
               "bigMove": false,
-              "note": "share 3.6% → 2.7% (-0.9pp)",
-              "prevValue": 7838092835480,
-              "prevChangePct": 0.0820310397931929,
+              "note": "share 2.7% → 2.4% (-0.2pp)",
+              "prevValue": 8481059740770,
+              "prevChangePct": -0.20599814954120124,
               "prevChangeAbs": null,
-              "prevDirection": "up",
+              "prevDirection": "down",
               "series": [
-                {
-                  "label": "wk 16 Nov",
-                  "value": 8700914014051,
-                  "changePct": 0.07165620281643438,
-                  "changeAbs": null,
-                  "direction": "up"
-                },
                 {
                   "label": "wk 23 Nov",
                   "value": 7838092835480,
@@ -15189,23 +14770,66 @@
                   "changePct": -0.20599814954120124,
                   "changeAbs": null,
                   "direction": "down"
+                },
+                {
+                  "label": "wk 14 Dec",
+                  "value": 7613197596617,
+                  "changePct": 0.13056481361292158,
+                  "changeAbs": null,
+                  "direction": "up"
+                }
+              ]
+            },
+            {
+              "label": "Tencent",
+              "thisValue": 6765088172664,
+              "lastValue": 8540158245160,
+              "changePct": -0.20784978703433193,
+              "direction": "down",
+              "bigMove": false,
+              "note": "share 3.4% → 2.2% (-1.2pp)",
+              "prevValue": 12453389954922,
+              "prevChangePct": -0.3142302396316883,
+              "prevChangeAbs": null,
+              "prevDirection": "down",
+              "series": [
+                {
+                  "label": "wk 23 Nov",
+                  "value": 32484112004484,
+                  "changePct": -0.719804035999184,
+                  "changeAbs": null,
+                  "direction": "down"
+                },
+                {
+                  "label": "wk 30 Nov",
+                  "value": 12453389954922,
+                  "changePct": -0.6166313564858115,
+                  "changeAbs": null,
+                  "direction": "down"
+                },
+                {
+                  "label": "wk 7 Dec",
+                  "value": 8540158245160,
+                  "changePct": -0.3142302396316883,
+                  "changeAbs": null,
+                  "direction": "down"
+                },
+                {
+                  "label": "wk 14 Dec",
+                  "value": 6765088172664,
+                  "changePct": -0.20784978703433193,
+                  "changeAbs": null,
+                  "direction": "down"
                 }
               ]
             }
           ],
-          "summary": "Week-on-week routed tokens up 6.7% to 252.6T (wk 30 Nov → wk 7 Dec) — 5 providers grew volume, 3 shrank, and share shifted toward lower-cost open-weight models.",
-          "prevLabel": "wk 23 Nov",
-          "prevValue": 260773462199621,
-          "prevChangePct": -0.09256160508567686,
-          "prevDirection": "down",
+          "summary": "Week-on-week routed tokens up 23.8% to 312.7T (wk 7 Dec → wk 14 Dec) — 3 providers grew volume, 5 shrank, and share shifted toward lower-cost open-weight models.",
+          "prevLabel": "wk 30 Nov",
+          "prevValue": 236635851974675,
+          "prevChangePct": 0.06748385619525239,
+          "prevDirection": "up",
           "series": [
-            {
-              "label": "wk 16 Nov",
-              "value": 314875955922339,
-              "changePct": 0.4903244203968329,
-              "changeAbs": null,
-              "direction": "up"
-            },
             {
               "label": "wk 23 Nov",
               "value": 260773462199621,
@@ -15226,6 +14850,13 @@
               "changePct": 0.06748385619525239,
               "changeAbs": null,
               "direction": "up"
+            },
+            {
+              "label": "wk 14 Dec",
+              "value": 312730005899140,
+              "changePct": 0.23802009301676466,
+              "changeAbs": null,
+              "direction": "up"
             }
           ]
         },
@@ -15235,20 +14866,20 @@
           "available": true,
           "thisPeriodLabel": "Dec '26 (MTD)",
           "lastPeriodLabel": "Nov '26",
-          "thisValue": 252604951779975,
-          "lastValue": 209479742661067,
-          "changePct": 0.20586815971357914,
+          "thisValue": 565334957679115,
+          "lastValue": 420759885167553,
+          "changePct": 0.3436046961891103,
           "direction": "up",
-          "bigMove": false,
+          "bigMove": true,
           "breakdown": [
             {
               "label": "DeepSeek",
-              "thisValue": 101727728753907,
-              "lastValue": 81036098478884,
-              "changePct": 0.2553384314326871,
+              "thisValue": 279675119056404,
+              "lastValue": 163035217010300,
+              "changePct": 0.7154276492221622,
               "direction": "up",
               "bigMove": true,
-              "note": "share 38.7% → 40.3% (+1.6pp)",
+              "note": "share 38.7% → 49.5% (+10.7pp)",
               "prevValue": null,
               "prevChangePct": 1.0687196544351243,
               "prevChangeAbs": null,
@@ -15277,8 +14908,8 @@
                 },
                 {
                   "label": "Dec '26 (MTD)",
-                  "value": 101727728753907,
-                  "changePct": 0.2553384314326871,
+                  "value": 279675119056404,
+                  "changePct": 0.7154276492221622,
                   "changeAbs": null,
                   "direction": "up"
                 }
@@ -15286,12 +14917,12 @@
             },
             {
               "label": "Others",
-              "thisValue": 53985905601813,
-              "lastValue": 38359313435053,
-              "changePct": 0.40737413596355754,
+              "thisValue": 110180244504181,
+              "lastValue": 82317188844417,
+              "changePct": 0.33848405236999,
               "direction": "up",
               "bigMove": true,
-              "note": "share 18.3% → 21.4% (+3.1pp)",
+              "note": "share 19.6% → 19.5% (-0.1pp)",
               "series": [
                 {
                   "label": "Sep '26",
@@ -15316,8 +14947,8 @@
                 },
                 {
                   "label": "Dec '26 (MTD)",
-                  "value": 53985905601813,
-                  "changePct": 0.40737413596355754,
+                  "value": 110180244504181,
+                  "changePct": 0.33848405236999,
                   "changeAbs": null,
                   "direction": "up"
                 }
@@ -15325,12 +14956,12 @@
             },
             {
               "label": "Anthropic",
-              "thisValue": 21760953477229,
-              "lastValue": 13614420912030,
-              "changePct": 0.5983752535519558,
+              "thisValue": 39636822061124,
+              "lastValue": 28332900935363,
+              "changePct": 0.3989680107783208,
               "direction": "up",
               "bigMove": true,
-              "note": "share 6.5% → 8.6% (+2.1pp)",
+              "note": "share 6.7% → 7.0% (+0.3pp)",
               "prevValue": null,
               "prevChangePct": 0.3721981083729274,
               "prevChangeAbs": null,
@@ -15359,51 +14990,8 @@
                 },
                 {
                   "label": "Dec '26 (MTD)",
-                  "value": 21760953477229,
-                  "changePct": 0.5983752535519558,
-                  "changeAbs": null,
-                  "direction": "up"
-                }
-              ]
-            },
-            {
-              "label": "Z.ai",
-              "thisValue": 20704101371296,
-              "lastValue": 18074873020022,
-              "changePct": 0.14546317135182837,
-              "direction": "up",
-              "bigMove": false,
-              "note": "share 8.6% → 8.2% (-0.4pp)",
-              "prevValue": null,
-              "prevChangePct": 0.13886261085218898,
-              "prevChangeAbs": null,
-              "prevDirection": "up",
-              "series": [
-                {
-                  "label": "Sep '26",
-                  "value": 70877490624609,
-                  "changePct": 0.7198477774221568,
-                  "changeAbs": null,
-                  "direction": "up"
-                },
-                {
-                  "label": "Oct '26",
-                  "value": 76929537729015,
-                  "changePct": 0.08538743472818013,
-                  "changeAbs": null,
-                  "direction": "up"
-                },
-                {
-                  "label": "Nov '26",
-                  "value": 87612174189718,
-                  "changePct": 0.13886261085218898,
-                  "changeAbs": null,
-                  "direction": "up"
-                },
-                {
-                  "label": "Dec '26 (MTD)",
-                  "value": 20704101371296,
-                  "changePct": 0.14546317135182837,
+                  "value": 39636822061124,
+                  "changePct": 0.3989680107783208,
                   "changeAbs": null,
                   "direction": "up"
                 }
@@ -15411,12 +14999,12 @@
             },
             {
               "label": "OpenAI",
-              "thisValue": 18946704538324,
-              "lastValue": 18640002084744,
-              "changePct": 0.01645399245051706,
+              "thisValue": 39095230026704,
+              "lastValue": 36656275772353,
+              "changePct": 0.06653578965571061,
               "direction": "up",
-              "bigMove": false,
-              "note": "share 8.9% → 7.5% (-1.4pp)",
+              "bigMove": true,
+              "note": "share 8.7% → 6.9% (-1.8pp)",
               "prevValue": null,
               "prevChangePct": 0.2620558277213939,
               "prevChangeAbs": null,
@@ -15445,8 +15033,51 @@
                 },
                 {
                   "label": "Dec '26 (MTD)",
-                  "value": 18946704538324,
-                  "changePct": 0.01645399245051706,
+                  "value": 39095230026704,
+                  "changePct": 0.06653578965571061,
+                  "changeAbs": null,
+                  "direction": "up"
+                }
+              ]
+            },
+            {
+              "label": "Z.ai",
+              "thisValue": 36703182567019,
+              "lastValue": 35050017558301,
+              "changePct": 0.047165882469764296,
+              "direction": "up",
+              "bigMove": true,
+              "note": "share 8.3% → 6.5% (-1.8pp)",
+              "prevValue": null,
+              "prevChangePct": 0.13886261085218898,
+              "prevChangeAbs": null,
+              "prevDirection": "up",
+              "series": [
+                {
+                  "label": "Sep '26",
+                  "value": 70877490624609,
+                  "changePct": 0.7198477774221568,
+                  "changeAbs": null,
+                  "direction": "up"
+                },
+                {
+                  "label": "Oct '26",
+                  "value": 76929537729015,
+                  "changePct": 0.08538743472818013,
+                  "changeAbs": null,
+                  "direction": "up"
+                },
+                {
+                  "label": "Nov '26",
+                  "value": 87612174189718,
+                  "changePct": 0.13886261085218898,
+                  "changeAbs": null,
+                  "direction": "up"
+                },
+                {
+                  "label": "Dec '26 (MTD)",
+                  "value": 36703182567019,
+                  "changePct": 0.047165882469764296,
                   "changeAbs": null,
                   "direction": "up"
                 }
@@ -15454,12 +15085,12 @@
             },
             {
               "label": "Google (Gemini)",
-              "thisValue": 11002376030600,
-              "lastValue": 6326245034598,
-              "changePct": 0.7391637488634115,
+              "thisValue": 21188891687596,
+              "lastValue": 13468731915049,
+              "changePct": 0.5731912863987622,
               "direction": "up",
               "bigMove": true,
-              "note": "share 3.0% → 4.4% (+1.3pp)",
+              "note": "share 3.2% → 3.7% (+0.5pp)",
               "prevValue": null,
               "prevChangePct": 0.698304893887242,
               "prevChangeAbs": null,
@@ -15488,10 +15119,96 @@
                 },
                 {
                   "label": "Dec '26 (MTD)",
-                  "value": 11002376030600,
-                  "changePct": 0.7391637488634115,
+                  "value": 21188891687596,
+                  "changePct": 0.5731912863987622,
                   "changeAbs": null,
                   "direction": "up"
+                }
+              ]
+            },
+            {
+              "label": "Tencent",
+              "thisValue": 15305246417824,
+              "lastValue": 39150747513860,
+              "changePct": -0.6090688584577933,
+              "direction": "down",
+              "bigMove": true,
+              "note": "share 9.3% → 2.7% (-6.6pp)",
+              "prevValue": null,
+              "prevChangePct": 3.383245566709469,
+              "prevChangeAbs": null,
+              "prevDirection": "up",
+              "series": [
+                {
+                  "label": "Sep '26",
+                  "value": 58737069102417,
+                  "changePct": 0.07398453136167012,
+                  "changeAbs": null,
+                  "direction": "up"
+                },
+                {
+                  "label": "Oct '26",
+                  "value": 45633262746016,
+                  "changePct": -0.2230926152197435,
+                  "changeAbs": null,
+                  "direction": "down"
+                },
+                {
+                  "label": "Nov '26",
+                  "value": 200021796625963,
+                  "changePct": 3.383245566709469,
+                  "changeAbs": null,
+                  "direction": "up"
+                },
+                {
+                  "label": "Dec '26 (MTD)",
+                  "value": 15305246417824,
+                  "changePct": -0.6090688584577933,
+                  "changeAbs": null,
+                  "direction": "down"
+                }
+              ]
+            },
+            {
+              "label": "Nvidia",
+              "thisValue": 14347174724640,
+              "lastValue": 16279115974408,
+              "changePct": -0.11867605420375145,
+              "direction": "down",
+              "bigMove": false,
+              "note": "share 3.9% → 2.5% (-1.3pp)",
+              "prevValue": null,
+              "prevChangePct": 0.3077062363755553,
+              "prevChangeAbs": null,
+              "prevDirection": "up",
+              "series": [
+                {
+                  "label": "Sep '26",
+                  "value": 23747454049188,
+                  "changePct": -0.039435216356106674,
+                  "changeAbs": null,
+                  "direction": "down"
+                },
+                {
+                  "label": "Oct '26",
+                  "value": 31581391459273,
+                  "changePct": 0.32988535924139906,
+                  "changeAbs": null,
+                  "direction": "up"
+                },
+                {
+                  "label": "Nov '26",
+                  "value": 41299182564709,
+                  "changePct": 0.3077062363755553,
+                  "changeAbs": null,
+                  "direction": "up"
+                },
+                {
+                  "label": "Dec '26 (MTD)",
+                  "value": 14347174724640,
+                  "changePct": -0.11867605420375145,
+                  "changeAbs": null,
+                  "direction": "down"
                 }
               ]
             },
@@ -15502,7 +15219,7 @@
               "changePct": 0.42248657056777333,
               "direction": "up",
               "bigMove": true,
-              "note": "share 3.1% → 3.6% (+0.6pp)",
+              "note": "share 1.5% → 1.6% (+0.1pp)",
               "series": [
                 {
                   "label": "Sep '26",
@@ -15533,95 +15250,9 @@
                   "direction": "up"
                 }
               ]
-            },
-            {
-              "label": "Tencent",
-              "thisValue": 8540158245160,
-              "lastValue": 18799112200431,
-              "changePct": -0.5457148106725911,
-              "direction": "down",
-              "bigMove": true,
-              "note": "share 9.0% → 3.4% (-5.6pp)",
-              "prevValue": null,
-              "prevChangePct": 3.383245566709469,
-              "prevChangeAbs": null,
-              "prevDirection": "up",
-              "series": [
-                {
-                  "label": "Sep '26",
-                  "value": 58737069102417,
-                  "changePct": 0.07398453136167012,
-                  "changeAbs": null,
-                  "direction": "up"
-                },
-                {
-                  "label": "Oct '26",
-                  "value": 45633262746016,
-                  "changePct": -0.2230926152197435,
-                  "changeAbs": null,
-                  "direction": "down"
-                },
-                {
-                  "label": "Nov '26",
-                  "value": 200021796625963,
-                  "changePct": 3.383245566709469,
-                  "changeAbs": null,
-                  "direction": "up"
-                },
-                {
-                  "label": "Dec '26 (MTD)",
-                  "value": 8540158245160,
-                  "changePct": -0.5457148106725911,
-                  "changeAbs": null,
-                  "direction": "down"
-                }
-              ]
-            },
-            {
-              "label": "Nvidia",
-              "thisValue": 6733977128023,
-              "lastValue": 8159987851803,
-              "changePct": -0.17475647631814967,
-              "direction": "down",
-              "bigMove": false,
-              "note": "share 3.9% → 2.7% (-1.2pp)",
-              "prevValue": null,
-              "prevChangePct": 0.3077062363755553,
-              "prevChangeAbs": null,
-              "prevDirection": "up",
-              "series": [
-                {
-                  "label": "Sep '26",
-                  "value": 23747454049188,
-                  "changePct": -0.039435216356106674,
-                  "changeAbs": null,
-                  "direction": "down"
-                },
-                {
-                  "label": "Oct '26",
-                  "value": 31581391459273,
-                  "changePct": 0.32988535924139906,
-                  "changeAbs": null,
-                  "direction": "up"
-                },
-                {
-                  "label": "Nov '26",
-                  "value": 41299182564709,
-                  "changePct": 0.3077062363755553,
-                  "changeAbs": null,
-                  "direction": "up"
-                },
-                {
-                  "label": "Dec '26 (MTD)",
-                  "value": 6733977128023,
-                  "changePct": -0.17475647631814967,
-                  "changeAbs": null,
-                  "direction": "down"
-                }
-              ]
             }
           ],
-          "summary": "Month-to-date routed tokens up 20.6% to 252.6T over the first 1 week of Dec '26, against the same 1 week of Nov '26 — 6 providers grew volume, 2 shrank, and share shifted toward lower-cost open-weight models.",
+          "summary": "Month-to-date routed tokens up 34.4% to 565.3T over the first 2 weeks of Dec '26, against the same 2 weeks of Nov '26 — 6 providers grew volume, 2 shrank, and share shifted toward lower-cost open-weight models.",
           "prevLabel": "Oct '26",
           "prevValue": null,
           "prevChangePct": 0.7190897186455465,
@@ -15650,14 +15281,14 @@
             },
             {
               "label": "Dec '26 (MTD)",
-              "value": 252604951779975,
-              "changePct": 0.20586815971357914,
+              "value": 565334957679115,
+              "changePct": 0.3436046961891103,
               "changeAbs": null,
               "direction": "up"
             }
           ],
-          "basisNote": "Dec '26 (MTD) covers 1 week (7–13 Dec) and is compared with the first 1 week of Nov '26 (2–8 Nov: 209.5T tokens), so the change is like-for-like. Earlier columns are full months. The week of 14 Dec is added once it completes.",
-          "basisShort": "Nov '26 = first 1 week (2–8 Nov), like-for-like"
+          "basisNote": "Dec '26 (MTD) covers 2 weeks (7–20 Dec) and is compared with the first 2 weeks of Nov '26 (2–15 Nov: 420.8T tokens), so the change is like-for-like. Earlier columns are full months. The week of 21 Dec is added once it completes.",
+          "basisShort": "Nov '26 = first 2 weeks (2–15 Nov), like-for-like"
         },
         {
           "comparison": "QoQ",
@@ -15665,20 +15296,20 @@
           "available": true,
           "thisPeriodLabel": "Q4 '26 (QTD)",
           "lastPeriodLabel": "Q3 '26",
-          "thisValue": 2202916426474944,
-          "lastValue": 823211545392322,
-          "changePct": 1.6760028315991233,
+          "thisValue": 2515646432374084,
+          "lastValue": 952106815371399,
+          "changePct": 1.642189291957518,
           "direction": "up",
           "bigMove": true,
           "breakdown": [
             {
               "label": "DeepSeek",
-              "thisValue": 806444161956783,
-              "lastValue": 164341416436958,
-              "changePct": 3.907126757460668,
+              "thisValue": 984391552259280,
+              "lastValue": 197415905341383,
+              "changePct": 3.9863842052493856,
               "direction": "up",
               "bigMove": true,
-              "note": "share 20.0% → 36.6% (+16.6pp)",
+              "note": "share 20.7% → 39.1% (+18.4pp)",
               "prevValue": null,
               "prevChangePct": 3.145701111788039,
               "prevChangeAbs": null,
@@ -15707,8 +15338,8 @@
                 },
                 {
                   "label": "Q4 '26 (QTD)",
-                  "value": 806444161956783,
-                  "changePct": 3.907126757460668,
+                  "value": 984391552259280,
+                  "changePct": 3.9863842052493856,
                   "changeAbs": null,
                   "direction": "up"
                 }
@@ -15716,12 +15347,12 @@
             },
             {
               "label": "Others",
-              "thisValue": 462330140511827,
-              "lastValue": 222118829045235,
-              "changePct": 1.0814540689734702,
+              "thisValue": 518524479414195,
+              "lastValue": 247621499647486,
+              "changePct": 1.094020430989904,
               "direction": "up",
               "bigMove": true,
-              "note": "share 27.0% → 21.0% (-6.0pp)",
+              "note": "share 26.0% → 20.6% (-5.4pp)",
               "series": [
                 {
                   "label": "Q1 '26",
@@ -15746,8 +15377,8 @@
                 },
                 {
                   "label": "Q4 '26 (QTD)",
-                  "value": 462330140511827,
-                  "changePct": 1.0814540689734702,
+                  "value": 518524479414195,
+                  "changePct": 1.094020430989904,
                   "changeAbs": null,
                   "direction": "up"
                 }
@@ -15755,12 +15386,12 @@
             },
             {
               "label": "Tencent",
-              "thisValue": 254195217617139,
-              "lastValue": 104064074017408,
-              "changePct": 1.4426798587052898,
+              "thisValue": 260960305789803,
+              "lastValue": 121371838705208,
+              "changePct": 1.1500894159116446,
               "direction": "up",
               "bigMove": true,
-              "note": "share 12.6% → 11.5% (-1.1pp)",
+              "note": "share 12.7% → 10.4% (-2.4pp)",
               "prevValue": null,
               "prevChangePct": 3.3730784712387716,
               "prevChangeAbs": null,
@@ -15789,8 +15420,8 @@
                 },
                 {
                   "label": "Q4 '26 (QTD)",
-                  "value": 254195217617139,
-                  "changePct": 1.4426798587052898,
+                  "value": 260960305789803,
+                  "changePct": 1.1500894159116446,
                   "changeAbs": null,
                   "direction": "up"
                 }
@@ -15798,12 +15429,12 @@
             },
             {
               "label": "Z.ai",
-              "thisValue": 185245813290029,
-              "lastValue": 72586547070293,
-              "changePct": 1.5520681278672268,
+              "thisValue": 201244894485752,
+              "lastValue": 91551955153361,
+              "changePct": 1.198149609679461,
               "direction": "up",
               "bigMove": true,
-              "note": "share 8.8% → 8.4% (-0.4pp)",
+              "note": "share 9.6% → 8.0% (-1.6pp)",
               "prevValue": null,
               "prevChangePct": 6.415336844735338,
               "prevChangeAbs": null,
@@ -15832,8 +15463,8 @@
                 },
                 {
                   "label": "Q4 '26 (QTD)",
-                  "value": 185245813290029,
-                  "changePct": 1.5520681278672268,
+                  "value": 201244894485752,
+                  "changePct": 1.198149609679461,
                   "changeAbs": null,
                   "direction": "up"
                 }
@@ -15841,12 +15472,12 @@
             },
             {
               "label": "OpenAI",
-              "thisValue": 179101882078336,
-              "lastValue": 101242968272201,
-              "changePct": 0.7690303349937763,
+              "thisValue": 199250407566716,
+              "lastValue": 118129152253510,
+              "changePct": 0.6867166467013702,
               "direction": "up",
               "bigMove": true,
-              "note": "share 12.3% → 8.1% (-4.2pp)",
+              "note": "share 12.4% → 7.9% (-4.5pp)",
               "prevValue": null,
               "prevChangePct": 3.03203534947527,
               "prevChangeAbs": null,
@@ -15875,8 +15506,8 @@
                 },
                 {
                   "label": "Q4 '26 (QTD)",
-                  "value": 179101882078336,
-                  "changePct": 0.7690303349937763,
+                  "value": 199250407566716,
+                  "changePct": 0.6867166467013702,
                   "changeAbs": null,
                   "direction": "up"
                 }
@@ -15884,12 +15515,12 @@
             },
             {
               "label": "Anthropic",
-              "thisValue": 153176660914352,
-              "lastValue": 55842886668428,
-              "changePct": 1.742993245027818,
+              "thisValue": 171052529498247,
+              "lastValue": 60479623261101,
+              "changePct": 1.8282671133678137,
               "direction": "up",
               "bigMove": true,
-              "note": "share 6.8% → 7.0% (+0.2pp)",
+              "note": "share 6.4% → 6.8% (+0.4pp)",
               "prevValue": null,
               "prevChangePct": 0.12243475002910134,
               "prevChangeAbs": null,
@@ -15918,8 +15549,8 @@
                 },
                 {
                   "label": "Q4 '26 (QTD)",
-                  "value": 153176660914352,
-                  "changePct": 1.742993245027818,
+                  "value": 171052529498247,
+                  "changePct": 1.8282671133678137,
                   "changeAbs": null,
                   "direction": "up"
                 }
@@ -15927,12 +15558,12 @@
             },
             {
               "label": "Google (Gemini)",
-              "thisValue": 82807998954473,
-              "lastValue": 61446389680511,
-              "changePct": 0.3476462878458957,
+              "thisValue": 92994514611469,
+              "lastValue": 68367490396179,
+              "changePct": 0.36021541923771394,
               "direction": "up",
               "bigMove": true,
-              "note": "share 7.5% → 3.8% (-3.7pp)",
+              "note": "share 7.2% → 3.7% (-3.5pp)",
               "prevValue": null,
               "prevChangePct": 0.5951367049244995,
               "prevChangeAbs": null,
@@ -15961,8 +15592,8 @@
                 },
                 {
                   "label": "Q4 '26 (QTD)",
-                  "value": 82807998954473,
-                  "changePct": 0.3476462878458957,
+                  "value": 92994514611469,
+                  "changePct": 0.36021541923771394,
                   "changeAbs": null,
                   "direction": "up"
                 }
@@ -15970,12 +15601,12 @@
             },
             {
               "label": "Nvidia",
-              "thisValue": 79614551152005,
-              "lastValue": 41568434201288,
-              "changePct": 0.9152646156091715,
+              "thisValue": 87227748748622,
+              "lastValue": 47169350613171,
+              "changePct": 0.8492463350611738,
               "direction": "up",
               "bigMove": true,
-              "note": "share 5.0% → 3.6% (-1.4pp)",
+              "note": "share 5.0% → 3.5% (-1.5pp)",
               "series": [
                 {
                   "label": "Q1 '26",
@@ -16000,15 +15631,15 @@
                 },
                 {
                   "label": "Q4 '26 (QTD)",
-                  "value": 79614551152005,
-                  "changePct": 0.9152646156091715,
+                  "value": 87227748748622,
+                  "changePct": 0.8492463350611738,
                   "changeAbs": null,
                   "direction": "up"
                 }
               ]
             }
           ],
-          "summary": "Quarter-to-date routed tokens up 167.6% to 2202.9T over the first 10 weeks of Q4 '26, against the same 10 weeks of Q3 '26 — 7 providers grew volume, 0 shrank, and share shifted toward lower-cost open-weight models.",
+          "summary": "Quarter-to-date routed tokens up 164.2% to 2515.6T over the first 11 weeks of Q4 '26, against the same 11 weeks of Q3 '26 — 7 providers grew volume, 0 shrank, and share shifted toward lower-cost open-weight models.",
           "prevLabel": "Q2 '26",
           "prevValue": null,
           "prevChangePct": 1.9995715659300561,
@@ -16037,14 +15668,14 @@
             },
             {
               "label": "Q4 '26 (QTD)",
-              "value": 2202916426474944,
-              "changePct": 1.6760028315991233,
+              "value": 2515646432374084,
+              "changePct": 1.642189291957518,
               "changeAbs": null,
               "direction": "up"
             }
           ],
-          "basisNote": "Q4 '26 (QTD) covers 10 weeks (5 Oct – 13 Dec) and is compared with the first 10 weeks of Q3 '26 (6 Jul – 13 Sep: 823.2T tokens), so the change is like-for-like. Earlier columns are full quarters. The week of 14 Dec is added once it completes.",
-          "basisShort": "Q3 '26 = first 10 weeks (6 Jul – 13 Sep), like-for-like"
+          "basisNote": "Q4 '26 (QTD) covers 11 weeks (5 Oct – 20 Dec) and is compared with the first 11 weeks of Q3 '26 (6 Jul – 20 Sep: 952.1T tokens), so the change is like-for-like. Earlier columns are full quarters. The week of 21 Dec is added once it completes.",
+          "basisShort": "Q3 '26 = first 11 weeks (6 Jul – 20 Sep), like-for-like"
         }
       ],
       "breakdownNoun": "provider",
@@ -16052,17 +15683,17 @@
       "insights": [
         {
           "title": "The market is the story, not any one model",
-          "body": "Total routed tokens reached 252.6T (+21% month-to-date vs the same weeks of Nov '26). As the pie grew, share moved toward lower-cost and open-weight models — Anthropic (+2.1pp), DeepSeek (+1.6pp), Google (Gemini) (+1.3pp) gained, while Tencent (-5.6pp), OpenAI (-1.4pp), Nvidia (-1.2pp) gave up ground. A falling share here can sit on top of flat or only slightly lower volume."
+          "body": "Total routed tokens reached 565.3T (+34% month-to-date vs the same weeks of Nov '26). As the pie grew, share moved toward lower-cost and open-weight models — DeepSeek (+10.7pp), Google (Gemini) (+0.5pp), Anthropic (+0.3pp) gained, while Tencent (-6.6pp), Z.ai (-1.8pp), OpenAI (-1.8pp) gave up ground. A falling share here can sit on top of flat or only slightly lower volume."
         },
         {
           "title": "Gemini in context — it didn’t go to zero",
           "body": "OpenRouter measures one slice (developer API routing, cost-sensitive). On the slices that track Google’s actual business, Gemini is strong — the share drop here is a routing story, not a collapse.",
           "bullets": [
-            "OpenRouter developer tokens: Google share 3.0% → 4.4% (+1.3pp), 11.0T routed — down, but far from gone.",
-            "Top Gemini model on OpenRouter: Gemini 4 Neon 1118, ranked #15 by tokens.",
+            "OpenRouter developer tokens: Google share 3.2% → 3.7% (+0.5pp), 21.2T routed — down, but far from gone.",
+            "Top Gemini model on OpenRouter: Gemini 4 Neon 1118, ranked #13 by tokens.",
             "Consumer app downloads (UBS): Gemini 25.9% — #2 behind ChatGPT null% and ahead of Claude null%."
           ],
-          "asOf": "2026-12-20T21:10:18.428Z"
+          "asOf": "2026-12-21T04:14:34.079Z"
         }
       ],
       "prevLabel": "Oct '26",
@@ -16094,14 +15725,14 @@
         },
         {
           "label": "Dec '26 (MTD)",
-          "value": 252604951779975,
-          "changePct": 0.20586815971357914,
+          "value": 565334957679115,
+          "changePct": 0.3436046961891103,
           "changeAbs": null,
           "direction": "up"
         }
       ],
-      "basisNote": "Dec '26 (MTD) covers 1 week (7–13 Dec) and is compared with the first 1 week of Nov '26 (2–8 Nov: 209.5T tokens), so the change is like-for-like. Earlier columns are full months. The week of 14 Dec is added once it completes.",
-      "basisShort": "Nov '26 = first 1 week (2–8 Nov), like-for-like"
+      "basisNote": "Dec '26 (MTD) covers 2 weeks (7–20 Dec) and is compared with the first 2 weeks of Nov '26 (2–15 Nov: 420.8T tokens), so the change is like-for-like. Earlier columns are full months. The week of 21 Dec is added once it completes.",
+      "basisShort": "Nov '26 = first 2 weeks (2–15 Nov), like-for-like"
     },
     {
       "systemId": "ti-chip-prices",
