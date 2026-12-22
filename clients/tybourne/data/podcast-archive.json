@@ -3,6 +3,80 @@
   "keepMonths": 3,
   "episodes": [
     {
+      "id": "live-aidaily-hvvq7t",
+      "podcastId": "aidaily",
+      "show": "AI Daily",
+      "title": "Why Anthropic Won't Let You Use Its Most Powerful Claude",
+      "date": "2026-12-21T19:19:24.000Z",
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-Anthropic-Wont-Let-You-Use-Its-Most-Powerful-Claude-e3uopn9",
+      "summarised": true,
+      "tone": "mixed",
+      "keyPoints": [
+        {
+          "title": "Anthropic admits to silently nerfing models without telling users",
+          "detail": "McCanlish acknowledged that in June, Anthropic launched a safeguard that weakened Claude's responses 'without telling users when it affected their requests,' framing the new visible-block policy as a corrective. This tacit admission of past deception significantly fueled developer distrust."
+        },
+        {
+          "title": "Next-gen models compress a year of CM discovery into hours",
+          "detail": "McCanlish claimed that the next generation of models is 'far better at discovering compute multipliers, capable of doing a year's worth of discovery and experimentation work in hours.' This is the core empirical claim justifying the urgency of the new restrictions."
+        },
+        {
+          "title": "Anthropic employee asks to inspect developer's proprietary methods before granting access",
+          "detail": "Anthropic's Edwin Arbus told affected developer Ostris 'I'd need to see the exact methods for your image tokenizer and hybrid model work' before confirming the policy wouldn't apply — triggering what Matt Mastrozzi called 'legitimately the worst tweet of the year in the entire AI space.'"
+        },
+        {
+          "title": "Gavin Weinberg: zero to three months from dangerous pretraining-capable systems",
+          "detail": "InCode AI's director of technical policy estimated we may be 'zero to three months' from systems capable of making years of pretraining progress in mere weeks. He steelmanned Anthropic's position but also said he's 'very sympathetic' to the argument that Anthropic itself can't be trusted with such capabilities."
+        }
+      ],
+      "synthesis": "Anthropic's decision to block LLM pretraining research from its publicly released models — starting with its next Opus — represents a deliberate capability bifurcation: internal research models remain unrestricted while released models are trained to be worse at discovering compute multipliers (CMs). The core logic, laid out by co-founder and RSO Sam McCanlish, is that algorithmic secrets (CMs) are uniquely dangerous because unlike chips they can't be recalled once leaked via papers, code, or researchers changing jobs. McCanlish claimed that next-generation models can already compress a year's worth of CM discovery into hours, making rapid recursive self-improvement (RSI) a near-term threat, not a theoretical one.",
+      "whatChanged": "Anthropic announced it will train future released models (starting with the next Opus) to be deliberately worse at LLM pretraining research, while keeping internal research models unrestricted — creating an explicit two-tier capability structure backed by safety justifications.",
+      "whyItMatters": "This sets a Schelling point that, per game-theory analysis in the episode, OpenAI and Google are likely to follow within months, effectively removing AI R&D acceleration as a service available from US frontier labs and concentrating that capability in a handful of internal lab environments — directly impacting any…",
+      "beneficiaries": [
+        "Anthropic (internal)",
+        "U.S. national security apparatus",
+        "OpenAI and Google"
+      ],
+      "atRisk": [
+        "Independent AI researchers and open-source ML community",
+        "Anthropic's developer revenue",
+        "Open-source AI ecosystem"
+      ],
+      "numbers": [
+        {
+          "metric": "Chip reduction from compounding CMs (3x CM each halving requirement)",
+          "value": "eightfold",
+          "context": "Example given by McCanlish to illustrate how compute multipliers compound"
+        },
+        {
+          "metric": "CM discovery speed of next-generation models",
+          "value": "a year's worth of discovery and experimentation in hours",
+          "context": "McCanlish's claim about how much faster next-gen models are at finding compute multipliers vs. current pace"
+        },
+        {
+          "metric": "GitHub stars for 'MIT plus No Claude' license",
+          "value": "1,500",
+          "context": "Reached within one day of the license being posted following Anthropic's announcement"
+        },
+        {
+          "metric": "Days since Anthropic released Opus 5.5",
+          "value": "87 days",
+          "context": "Cited as the longest gap of 2026 and second longest since Opus 4, suggesting a new release is imminent"
+        },
+        {
+          "metric": "Congress members reposting Chalamet SNL clip",
+          "value": "10",
+          "context": "Within approximately four hours of the SNL broadcast, per Elijah Nicholas's correction of an initial count of 5"
+        }
+      ],
+      "topics": [
+        "Anthropic's new policy",
+        "Anthropic's safety justification",
+        "open-source AI community",
+        "power concentration risk"
+      ]
+    },
+    {
       "id": "live-stratechery-1xz3z61",
       "podcastId": "stratechery",
       "show": "Stratechery",
@@ -872,7 +946,7 @@
       "id": "live-diaryofaceo-1ena06",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Sam Altman's Coach: How Silicon Valley's Top Minds Actually Transform Themselves | Joe Hudson",
+      "title": "Coach To The World's Best CEOs: Your Brain Makes You Quit Your Goals, Here's The Fix! | Joe Hudson",
       "date": "2026-12-17T06:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M7TPJNK8WSX7Z4ZKN9BT99MR.mp3",
       "summarised": true,
@@ -1718,7 +1792,7 @@
       "id": "live-diaryofaceo-5kjdtd",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Did Jesus Really Rise From The Dead? I Have Physical Proof | Dr Jeremiah Johnston",
+      "title": "Was Jesus Real? New Testament Scholar Jeremiah Johnston on the Evidence",
       "date": "2026-12-14T06:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M9GMS9TZ6928C9C3XN7QC1S4.mp3",
       "summarised": true,
