@@ -3,6 +3,80 @@
   "keepMonths": 3,
   "episodes": [
     {
+      "id": "live-aidaily-1wtygno",
+      "podcastId": "aidaily",
+      "show": "AI Daily",
+      "title": "Claude Opus 5.6: Everything You Need to Know",
+      "date": "2026-12-23T00:29:50.000Z",
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/Claude-Opus-5-6-Everything-You-Need-to-Know-e3urnjp",
+      "summarised": true,
+      "tone": "mixed",
+      "keyPoints": [
+        {
+          "title": "Alex Albert's '2027 preview' claim for Opus 5.6",
+          "detail": "Anthropic's Alex Albert wrote that Opus 5.6 gives him the same feeling as the Opus 4.5 launch and predicts that by end of next year anyone with an idea will be able to make a Hollywood-level movie, design a working robot from scratch, or invent a better battery. It's the most bullish public statement from an Anthropic…"
+        },
+        {
+          "title": "Artificial Analysis puts Opus 5.6 at unambiguous #1 on intelligence index",
+          "detail": "Artificial Analysis scored Opus 5.6 at 65 on their intelligence index — three points ahead of Fable 5.2 and four ahead of Astra 6.3 — with Sonnet 5.6 tying Gemini 4 Neon in fourth at 59. This is the clearest independent benchmark validation of the model's frontier status."
+        },
+        {
+          "title": "10x cost advantage over Fable 5.2 at equivalent quality",
+          "detail": "At extra-high effort, Opus 5.6 matches Fable 5.2 on max settings for one-tenth of the cost per task according to Artificial Analysis, and beats Astra 6.3 by one point on the index for half the cost. This directly challenges the economic rationale for using those models on long-running agentic work."
+        },
+        {
+          "title": "Crypto filter crashes STEM professor bench by 11 points",
+          "detail": "Developer Ivana in AI documented that Opus 5.6's crypto/cryptanalysis safety filter drops STEM professor bench scores from 76.6% to 65.2% — an 11.4-point degradation — and causes GPU kernels written for AI training to run 15% slower at default effort and about a third slower at max effort. This is quantified evidence…"
+        }
+      ],
+      "synthesis": "Claude Opus 5.6 arrives as the benchmark-clear frontier leader — Artificial Analysis puts it at 65 on their intelligence index, three points ahead of Fable 5.2 and four ahead of GPT-6.3 Astra — but the launch has fractured into two parallel stories that resist a clean verdict. On pure capability, the model's one-shot completeness in games, software builds, and professional tasks impresses nearly every tester, with Alex Albert at Anthropic going so far as to call it 'a preview of what 2027 is going to look like,' predicting Hollywood-level movies and working robots designed from scratch by the end of next year. The cost-efficiency story is also genuinely strong: at extra-high effort, Opus 5.6 matches Fable 5.2 on max settings for a tenth of the cost per task.",
+      "whatChanged": "Claude Opus 5.6 launched as the new benchmark leader (Artificial Analysis intelligence index score of 65, first place) but simultaneously ships with intentionally broad guardrails that demonstrably suppress legitimate STEM research — dropping STEM professor bench scores from 76.6% to 65.2% with the crypto filter on —…",
+      "whyItMatters": "The dual story of capability gains and guardrail overreach establishes a new precedent: labs can simultaneously advance the technical frontier and unilaterally restrict how that frontier is used, meaning enterprise and developer adoption decisions now require evaluating not just model performance but the lab's safety…",
+      "beneficiaries": [
+        "Anthropic (Claude platform)",
+        "OpenAI (Codex / Astra 6.3)",
+        "Game developers / indie creators"
+      ],
+      "atRisk": [
+        "Enterprises using Anthropic for sensitive STEM / research workloads",
+        "Fable 5.2 (long-running agentic workflows)",
+        "Developers relying on existing Claude memory/skills files"
+      ],
+      "numbers": [
+        {
+          "metric": "Artificial Analysis intelligence index — Opus 5.6",
+          "value": "65",
+          "context": "First place overall; 3 points ahead of Fable 5.2 in second, 4 points ahead of Astra 6.3 in third"
+        },
+        {
+          "metric": "Artificial Analysis intelligence index — Fable 5.2",
+          "value": "62 (3 points behind Opus 5.6)",
+          "context": "Second place on the index at launch of Opus 5.6"
+        },
+        {
+          "metric": "Artificial Analysis intelligence index — GPT-6.3 Astra",
+          "value": "61 (4 points behind Opus 5.6)",
+          "context": "Third place on the index"
+        },
+        {
+          "metric": "Artificial Analysis intelligence index — Sonnet 5.6",
+          "value": "59",
+          "context": "Tied 4th with Gemini 4 Neon; now the default free Claude model"
+        },
+        {
+          "metric": "Terminal Bench 4.1 (coding) — Opus 5.6 vs Gemini 4 Neon margin",
+          "value": "~8 points ahead",
+          "context": "Opus 5.6 beats Neon on this coding benchmark"
+        }
+      ],
+      "topics": [
+        "Opus 5.6 benchmarks",
+        "Anthropic guardrails",
+        "Opus 5.6 writing quality",
+        "Game development potential"
+      ]
+    },
+    {
       "id": "live-stratechery-1xz3z2i",
       "podcastId": "stratechery",
       "show": "Stratechery",
@@ -335,7 +409,7 @@
       "id": "live-diaryofaceo-15latpy",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Daniel Priestley and Chris Koerner: $1M One-Person Business Ideas",
+      "title": "Are You Wasting Time On The Wrong Business Idea? Here's How To Know",
       "date": "2026-12-21T06:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01MA09227WSVH0KMER20RENNHW.mp3",
       "summarised": true,
@@ -1914,7 +1988,7 @@
       "id": "live-diaryofaceo-5kjdtd",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Did Jesus Really Rise From The Dead? I Have Physical Proof | Dr Jeremiah Johnston",
+      "title": "Shroud of Turin: New Testament Scholar Jeremiah Johnston on the Evidence",
       "date": "2026-12-14T06:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M9GMS9TZ6928C9C3XN7QC1S4.mp3",
       "summarised": true,

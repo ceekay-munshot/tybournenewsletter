@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:47:36.740Z",
+  "generatedAt": "2026-12-23T04:59:17.889Z",
   "client": {
     "id": "tybourne",
     "name": "Tybourne Global Holdings",
@@ -2873,119 +2873,10 @@
       "changePct": -0.053061224489796055,
       "changeAbs": -0.13000000000000034,
       "direction": "down",
-      "asOf": "2026-12-20T00:00:00.000Z",
+      "asOf": "2026-12-21T00:00:00.000Z",
       "isStale": false,
-      "breakdown": [
-        {
-          "label": "DeepSeek",
-          "thisValue": 0.236,
-          "lastValue": 0.27505827505827507,
-          "changePct": -0.142,
-          "direction": "down",
-          "bigMove": true,
-          "prevChangePct": 0.052,
-          "prevDirection": "up",
-          "prevValue": 0.26146223864855045,
-          "series": [
-            {
-              "label": "Q3 '26",
-              "value": null,
-              "changePct": 0.052,
-              "changeAbs": null,
-              "direction": "up"
-            },
-            {
-              "label": "Q4 '26 (QTD)",
-              "value": 0.236,
-              "changePct": -0.142,
-              "changeAbs": null,
-              "direction": "down"
-            }
-          ]
-        },
-        {
-          "label": "Google",
-          "thisValue": 0.637,
-          "lastValue": 0.6421370967741936,
-          "changePct": -0.008,
-          "direction": "down",
-          "bigMove": false,
-          "prevChangePct": -0.002,
-          "prevDirection": "down",
-          "prevValue": 0.6434239446635207,
-          "series": [
-            {
-              "label": "Q3 '26",
-              "value": null,
-              "changePct": -0.002,
-              "changeAbs": null,
-              "direction": "down"
-            },
-            {
-              "label": "Q4 '26 (QTD)",
-              "value": 0.637,
-              "changePct": -0.008,
-              "changeAbs": null,
-              "direction": "down"
-            }
-          ]
-        },
-        {
-          "label": "OpenAI",
-          "thisValue": 4.14,
-          "lastValue": 4.135864135864136,
-          "changePct": 0.001,
-          "direction": "up",
-          "bigMove": false,
-          "prevChangePct": 0,
-          "prevDirection": "flat",
-          "prevValue": 4.135864135864136,
-          "series": [
-            {
-              "label": "Q3 '26",
-              "value": null,
-              "changePct": 0,
-              "changeAbs": null,
-              "direction": "flat"
-            },
-            {
-              "label": "Q4 '26 (QTD)",
-              "value": 4.14,
-              "changePct": 0.001,
-              "changeAbs": null,
-              "direction": "up"
-            }
-          ]
-        },
-        {
-          "label": "Anthropic",
-          "thisValue": 5.106,
-          "lastValue": 5.106,
-          "changePct": 0,
-          "direction": "flat",
-          "bigMove": false,
-          "prevChangePct": 0,
-          "prevDirection": "flat",
-          "prevValue": 5.106,
-          "series": [
-            {
-              "label": "Q3 '26",
-              "value": null,
-              "changePct": 0,
-              "changeAbs": null,
-              "direction": "flat"
-            },
-            {
-              "label": "Q4 '26 (QTD)",
-              "value": 5.106,
-              "changePct": 0,
-              "changeAbs": null,
-              "direction": "flat"
-            }
-          ]
-        }
-      ],
-      "summary": "Quarter-on-quarter input price down 5.3% (output -3.3%); biggest move: DeepSeek -14.2%. List prices are otherwise flat month-to-month.",
+      "breakdown": [],
+      "summary": "Quarter-on-quarter input price down 5.3% (output -3.3%). List prices are otherwise flat month-to-month.",
       "sourceName": "pricepertoken.com / getdeploying.com",
       "sourceUrl": "https://ai-compute-pricing.pages.dev/",
       "dashboardUrl": "https://ai-compute-pricing.pages.dev/",
@@ -3032,117 +2923,8 @@
           "changeAbs": -0.13000000000000034,
           "direction": "down",
           "bigMove": true,
-          "breakdown": [
-            {
-              "label": "DeepSeek",
-              "thisValue": 0.236,
-              "lastValue": 0.27505827505827507,
-              "changePct": -0.142,
-              "direction": "down",
-              "bigMove": true,
-              "prevChangePct": 0.052,
-              "prevDirection": "up",
-              "prevValue": 0.26146223864855045,
-              "series": [
-                {
-                  "label": "Q3 '26",
-                  "value": null,
-                  "changePct": 0.052,
-                  "changeAbs": null,
-                  "direction": "up"
-                },
-                {
-                  "label": "Q4 '26 (QTD)",
-                  "value": 0.236,
-                  "changePct": -0.142,
-                  "changeAbs": null,
-                  "direction": "down"
-                }
-              ]
-            },
-            {
-              "label": "Google",
-              "thisValue": 0.637,
-              "lastValue": 0.6421370967741936,
-              "changePct": -0.008,
-              "direction": "down",
-              "bigMove": false,
-              "prevChangePct": -0.002,
-              "prevDirection": "down",
-              "prevValue": 0.6434239446635207,
-              "series": [
-                {
-                  "label": "Q3 '26",
-                  "value": null,
-                  "changePct": -0.002,
-                  "changeAbs": null,
-                  "direction": "down"
-                },
-                {
-                  "label": "Q4 '26 (QTD)",
-                  "value": 0.637,
-                  "changePct": -0.008,
-                  "changeAbs": null,
-                  "direction": "down"
-                }
-              ]
-            },
-            {
-              "label": "OpenAI",
-              "thisValue": 4.14,
-              "lastValue": 4.135864135864136,
-              "changePct": 0.001,
-              "direction": "up",
-              "bigMove": false,
-              "prevChangePct": 0,
-              "prevDirection": "flat",
-              "prevValue": 4.135864135864136,
-              "series": [
-                {
-                  "label": "Q3 '26",
-                  "value": null,
-                  "changePct": 0,
-                  "changeAbs": null,
-                  "direction": "flat"
-                },
-                {
-                  "label": "Q4 '26 (QTD)",
-                  "value": 4.14,
-                  "changePct": 0.001,
-                  "changeAbs": null,
-                  "direction": "up"
-                }
-              ]
-            },
-            {
-              "label": "Anthropic",
-              "thisValue": 5.106,
-              "lastValue": 5.106,
-              "changePct": 0,
-              "direction": "flat",
-              "bigMove": false,
-              "prevChangePct": 0,
-              "prevDirection": "flat",
-              "prevValue": 5.106,
-              "series": [
-                {
-                  "label": "Q3 '26",
-                  "value": null,
-                  "changePct": 0,
-                  "changeAbs": null,
-                  "direction": "flat"
-                },
-                {
-                  "label": "Q4 '26 (QTD)",
-                  "value": 5.106,
-                  "changePct": 0,
-                  "changeAbs": null,
-                  "direction": "flat"
-                }
-              ]
-            }
-          ],
-          "summary": "Quarter-on-quarter input price down 5.3% (output -3.3%); biggest move: DeepSeek -14.2%. List prices are otherwise flat month-to-month.",
+          "breakdown": [],
+          "summary": "Quarter-on-quarter input price down 5.3% (output -3.3%). List prices are otherwise flat month-to-month.",
           "prevLabel": "Q2 '26",
           "prevValue": 2.39,
           "prevChangePct": 0.02510460251046027,
@@ -3168,12 +2950,7 @@
       ],
       "breakdownNoun": "provider",
       "changeNoun": "Price change",
-      "insights": [
-        {
-          "title": "Biggest price cut — DeepSeek",
-          "body": "-14.2% input · share +18.98pp"
-        }
-      ],
+      "insights": [],
       "prevLabel": "Q2 '26",
       "prevValue": 2.39,
       "prevChangePct": 0.02510460251046027,
@@ -14630,7 +14407,7 @@
       "changePct": 0.3436063232167433,
       "changeAbs": 144575757099522,
       "direction": "up",
-      "asOf": "2026-12-22T22:47:18.502Z",
+      "asOf": "2026-12-23T04:59:01.152Z",
       "isStale": false,
       "breakdown": [
         {
@@ -16281,7 +16058,7 @@
             "Top Gemini model on OpenRouter: Gemini 4 Neon 1118, ranked #13 by tokens.",
             "Consumer app downloads (UBS): Gemini 25.9% — #2 behind ChatGPT null% and ahead of Claude null%."
           ],
-          "asOf": "2026-12-22T22:47:18.592Z"
+          "asOf": "2026-12-23T04:59:01.226Z"
         }
       ],
       "prevLabel": "Oct '26",
@@ -20712,7 +20489,7 @@
       "changePct": null,
       "changeAbs": 45,
       "direction": "flat",
-      "asOf": "2026-12-22T15:04:04.000Z",
+      "asOf": "2026-12-23T00:29:50.000Z",
       "isStale": false,
       "breakdown": [
         {
@@ -20723,14 +20500,14 @@
           "direction": "flat"
         },
         {
-          "label": "Invest Like the Best",
+          "label": "AI Daily",
           "thisValue": 4,
           "lastValue": null,
           "changePct": null,
           "direction": "flat"
         },
         {
-          "label": "AI Daily",
+          "label": "Invest Like the Best",
           "thisValue": 4,
           "lastValue": null,
           "changePct": null,
@@ -20794,6 +20571,7 @@
         }
       ],
       "highlights": [
+        "Alex Albert's '2027 preview' claim for Opus 5.6",
         "Stratechery winter break dates confirmed",
         "AI Solves Math Problems Without Proofs — a Civilizational Epistemic Break",
         "Anthropic admits to silently nerfing models without telling users",
@@ -20802,12 +20580,12 @@
         "Waitlist-only validation raised £1M+ per business idea four times",
         "K-12 superintendent builds production app with no prior coding experience",
         "Warren's BIS Gotcha Backfires Live",
-        "Model Seven's 10x leap in biological discovery",
-        "Thompson's 300-lb Workbench as a Conceptual Statement"
+        "Model Seven's 10x leap in biological discovery"
       ],
       "tone": "Tone across 47 episodes — 20 mixed, 13 positive, 4 cautious, 2 neutral",
       "thisTone": "20 mixed, 13 positive, 4 cautious, 2 neutral",
       "newHighlights": [
+        "Alex Albert's '2027 preview' claim for Opus 5.6",
         "Stratechery winter break dates confirmed",
         "AI Solves Math Problems Without Proofs — a Civilizational Epistemic Break",
         "Anthropic admits to silently nerfing models without telling users",
@@ -20816,10 +20594,9 @@
         "Waitlist-only validation raised £1M+ per business idea four times",
         "K-12 superintendent builds production app with no prior coding experience",
         "Warren's BIS Gotcha Backfires Live",
-        "Model Seven's 10x leap in biological discovery",
-        "Thompson's 300-lb Workbench as a Conceptual Statement"
+        "Model Seven's 10x leap in biological discovery"
       ],
-      "summary": "Q4 '26 (QTD): 47 investor-podcast episodes across 11 shows. The recurring threads — Stratechery winter break dates confirmed; AI Solves Math Problems Without Proofs — a Civilizational Epistemic Break; Anthropic admits to silently nerfing models without telling users; 2026 Declared a New Stratechery Season Driven by AI. Sentiment ran 20 mixed, 13 positive, 4 cautious, 2 neutral. Last quarter (Q3 '26) ran 2 episodes. New to the conversation this quarter: Stratechery winter break dates confirmed; AI Solves Math Problems Without Proofs — a Civilizational Epistemic Break; Anthropic admits to silently nerfing models without telling users.",
+      "summary": "Q4 '26 (QTD): 47 investor-podcast episodes across 11 shows. The recurring threads — Alex Albert's '2027 preview' claim for Opus 5.6; Stratechery winter break dates confirmed; AI Solves Math Problems Without Proofs — a Civilizational Epistemic Break; Anthropic admits to silently nerfing models without telling users. Sentiment ran 20 mixed, 13 positive, 4 cautious, 2 neutral. Last quarter (Q3 '26) ran 2 episodes. New to the conversation this quarter: Alex Albert's '2027 preview' claim for Opus 5.6; Stratechery winter break dates confirmed; AI Solves Math Problems Without Proofs — a Civilizational Epistemic Break.",
       "sourceName": "Investor podcasts",
       "sourceUrl": "https://podcast-afg.pages.dev/",
       "dashboardUrl": "https://podcast-afg.pages.dev/",
