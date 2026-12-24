@@ -3,6 +3,82 @@
   "keepMonths": 3,
   "episodes": [
     {
+      "id": "live-aidaily-19ytegh",
+      "podcastId": "aidaily",
+      "show": "AI Daily",
+      "title": "6 Things to Build With AI Before 2027",
+      "date": "2026-12-24T17:00:01.000Z",
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/6-Things-to-Build-With-AI-Before-2027-e3uv17m",
+      "summarised": true,
+      "tone": "positive",
+      "keyPoints": [
+        {
+          "title": "Holiday break as the real capability discovery moment",
+          "detail": "Nathaniel recounts that last year's holiday break — not the November release — was when practitioners truly internalized the power of Opus 4.5 alongside Claude Code and Codex, with people reporting they accomplished more in three to four days than in the entire prior year. This frames the whole episode's premise: the…"
+        },
+        {
+          "title": "Video production crosses the mass-accessibility threshold",
+          "detail": "Nathaniel claims models around Opus 5.5 have brought video editing to a point where people who have never used video before will be able to do so, and predicts that by end of 2027 significantly more listeners will be using video in their work. He explicitly compares this to how coding was unlocked post-Opus 4.5."
+        },
+        {
+          "title": "Editing AI output is the job, not overhead",
+          "detail": "Nathaniel describes a mindset shift: viewing heavy post-production editing as an externality is wrong — the real comparison is 'not creating at all vs. creating with editing'. He argues accepting editing as an inherent part of AI-assisted work is one of the key mental shifts of the past year."
+        },
+        {
+          "title": "Personal brain architecture: index + housekeeping agent",
+          "detail": "Nufar details a specific structure: an indexed folder or repo (one line per file with hyperlinks) accessible to AI tools, weekly or daily ingestion of Slack/email/transcripts, and an automated housekeeping agent that deduplicates and flags discrepancies to prevent staleness. She explicitly warns against replicating…"
+        }
+      ],
+      "synthesis": "The episode's central thesis is that holiday downtime is leverage — a rare window to build personal AI projects that develop end-to-end agentic skills outside the pressure of professional deliverables. Hosts Nathaniel and Nufar argue that last year's holiday break was the moment many practitioners first realized the full capability jump unlocked by Claude Opus 4.5, with people reporting they accomplished more in three to four days than in the prior year. This year, they want listeners to get ahead of that curve rather than discover it in retrospect, so the six projects are front-loaded before the break rather than published on New Year's Eve.",
+      "whatChanged": "The hosts assert that the generation of models around Opus 5.5 and Astra has pushed video editing and game-building capabilities past a mass-accessibility threshold, meaning non-technical users can now produce video content and playable games that previously required professional studios or dedicated developers.",
+      "whyItMatters": "If video production and game-building are now within reach of individual practitioners, demand for AI harnesses, API integrations (image generation, video generation via fal.ai), and N=1 software tooling should grow substantially — benefiting platforms that sit in the coordination layer (Claude, ChatGPT) and…",
+      "beneficiaries": [
+        "Anthropic / Claude",
+        "fal.ai",
+        "OpenAI / GPT Image 2.6",
+        "Superintelligence (bsuper.ai)"
+      ],
+      "atRisk": [
+        "Traditional health/life coaches",
+        "Generic no-code / low-code content tools"
+      ],
+      "numbers": [
+        {
+          "metric": "Professionals studied in KPMG/UT Austin AI research",
+          "value": "more than 500",
+          "context": "Early career professionals; study examined how AI amplifiers differentiate themselves by guiding, evaluating, and refining AI outputs"
+        },
+        {
+          "metric": "Engineering hours saved by one Blitzy customer",
+          "value": "over 2,700 engineering hours",
+          "context": "Customer built an AI-native application from scratch with 100% autonomous completion"
+        },
+        {
+          "metric": "Duration of Nufar's AI health coaching experiment",
+          "value": "over four months",
+          "context": "Using Claude as a personalized health and exercise coach"
+        },
+        {
+          "metric": "Productivity gain reported by holiday-break experimenters (last year)",
+          "value": "more people said they got more done in three or four days…",
+          "context": "Practitioners who used Claude Code, Opus 4.5, GPT-5-2, and Codex during the holiday break"
+        },
+        {
+          "metric": "Maiko Pro free trial period",
+          "value": "three months free",
+          "context": "No credit card required; for small business AI assistant"
+        }
+      ],
+      "topics": [
+        "Current AI model capabilities",
+        "AI as life/health coach",
+        "AI as solo writer/scripter",
+        "Personal brain / second brain",
+        "Holiday break as learning window",
+        "Editing AI output"
+      ]
+    },
+    {
       "id": "live-oddlots-2kqtje",
       "podcastId": "oddlots",
       "show": "Odd Lots",
@@ -268,6 +344,84 @@
         "OpenAI Voyager program",
         "Anthropic safety measures",
         "congressional AI literacy"
+      ]
+    },
+    {
+      "id": "live-renmac-nzdmyo",
+      "podcastId": "renmac",
+      "show": "renmac",
+      "title": "RenMac Off-Script: Santa’s Rally Meets Warsh’s Reality",
+      "date": "2026-12-23T17:21:50.000Z",
+      "url": "https://podcasters.spotify.com/pod/show/renmac-it/episodes/RenMac-Off-Script-Santas-Rally-Meets-Warshs-Reality-e3ut9pk",
+      "summarised": true,
+      "tone": "cautious",
+      "keyPoints": [
+        {
+          "title": "Demand — not supply — is the main inflation driver, and that is bad for equities",
+          "detail": "Dutta argued that core services ex-housing (the most demand-sensitive component) continues to rise, meaning the only way to get inflation down is to slow demand — which implies rising unemployment and falling earnings estimates. He concluded this is 'not a good world for equity market investors,' even in the optimistic…"
+        },
+        {
+          "title": "Core PCE math: hitting the Fed's target requires a near-impossible run-rate",
+          "detail": "Dutta laid out the arithmetic: with November core PCE at 0.25 and the Cleveland Fed Nowcast at 0.28 for December, hitting the Fed's own year-end forecast requires a monthly average of just 0.22% going forward. He said he 'wouldn't bet his life on that forecast,' making the consensus disinflation story arithmetically…"
+        },
+        {
+          "title": "Credit breadth gave only a +7 net reading during last week's equity rally",
+          "detail": "DeGraff noted that while equities had four of their best days of the year going into last week, credit breadth — measuring individual issuer spread moves — netted only about +7 improving issuers, which he called 'just noise.' He interpreted this as the credit market telling equities to 'have fun, kids, but we'll see…"
+        },
+        {
+          "title": "Biotech came off its worst 3–4 year risk-adjusted period since the early 1960s",
+          "detail": "DeGraff called 2026 'literally the best year' for biotech in a long time, following what he described as the worst 3–4 year risk-adjusted period in the sector's history going back to the early 1960s. He framed this as a trend change — not a bounce — with multi-quarter, multi-year runway remaining."
+        }
+      ],
+      "synthesis": "The episode's central argument is that inflation is structurally sticky, not just cyclically elevated, and that the Federal Reserve's own forecast for a return to target requires a monthly sequential run-rate of 0.22% on core PCE — a number the team views as highly unlikely given that core services ex-housing continues to accelerate on the back of still-robust demand. Neil Dutta is explicit: getting inflation durably back to 2% probably requires a rising unemployment rate and falling earnings estimates, making any equity-bullish narrative predicated on a smooth disinflation path fragile. The Cleveland Fed Nowcast for December core PCE is 0.28, well above the pace needed to validate consensus forecasts.",
+      "whatChanged": "The Federal Reserve hiked rates again (January hike priced above 80–90%) while simultaneously the chip export restriction bill passed Congress unanimously, with Trump signaling a potential veto — compressing his geopolitical leverage on China just as trade tensions escalate over rare-earth threats.",
+      "whyItMatters": "If the Fed must keep hiking to suppress demand-driven inflation (core services ex-housing still accelerating), the path to lower mortgage rates and equity multiple expansion closes — meaning the scenario that delivers rate relief is a recession, not a soft landing, flipping the conventional rate-cut-bullish narrative…",
+      "beneficiaries": [
+        "Health care / Biotech sector",
+        "Insurance brokers",
+        "Spotify, Disney, Live Nation",
+        "ASML, NVIDIA"
+      ],
+      "atRisk": [
+        "Homebuilders / housing market",
+        "Private credit / floating-rate loan borrowers",
+        "Kevin Warsh (Fed Chair)",
+        "Trump administration's China leverage"
+      ],
+      "numbers": [
+        {
+          "metric": "Core PCE monthly print (November)",
+          "value": "0.25",
+          "context": "November 2026 actual; Fed needs 0.22% monthly average to hit its year-end target"
+        },
+        {
+          "metric": "Cleveland Fed Nowcast for core PCE (December)",
+          "value": "0.28",
+          "context": "Projected December 2026 sequential monthly rate; above the 0.22% pace needed to hit Fed forecast"
+        },
+        {
+          "metric": "Monthly core PCE average needed to hit Fed forecast",
+          "value": "0.22%",
+          "context": "Required sequential run-rate for the remainder of the forecast horizon to validate the Fed's own year-end core PCE projection"
+        },
+        {
+          "metric": "Core inflation above Fed target",
+          "value": "a percentage point and a half",
+          "context": "Current running level of core inflation relative to the Fed's 2% target as of December 2026"
+        },
+        {
+          "metric": "Market-implied probability of January hike",
+          "value": "north of 80%, possibly 90%",
+          "context": "Fed funds futures pricing after the November core PCE print on December 23, 2026"
+        }
+      ],
+      "topics": [
+        "Inflation outlook",
+        "Kevin Warsh / Fed",
+        "Biotech / health care",
+        "Equity market (tactical)",
+        "Private credit",
+        "Housing market"
       ]
     },
     {
@@ -743,7 +897,7 @@
       "id": "live-diaryofaceo-15latpy",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Are You Wasting Time On The Wrong Business Idea? Here's How To Know",
+      "title": "Passive Income Experts: They're Making $1M With Zero Employees! | Daniel Priestley & Chris Koerner",
       "date": "2026-12-21T06:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01MA09227WSVH0KMER20RENNHW.mp3",
       "summarised": true,
