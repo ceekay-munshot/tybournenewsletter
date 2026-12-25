@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:32:50.421Z",
+  "generatedAt": "2026-12-25T04:52:16.351Z",
   "client": {
     "id": "tybourne",
     "name": "Tybourne Global Holdings",
@@ -2873,35 +2873,38 @@
       "changePct": -0.04897959183673473,
       "changeAbs": -0.1200000000000001,
       "direction": "down",
-      "asOf": "2026-12-22T00:00:00.000Z",
+      "asOf": "2026-12-23T00:00:00.000Z",
       "isStale": false,
       "breakdown": [
         {
-          "label": "xAI",
-          "thisValue": 1.377,
-          "lastValue": 1.377,
-          "changePct": 0,
-          "direction": "flat",
-          "bigMove": false,
+          "label": "DeepSeek",
+          "thisValue": 0.236,
+          "lastValue": 0.2740998838559814,
+          "changePct": -0.139,
+          "direction": "down",
+          "bigMove": true,
+          "prevChangePct": 0.052,
+          "prevDirection": "up",
+          "prevValue": 0.26055122039541956,
           "series": [
             {
               "label": "Q3 '26",
               "value": null,
-              "changePct": null,
+              "changePct": 0.052,
               "changeAbs": null,
-              "direction": "flat"
+              "direction": "up"
             },
             {
               "label": "Q4 '26 (QTD)",
-              "value": 1.377,
-              "changePct": 0,
+              "value": 0.236,
+              "changePct": -0.139,
               "changeAbs": null,
-              "direction": "flat"
+              "direction": "down"
             }
           ]
         }
       ],
-      "summary": "Quarter-on-quarter input price down 4.9% (output -3.1%); biggest move: xAI +0.0%. List prices are otherwise flat month-to-month.",
+      "summary": "Quarter-on-quarter input price down 4.9% (output -3.0%); biggest move: DeepSeek -13.9%. List prices are otherwise flat month-to-month.",
       "sourceName": "pricepertoken.com / getdeploying.com",
       "sourceUrl": "https://ai-compute-pricing.pages.dev/",
       "dashboardUrl": "https://ai-compute-pricing.pages.dev/",
@@ -2950,31 +2953,34 @@
           "bigMove": false,
           "breakdown": [
             {
-              "label": "xAI",
-              "thisValue": 1.377,
-              "lastValue": 1.377,
-              "changePct": 0,
-              "direction": "flat",
-              "bigMove": false,
+              "label": "DeepSeek",
+              "thisValue": 0.236,
+              "lastValue": 0.2740998838559814,
+              "changePct": -0.139,
+              "direction": "down",
+              "bigMove": true,
+              "prevChangePct": 0.052,
+              "prevDirection": "up",
+              "prevValue": 0.26055122039541956,
               "series": [
                 {
                   "label": "Q3 '26",
                   "value": null,
-                  "changePct": null,
+                  "changePct": 0.052,
                   "changeAbs": null,
-                  "direction": "flat"
+                  "direction": "up"
                 },
                 {
                   "label": "Q4 '26 (QTD)",
-                  "value": 1.377,
-                  "changePct": 0,
+                  "value": 0.236,
+                  "changePct": -0.139,
                   "changeAbs": null,
-                  "direction": "flat"
+                  "direction": "down"
                 }
               ]
             }
           ],
-          "summary": "Quarter-on-quarter input price down 4.9% (output -3.1%); biggest move: xAI +0.0%. List prices are otherwise flat month-to-month.",
+          "summary": "Quarter-on-quarter input price down 4.9% (output -3.0%); biggest move: DeepSeek -13.9%. List prices are otherwise flat month-to-month.",
           "prevLabel": "Q2 '26",
           "prevValue": 2.39,
           "prevChangePct": 0.02510460251046027,
@@ -14457,7 +14463,7 @@
       "changePct": 0.3436063232167433,
       "changeAbs": 144575757099522,
       "direction": "up",
-      "asOf": "2026-12-24T22:32:34.539Z",
+      "asOf": "2026-12-25T04:51:58.061Z",
       "isStale": false,
       "breakdown": [
         {
@@ -16108,7 +16114,7 @@
             "Top Gemini model on OpenRouter: Gemini 4 Neon 1118, ranked #12 by tokens.",
             "Consumer app downloads (UBS): Gemini 25.9% — #2 behind ChatGPT null% and ahead of Claude null%."
           ],
-          "asOf": "2026-12-24T22:32:34.613Z"
+          "asOf": "2026-12-25T04:51:58.120Z"
         }
       ],
       "prevLabel": "Oct '26",
@@ -20534,10 +20540,10 @@
       "comparison": "QoQ",
       "thisPeriodLabel": "Q4 '26 (QTD)",
       "lastPeriodLabel": "Q3 '26",
-      "thisValue": 51,
+      "thisValue": 55,
       "lastValue": 2,
       "changePct": null,
-      "changeAbs": 49,
+      "changeAbs": 53,
       "direction": "flat",
       "asOf": "2026-12-24T17:00:01.000Z",
       "isStale": false,
@@ -20592,6 +20598,13 @@
           "direction": "flat"
         },
         {
+          "label": "Lenny's",
+          "thisValue": 4,
+          "lastValue": null,
+          "changePct": null,
+          "direction": "flat"
+        },
+        {
           "label": "Invest Like the Best",
           "thisValue": 4,
           "lastValue": null,
@@ -20637,10 +20650,10 @@
         "Open-source AI models called 'very dangerous' due to zero accountability",
         "Alex Albert's '2027 preview' claim for Opus 5.6",
         "Stratechery winter break dates confirmed",
-        "AI Solves Math Problems Without Proofs — a Civilizational Epistemic Break"
+        "Warner CEO calls Suno V6 royalty launch a 'watershed moment'"
       ],
-      "tone": "Tone across 51 episodes — 19 mixed, 14 positive, 6 cautious, 2 neutral",
-      "thisTone": "19 mixed, 14 positive, 6 cautious, 2 neutral",
+      "tone": "Tone across 55 episodes — 19 mixed, 16 positive, 7 cautious, 2 neutral",
+      "thisTone": "19 mixed, 16 positive, 7 cautious, 2 neutral",
       "newHighlights": [
         "Holiday break as the real capability discovery moment",
         "Dodgers bought with undisclosed insurance company loans",
@@ -20651,13 +20664,13 @@
         "Open-source AI models called 'very dangerous' due to zero accountability",
         "Alex Albert's '2027 preview' claim for Opus 5.6",
         "Stratechery winter break dates confirmed",
-        "AI Solves Math Problems Without Proofs — a Civilizational Epistemic Break"
+        "Warner CEO calls Suno V6 royalty launch a 'watershed moment'"
       ],
-      "summary": "Q4 '26 (QTD): 51 investor-podcast episodes across 12 shows. The recurring threads — Holiday break as the real capability discovery moment; Dodgers bought with undisclosed insurance company loans; Fear-based parenting has an expiration date at ~age 15; OpenAI IP addresses behind the Hugging Face cyberattack. Sentiment ran 19 mixed, 14 positive, 6 cautious, 2 neutral. Last quarter (Q3 '26) ran 2 episodes. New to the conversation this quarter: Holiday break as the real capability discovery moment; Dodgers bought with undisclosed insurance company loans; Fear-based parenting has an expiration date at ~age 15.",
+      "summary": "Q4 '26 (QTD): 55 investor-podcast episodes across 13 shows. The recurring threads — Holiday break as the real capability discovery moment; Dodgers bought with undisclosed insurance company loans; Fear-based parenting has an expiration date at ~age 15; OpenAI IP addresses behind the Hugging Face cyberattack. Sentiment ran 19 mixed, 16 positive, 7 cautious, 2 neutral. Last quarter (Q3 '26) ran 2 episodes. New to the conversation this quarter: Holiday break as the real capability discovery moment; Dodgers bought with undisclosed insurance company loans; Fear-based parenting has an expiration date at ~age 15.",
       "sourceName": "Investor podcasts",
       "sourceUrl": "https://podcast-afg.pages.dev/",
       "dashboardUrl": "https://podcast-afg.pages.dev/",
-      "notes": "51 investor-podcast episodes analysed this quarter across 12 shows. A qualitative read of the quarter's narrative, not a quantitative mover.",
+      "notes": "55 investor-podcast episodes analysed this quarter across 13 shows. A qualitative read of the quarter's narrative, not a quantitative mover.",
       "status": "ok"
     }
   ]
