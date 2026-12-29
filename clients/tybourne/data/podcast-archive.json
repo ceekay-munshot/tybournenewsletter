@@ -3,6 +3,81 @@
   "keepMonths": 3,
   "episodes": [
     {
+      "id": "live-aidaily-1eeu55v",
+      "podcastId": "aidaily",
+      "show": "AI Daily",
+      "title": "How I Use AI Now vs. a Year Ago",
+      "date": "2026-12-29T18:00:00.000Z",
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-I-Use-AI-Now-vs--a-Year-Ago-e3vav27",
+      "summarised": true,
+      "tone": "positive",
+      "keyPoints": [
+        {
+          "title": "Shift from assistant to agent named the most fundamental change of 2026",
+          "detail": "The host declares the assistant-to-agent transition the single most important usage shift of the year, noting that even traditional assisted use cases (email improvement, quick research) now route through agentic flows via personal coordinator agents, effectively making the agent paradigm absorb rather than supplement…"
+        },
+        {
+          "title": "Token maxing's rise and instant fall under Goodhart's Law",
+          "detail": "Companies briefly used token consumption as a proxy for AI engagement — 'token maxing' — but it collapsed almost immediately because Goodhart's Law kicked in and because the seat-to-token business model shift meant runaway consumption directly hit budgets. The host calls it a 'brief window' of perhaps a week or two."
+        },
+        {
+          "title": "'Digital firms' replaces 'digital employees' as the right mental model for agents",
+          "detail": "The host argues the digital employee analogy (a named agent with a fixed role, like 'Mycroft from accounting') is largely obsolete. The better frame is engaging a consulting or engineering firm: agents that can be staffed up/down at will, constrained by time or budget, and pour unlimited parallel effort on a problem…"
+        },
+        {
+          "title": "Harness lock-in emerging as a more important strategic variable than model choice",
+          "detail": "Switching harnesses now costs more than swapping models within one, because context accumulates in the harness over time (especially under the new 'YOLO' context management norm). The host routes OpenAI models via API into Claude rather than switching harnesses, and admits he is 'a little bit more stuck' in Claude as a…"
+        }
+      ],
+      "synthesis": "The episode's central argument is that 2026 represented a structural break in AI usage — not incremental improvement but a wholesale replacement of patterns that felt settled as recently as late 2025. The host catalogues roughly 15 distinct shifts, but the unifying thread is that the unit of AI interaction has moved up a level of abstraction: from typing to voice, from single tasks to agent fleets, from managing models to managing harnesses, from creating outputs to directing and editing them. The practical implication is that many 'best practices' posts from early 2026 are already obsolete, and the half-life of any technique is now measured in months rather than years.",
+      "whatChanged": "The dominant AI interaction paradigm shifted in 2026 from model-centric assisted tasks to harness-centric agent coordination — with Claude Projects' monothread and on-demand subagent fleets replacing handcrafted standing agent teams, and harness lock-in emerging as a new structural dynamic.",
+      "whyItMatters": "Harness lock-in means user switching costs now accrue at the platform layer (Claude, Codex) rather than the model layer, concentrating retention power with harness providers and threatening standalone AI services (Midjourney, Manus, GenSpark) whose survival increasingly depends on surviving as MCP/API integrations…",
+      "beneficiaries": [
+        "Anthropic (Claude)",
+        "OpenAI (via API)",
+        "fal.ai"
+      ],
+      "atRisk": [
+        "Standalone AI services (Midjourney, Manus, GenSpark)",
+        "Enterprise SaaS vendors (niche/feature-heavy)",
+        "AI consultants / 'best practices' influencers"
+      ],
+      "numbers": [
+        {
+          "metric": "Voice speed advantage over typing",
+          "value": "two, three, even four times faster",
+          "context": "Host's rationale for the shift from typing to voice as the primary AI interaction medium"
+        },
+        {
+          "metric": "Rendering time needed for animation build",
+          "value": "eight hours or whatever it takes",
+          "context": "Host's Thanksgiving anecdote about needing overnight agent work to render animations for a How We Got Here episode"
+        },
+        {
+          "metric": "Blitzy customer CVE resolution",
+          "value": "21 active CVEs across six core microservices",
+          "context": "Resolved in four days with zero compile errors; described as months of planned work fixed in less than a week"
+        },
+        {
+          "metric": "KPMG/UT Austin study sample size",
+          "value": "more than 500 early career professionals",
+          "context": "Study on how working with AI produces different outcomes even among people with similar skills"
+        },
+        {
+          "metric": "Half-decade out of local file systems",
+          "value": "close to half a decade or more",
+          "context": "Host describing how long he had been exclusively cloud-based before early 2026 forced him back to local file systems temporarily"
+        }
+      ],
+      "topics": [
+        "Agentic AI paradigm",
+        "Harness lock-in",
+        "Persistent / always-on work",
+        "Personal & ephemeral software",
+        "Team agents"
+      ]
+    },
+    {
       "id": "live-iltb-1mhhd64",
       "podcastId": "iltb",
       "show": "Invest Like the Best",
@@ -223,7 +298,7 @@
       "id": "live-diaryofaceo-lbwwlf",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Dr Anna Lembke: How To Fix Your Dopamine in 30 Days | Dopamine Detox",
+      "title": "Stanford Psychiatrist: How To Fix Your Dopamine in 30 Days | Dopamine Detox",
       "date": "2026-12-28T06:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01MA0DH106YDQ4V8PZK35P5DJY.mp3",
       "summarised": true,
@@ -716,7 +791,7 @@
       "id": "live-diaryofaceo-ht1r5h",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Are We Raising a Generation That's Too Soft? | Dr Becky Kennedy",
+      "title": "Are You Raising Kids Who Will Be Too Fragile For Adulthood? | Dr. Becky Kennedy",
       "date": "2026-12-24T06:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01MA30AGM3HB4YPP6H7N46AS7D.mp3",
       "summarised": true,
@@ -1532,7 +1607,7 @@
       "id": "live-diaryofaceo-15latpy",
       "podcastId": "diaryofaceo",
       "show": "diaryofaceo",
-      "title": "Are You Wasting Time On The Wrong Business Idea? Here's How To Know",
+      "title": "Passive Income Experts: They're Making $1M With Zero Employees! | Daniel Priestley & Chris Koerner",
       "date": "2026-12-21T06:00:00.000Z",
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01MA09227WSVH0KMER20RENNHW.mp3",
       "summarised": true,
