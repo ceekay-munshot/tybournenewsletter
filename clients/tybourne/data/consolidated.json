@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:20:12.472Z",
+  "generatedAt": "2026-12-31T05:14:33.528Z",
   "client": {
     "id": "tybourne",
     "name": "Tybourne Global Holdings",
@@ -2873,14 +2873,42 @@
       "changePct": -0.04897959183673473,
       "changeAbs": -0.1200000000000001,
       "direction": "down",
-      "asOf": "2026-12-28T00:00:00.000Z",
+      "asOf": "2026-12-29T00:00:00.000Z",
       "isStale": false,
-      "breakdown": [],
-      "summary": "Quarter-on-quarter input price down 4.9% (output -3.2%). List prices are otherwise flat month-to-month.",
+      "breakdown": [
+        {
+          "label": "DeepSeek",
+          "thisValue": 0.238,
+          "lastValue": 0.27293577981651373,
+          "changePct": -0.128,
+          "direction": "down",
+          "bigMove": true,
+          "prevChangePct": 0.052,
+          "prevDirection": "up",
+          "prevValue": 0.2594446576202602,
+          "series": [
+            {
+              "label": "Q3 '26",
+              "value": null,
+              "changePct": 0.052,
+              "changeAbs": null,
+              "direction": "up"
+            },
+            {
+              "label": "Q4 '26 (QTD)",
+              "value": 0.238,
+              "changePct": -0.128,
+              "changeAbs": null,
+              "direction": "down"
+            }
+          ]
+        }
+      ],
+      "summary": "Quarter-on-quarter input price down 4.9% (output -3.2%); biggest move: DeepSeek -12.8%. List prices are otherwise flat month-to-month.",
       "sourceName": "pricepertoken.com / getdeploying.com",
       "sourceUrl": "https://ai-compute-pricing.pages.dev/",
       "dashboardUrl": "https://ai-compute-pricing.pages.dev/",
-      "notes": "Equal-weighted basket of comparable frontier models ($/1M tokens), input price. List prices reset quarterly — month-to-month they are flat. The per-provider breakdown shows the quarterly movers; output-price change is noted in the summary.",
+      "notes": "Equal-weighted basket of comparable frontier models ($/1M tokens), input price. List prices reset quarterly — month-to-month they are flat. The per-provider breakdown shows the quarterly movers; output-price change is noted in the summary. NOTE: the pricing source reported a degraded fetch this run, so some providers may be missing from the breakdown — it refreshes automatically.",
       "status": "ok",
       "views": [
         {
@@ -2923,8 +2951,36 @@
           "changeAbs": -0.1200000000000001,
           "direction": "down",
           "bigMove": false,
-          "breakdown": [],
-          "summary": "Quarter-on-quarter input price down 4.9% (output -3.2%). List prices are otherwise flat month-to-month.",
+          "breakdown": [
+            {
+              "label": "DeepSeek",
+              "thisValue": 0.238,
+              "lastValue": 0.27293577981651373,
+              "changePct": -0.128,
+              "direction": "down",
+              "bigMove": true,
+              "prevChangePct": 0.052,
+              "prevDirection": "up",
+              "prevValue": 0.2594446576202602,
+              "series": [
+                {
+                  "label": "Q3 '26",
+                  "value": null,
+                  "changePct": 0.052,
+                  "changeAbs": null,
+                  "direction": "up"
+                },
+                {
+                  "label": "Q4 '26 (QTD)",
+                  "value": 0.238,
+                  "changePct": -0.128,
+                  "changeAbs": null,
+                  "direction": "down"
+                }
+              ]
+            }
+          ],
+          "summary": "Quarter-on-quarter input price down 4.9% (output -3.2%); biggest move: DeepSeek -12.8%. List prices are otherwise flat month-to-month.",
           "prevLabel": "Q2 '26",
           "prevValue": 2.39,
           "prevChangePct": 0.02510460251046027,
@@ -14324,12 +14380,12 @@
       "comparison": "MoM",
       "thisPeriodLabel": "Dec '26 (MTD)",
       "lastPeriodLabel": "Nov '26",
-      "thisValue": 851338758990937,
+      "thisValue": 851338759159978,
       "lastValue": 735635841089892,
-      "changePct": 0.15728287209283284,
-      "changeAbs": 115702917901045,
+      "changePct": 0.15728287232262184,
+      "changeAbs": 115702918070086,
       "direction": "up",
-      "asOf": "2026-12-30T23:19:53.107Z",
+      "asOf": "2026-12-31T05:14:17.012Z",
       "isStale": false,
       "breakdown": [
         {
@@ -14377,9 +14433,9 @@
         },
         {
           "label": "Others",
-          "thisValue": 144053564023447,
+          "thisValue": 144053564192488,
           "lastValue": 116615814134635,
-          "changePct": 0.23528326833215465,
+          "changePct": 0.23528326978170935,
           "direction": "up",
           "bigMove": false,
           "note": "share 15.9% → 16.9% (+1.1pp)",
@@ -14407,8 +14463,8 @@
             },
             {
               "label": "Dec '26 (MTD)",
-              "value": 144053564023447,
-              "changePct": 0.23528326833215465,
+              "value": 144053564192488,
+              "changePct": 0.23528326978170935,
               "changeAbs": null,
               "direction": "up"
             }
@@ -14764,9 +14820,9 @@
           "available": true,
           "thisPeriodLabel": "wk 21 Dec",
           "lastPeriodLabel": "wk 14 Dec",
-          "thisValue": 286003115959923,
+          "thisValue": 286003116128964,
           "lastValue": 312730691251039,
-          "changePct": -0.0854651495323205,
+          "changePct": -0.08546514899178832,
           "direction": "down",
           "bigMove": false,
           "breakdown": [
@@ -14815,9 +14871,9 @@
             },
             {
               "label": "Others",
-              "thisValue": 41590077016913,
+              "thisValue": 41590077185954,
               "lastValue": 39795095342051,
-              "changePct": 0.04510560056292325,
+              "changePct": 0.04510560481070802,
               "direction": "up",
               "bigMove": true,
               "note": "share 12.7% → 14.5% (+1.8pp)",
@@ -14845,8 +14901,8 @@
                 },
                 {
                   "label": "wk 21 Dec",
-                  "value": 41590077016913,
-                  "changePct": 0.04510560056292325,
+                  "value": 41590077185954,
+                  "changePct": 0.04510560481070802,
                   "changeAbs": null,
                   "direction": "up"
                 }
@@ -15179,8 +15235,8 @@
             },
             {
               "label": "wk 21 Dec",
-              "value": 286003115959923,
-              "changePct": -0.0854651495323205,
+              "value": 286003116128964,
+              "changePct": -0.08546514899178832,
               "changeAbs": null,
               "direction": "down"
             }
@@ -15192,9 +15248,9 @@
           "available": true,
           "thisPeriodLabel": "Dec '26 (MTD)",
           "lastPeriodLabel": "Nov '26",
-          "thisValue": 851338758990937,
+          "thisValue": 851338759159978,
           "lastValue": 735635841089892,
-          "changePct": 0.15728287209283284,
+          "changePct": 0.15728287232262184,
           "direction": "up",
           "bigMove": false,
           "breakdown": [
@@ -15243,9 +15299,9 @@
             },
             {
               "label": "Others",
-              "thisValue": 144053564023447,
+              "thisValue": 144053564192488,
               "lastValue": 116615814134635,
-              "changePct": 0.23528326833215465,
+              "changePct": 0.23528326978170935,
               "direction": "up",
               "bigMove": false,
               "note": "share 15.9% → 16.9% (+1.1pp)",
@@ -15273,8 +15329,8 @@
                 },
                 {
                   "label": "Dec '26 (MTD)",
-                  "value": 144053564023447,
-                  "changePct": 0.23528326833215465,
+                  "value": 144053564192488,
+                  "changePct": 0.23528326978170935,
                   "changeAbs": null,
                   "direction": "up"
                 }
@@ -15646,8 +15702,8 @@
             },
             {
               "label": "Dec '26 (MTD)",
-              "value": 851338758990937,
-              "changePct": 0.15728287209283284,
+              "value": 851338759159978,
+              "changePct": 0.15728287232262184,
               "changeAbs": null,
               "direction": "up"
             }
@@ -15661,9 +15717,9 @@
           "available": true,
           "thisPeriodLabel": "Q4 '26 (QTD)",
           "lastPeriodLabel": "Q3 '26",
-          "thisValue": 2801650233685906,
+          "thisValue": 2801650233854947,
           "lastValue": 1097951920706453,
-          "changePct": 1.5517057540035504,
+          "changePct": 1.5517057541575106,
           "direction": "up",
           "bigMove": true,
           "breakdown": [
@@ -15712,9 +15768,9 @@
             },
             {
               "label": "Others",
-              "thisValue": 573794876743503,
+              "thisValue": 573794876912544,
               "lastValue": 289705093698958,
-              "changePct": 0.9806171490369167,
+              "changePct": 0.98061714962041,
               "direction": "up",
               "bigMove": true,
               "note": "share 26.4% → 20.5% (-5.9pp)",
@@ -15742,8 +15798,8 @@
                 },
                 {
                   "label": "Q4 '26 (QTD)",
-                  "value": 573794876743503,
-                  "changePct": 0.9806171490369167,
+                  "value": 573794876912544,
+                  "changePct": 0.98061714962041,
                   "changeAbs": null,
                   "direction": "up"
                 }
@@ -16033,8 +16089,8 @@
             },
             {
               "label": "Q4 '26 (QTD)",
-              "value": 2801650233685906,
-              "changePct": 1.5517057540035504,
+              "value": 2801650233854947,
+              "changePct": 1.5517057541575106,
               "changeAbs": null,
               "direction": "up"
             }
@@ -16055,10 +16111,10 @@
           "body": "OpenRouter measures one slice (developer API routing, cost-sensitive). On the slices that track Google’s actual business, Gemini is strong — the share drop here is a routing story, not a collapse.",
           "bullets": [
             "OpenRouter developer tokens: Google share 3.1% → 3.6% (+0.5pp), 30.8T routed — down, but far from gone.",
-            "Top Gemini model on OpenRouter: Gemini 4 Neon 1118, ranked #13 by tokens.",
+            "Top Gemini model on OpenRouter: Gemini 4 Neon 1118, ranked #12 by tokens.",
             "Consumer app downloads (UBS): Gemini 25.9% — #2 behind ChatGPT null% and ahead of Claude null%."
           ],
-          "asOf": "2026-12-30T23:19:53.201Z"
+          "asOf": "2026-12-31T05:14:17.107Z"
         }
       ],
       "prevLabel": "Oct '26",
@@ -16090,8 +16146,8 @@
         },
         {
           "label": "Dec '26 (MTD)",
-          "value": 851338758990937,
-          "changePct": 0.15728287209283284,
+          "value": 851338759159978,
+          "changePct": 0.15728287232262184,
           "changeAbs": null,
           "direction": "up"
         }
@@ -20580,30 +20636,30 @@
       "highlights": [
         "Anthropic's unanimous sweep of business awards",
         "2027 declared the 'value reckoning year' for enterprise AI",
+        "RenMac skips the year-end best-calls list on principle",
         "30 price increases in three years — the starkest evidence of customer misalignment",
         "Shift from assistant to agent named the most fundamental change of 2026",
         "AI's true blind spot: generating unsolicited 'what if' questions",
         "Both hosts independently pick Anthropic as 2027's best-model leader",
         "Perry Mehrling's unexpected death in October 2025",
         "Lembke engineered her dying son's death to escape uncertainty — and missed it",
-        "Anthropic Surpasses OpenAI in Revenue; IPO Follows",
-        "Al Shaya bets on Shake Shack with only three locations"
+        "Anthropic Surpasses OpenAI in Revenue; IPO Follows"
       ],
-      "tone": "Tone across 51 episodes — 18 positive, 17 mixed, 5 cautious, 2 neutral",
-      "thisTone": "18 positive, 17 mixed, 5 cautious, 2 neutral",
+      "tone": "Tone across 51 episodes — 19 positive, 17 mixed, 5 cautious, 2 neutral",
+      "thisTone": "19 positive, 17 mixed, 5 cautious, 2 neutral",
       "newHighlights": [
         "Anthropic's unanimous sweep of business awards",
         "2027 declared the 'value reckoning year' for enterprise AI",
+        "RenMac skips the year-end best-calls list on principle",
         "30 price increases in three years — the starkest evidence of customer misalignment",
         "Shift from assistant to agent named the most fundamental change of 2026",
         "AI's true blind spot: generating unsolicited 'what if' questions",
         "Both hosts independently pick Anthropic as 2027's best-model leader",
         "Perry Mehrling's unexpected death in October 2025",
         "Lembke engineered her dying son's death to escape uncertainty — and missed it",
-        "Anthropic Surpasses OpenAI in Revenue; IPO Follows",
-        "Al Shaya bets on Shake Shack with only three locations"
+        "Anthropic Surpasses OpenAI in Revenue; IPO Follows"
       ],
-      "summary": "Q4 '26 (QTD): 51 investor-podcast episodes across 12 shows. The recurring threads — Anthropic's unanimous sweep of business awards; 2027 declared the 'value reckoning year' for enterprise AI; 30 price increases in three years — the starkest evidence of customer misalignment; Shift from assistant to agent named the most fundamental change of 2026. Sentiment ran 18 positive, 17 mixed, 5 cautious, 2 neutral. Last quarter (Q3 '26) ran 2 episodes. New to the conversation this quarter: Anthropic's unanimous sweep of business awards; 2027 declared the 'value reckoning year' for enterprise AI; 30 price increases in three years — the starkest evidence of customer misalignment.",
+      "summary": "Q4 '26 (QTD): 51 investor-podcast episodes across 12 shows. The recurring threads — Anthropic's unanimous sweep of business awards; 2027 declared the 'value reckoning year' for enterprise AI; RenMac skips the year-end best-calls list on principle; 30 price increases in three years — the starkest evidence of customer misalignment. Sentiment ran 19 positive, 17 mixed, 5 cautious, 2 neutral. Last quarter (Q3 '26) ran 2 episodes. New to the conversation this quarter: Anthropic's unanimous sweep of business awards; 2027 declared the 'value reckoning year' for enterprise AI; RenMac skips the year-end best-calls list on principle.",
       "sourceName": "Investor podcasts",
       "sourceUrl": "https://podcast-afg.pages.dev/",
       "dashboardUrl": "https://podcast-afg.pages.dev/",
