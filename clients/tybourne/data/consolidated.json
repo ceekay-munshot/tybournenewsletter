@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:18:50.299Z",
+  "generatedAt": "2027-01-02T05:01:20.833Z",
   "client": {
     "id": "tybourne",
     "name": "Tybourne Global Holdings",
@@ -2943,83 +2943,14 @@
       "changePct": 0.01287553648068661,
       "changeAbs": 0.029999999999999805,
       "direction": "up",
-      "asOf": "2027-01-01T00:00:00.000Z",
+      "asOf": "2027-01-02T00:00:00.000Z",
       "isStale": false,
-      "breakdown": [
-        {
-          "label": "Google",
-          "thisValue": 0.659,
-          "lastValue": 0.6649848637739657,
-          "changePct": -0.009,
-          "direction": "down",
-          "bigMove": false,
-          "prevChangePct": -0.002,
-          "prevDirection": "down",
-          "prevValue": 0.6663174987715087,
-          "series": [
-            {
-              "label": "Q3 '26",
-              "value": null,
-              "changePct": 0.01,
-              "changeAbs": null,
-              "direction": "up"
-            },
-            {
-              "label": "Q4 '26",
-              "value": null,
-              "changePct": -0.002,
-              "changeAbs": null,
-              "direction": "down"
-            },
-            {
-              "label": "Q1 '27 (QTD)",
-              "value": 0.659,
-              "changePct": -0.009,
-              "changeAbs": null,
-              "direction": "down"
-            }
-          ]
-        },
-        {
-          "label": "Anthropic",
-          "thisValue": 5.089,
-          "lastValue": 5.089,
-          "changePct": 0,
-          "direction": "flat",
-          "bigMove": false,
-          "prevChangePct": 0,
-          "prevDirection": "flat",
-          "prevValue": 5.089,
-          "series": [
-            {
-              "label": "Q3 '26",
-              "value": null,
-              "changePct": 0,
-              "changeAbs": null,
-              "direction": "flat"
-            },
-            {
-              "label": "Q4 '26",
-              "value": null,
-              "changePct": 0,
-              "changeAbs": null,
-              "direction": "flat"
-            },
-            {
-              "label": "Q1 '27 (QTD)",
-              "value": 5.089,
-              "changePct": 0,
-              "changeAbs": null,
-              "direction": "flat"
-            }
-          ]
-        }
-      ],
-      "summary": "Quarter-on-quarter input price up 1.3% (output +3.7%); biggest move: Google -0.9%. List prices are otherwise flat month-to-month.",
+      "breakdown": [],
+      "summary": "Quarter-on-quarter input price up 1.3% (output +3.7%). List prices are otherwise flat month-to-month.",
       "sourceName": "pricepertoken.com / getdeploying.com",
       "sourceUrl": "https://ai-compute-pricing.pages.dev/",
       "dashboardUrl": "https://ai-compute-pricing.pages.dev/",
-      "notes": "Equal-weighted basket of comparable frontier models ($/1M tokens), input price. List prices reset quarterly — month-to-month they are flat. The per-provider breakdown shows the quarterly movers; output-price change is noted in the summary. NOTE: the pricing source reported a degraded fetch this run, so some providers may be missing from the breakdown — it refreshes automatically.",
+      "notes": "Equal-weighted basket of comparable frontier models ($/1M tokens), input price. List prices reset quarterly — month-to-month they are flat. The per-provider breakdown shows the quarterly movers; output-price change is noted in the summary.",
       "status": "ok",
       "views": [
         {
@@ -3062,77 +2993,8 @@
           "changeAbs": 0.029999999999999805,
           "direction": "up",
           "bigMove": false,
-          "breakdown": [
-            {
-              "label": "Google",
-              "thisValue": 0.659,
-              "lastValue": 0.6649848637739657,
-              "changePct": -0.009,
-              "direction": "down",
-              "bigMove": false,
-              "prevChangePct": -0.002,
-              "prevDirection": "down",
-              "prevValue": 0.6663174987715087,
-              "series": [
-                {
-                  "label": "Q3 '26",
-                  "value": null,
-                  "changePct": 0.01,
-                  "changeAbs": null,
-                  "direction": "up"
-                },
-                {
-                  "label": "Q4 '26",
-                  "value": null,
-                  "changePct": -0.002,
-                  "changeAbs": null,
-                  "direction": "down"
-                },
-                {
-                  "label": "Q1 '27 (QTD)",
-                  "value": 0.659,
-                  "changePct": -0.009,
-                  "changeAbs": null,
-                  "direction": "down"
-                }
-              ]
-            },
-            {
-              "label": "Anthropic",
-              "thisValue": 5.089,
-              "lastValue": 5.089,
-              "changePct": 0,
-              "direction": "flat",
-              "bigMove": false,
-              "prevChangePct": 0,
-              "prevDirection": "flat",
-              "prevValue": 5.089,
-              "series": [
-                {
-                  "label": "Q3 '26",
-                  "value": null,
-                  "changePct": 0,
-                  "changeAbs": null,
-                  "direction": "flat"
-                },
-                {
-                  "label": "Q4 '26",
-                  "value": null,
-                  "changePct": 0,
-                  "changeAbs": null,
-                  "direction": "flat"
-                },
-                {
-                  "label": "Q1 '27 (QTD)",
-                  "value": 5.089,
-                  "changePct": 0,
-                  "changeAbs": null,
-                  "direction": "flat"
-                }
-              ]
-            }
-          ],
-          "summary": "Quarter-on-quarter input price up 1.3% (output +3.7%); biggest move: Google -0.9%. List prices are otherwise flat month-to-month.",
+          "breakdown": [],
+          "summary": "Quarter-on-quarter input price up 1.3% (output +3.7%). List prices are otherwise flat month-to-month.",
           "prevLabel": "Q3 '26",
           "prevValue": 2.45,
           "prevChangePct": -0.04897959183673473,
@@ -14894,7 +14756,7 @@
       "changePct": 0.15728287232262184,
       "changeAbs": 115702918070086,
       "direction": "up",
-      "asOf": "2027-01-01T23:18:32.622Z",
+      "asOf": "2027-01-02T05:01:02.198Z",
       "isStale": false,
       "breakdown": [
         {
@@ -16620,10 +16482,10 @@
           "body": "OpenRouter measures one slice (developer API routing, cost-sensitive). On the slices that track Google’s actual business, Gemini is strong — the share drop here is a routing story, not a collapse.",
           "bullets": [
             "OpenRouter developer tokens: Google share 3.1% → 3.6% (+0.5pp), 30.8T routed — down, but far from gone.",
-            "Top Gemini model on OpenRouter: Gemini 4 Neon 1118, ranked #14 by tokens.",
+            "Top Gemini model on OpenRouter: Gemini 4 Neon 1118, ranked #15 by tokens.",
             "Consumer app downloads (UBS): Gemini 25.9% — #2 behind ChatGPT null% and ahead of Claude null%."
           ],
-          "asOf": "2027-01-01T23:18:32.681Z"
+          "asOf": "2027-01-02T05:01:02.306Z"
         }
       ],
       "prevLabel": "Oct '26",
@@ -16671,17 +16533,17 @@
       "metricLabel": "TI catalog pricing",
       "unit": "price index",
       "comparison": "QoQ",
-      "thisPeriodLabel": "Q3-26",
-      "lastPeriodLabel": "Q2-26",
+      "thisPeriodLabel": "Q4-26",
+      "lastPeriodLabel": "Q3-26",
       "thisValue": null,
       "lastValue": null,
-      "changePct": 0.013236503512133483,
+      "changePct": null,
       "changeAbs": null,
-      "direction": "up",
+      "direction": "flat",
       "asOf": "2026-10-04T00:00:00Z",
       "isStale": false,
       "breakdown": [],
-      "summary": "TI catalog pricing was up 1.32% quarter-on-quarter on the stock-weighted index (Q2-26 → Q3-26). UBS Compare shows each category’s move per period; switch to Price for the index levels.",
+      "summary": "TI catalog pricing was — quarter-on-quarter on the stock-weighted index (Q3-26 → Q4-26). UBS Compare shows each category’s move per period; switch to Price for the index levels.",
       "sourceName": "TI catalog via Mouser (like-for-like, stock-weighted)",
       "sourceUrl": "https://texas-instruments-dashboard-final.pages.dev/",
       "dashboardUrl": "https://texas-instruments-dashboard-final.pages.dev/",
@@ -16691,16 +16553,16 @@
         {
           "comparison": "QoQ",
           "label": "Quarter",
-          "available": true,
-          "thisPeriodLabel": "Q3-26",
-          "lastPeriodLabel": "Q2-26",
+          "available": false,
+          "thisPeriodLabel": "Q4-26",
+          "lastPeriodLabel": "Q3-26",
           "thisValue": null,
           "lastValue": null,
-          "changePct": 0.013236503512133483,
+          "changePct": null,
           "changeAbs": null,
-          "direction": "up",
+          "direction": "flat",
           "breakdown": [],
-          "summary": "TI catalog pricing was up 1.32% quarter-on-quarter on the stock-weighted index (Q2-26 → Q3-26). UBS Compare shows each category’s move per period; switch to Price for the index levels."
+          "summary": "TI catalog pricing was — quarter-on-quarter on the stock-weighted index (Q3-26 → Q4-26). UBS Compare shows each category’s move per period; switch to Price for the index levels."
         }
       ],
       "changeNoun": "Price change",
@@ -16711,10 +16573,10 @@
             {
               "headers": [
                 "Category / subcategory",
-                "Q1-26",
                 "Q2-26",
                 "Q3-26",
-                "Q4-26 QTD"
+                "Q4-26",
+                "Q1-27 QTD"
               ],
               "align": [
                 "left",
@@ -16730,11 +16592,6 @@
                     "bold": true
                   },
                   {
-                    "text": "+0.26%",
-                    "tone": "up",
-                    "bold": true
-                  },
-                  {
                     "text": "+7.51%",
                     "tone": "up",
                     "bold": true
@@ -16745,19 +16602,17 @@
                     "bold": true
                   },
                   {
-                    "text": "+7.48%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": true
+                  },
+                  {
+                    "text": "",
                     "bold": true
                   }
                 ],
                 [
                   {
                     "text": "  LDO Regulators"
-                  },
-                  {
-                    "text": "+0.34%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "+9.24%",
@@ -16770,19 +16625,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+7.83%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  AC/DC Switching"
-                  },
-                  {
-                    "text": "+0.24%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "+5.17%",
@@ -16795,19 +16648,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+7.18%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  DC/DC Switching"
-                  },
-                  {
-                    "text": "+0.24%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "+7.76%",
@@ -16820,19 +16671,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+7.18%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  Supervisor & Reset"
-                  },
-                  {
-                    "text": "+0.24%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "+5.09%",
@@ -16845,19 +16694,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+7.60%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  Battery Mgmt"
-                  },
-                  {
-                    "text": "+0.24%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "+10.29%",
@@ -16870,19 +16717,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+7.60%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "Amplifiers",
-                    "bold": true
-                  },
-                  {
-                    "text": "-3.33%",
-                    "tone": "down",
                     "bold": true
                   },
                   {
@@ -16896,19 +16741,17 @@
                     "bold": true
                   },
                   {
-                    "text": "+5.92%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": true
+                  },
+                  {
+                    "text": "",
                     "bold": true
                   }
                 ],
                 [
                   {
                     "text": "  Op-Amps"
-                  },
-                  {
-                    "text": "-6.55%",
-                    "tone": "down",
-                    "bold": false
                   },
                   {
                     "text": "+0.35%",
@@ -16921,18 +16764,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+7.30%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  Instrumentation"
-                  },
-                  {
-                    "text": "",
-                    "bold": false
                   },
                   {
                     "text": "",
@@ -16946,16 +16788,15 @@
                   {
                     "text": "",
                     "bold": false
+                  },
+                  {
+                    "text": "",
+                    "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  Audio Amps"
-                  },
-                  {
-                    "text": "-0.11%",
-                    "tone": "down",
-                    "bold": false
                   },
                   {
                     "text": "",
@@ -16967,8 +16808,11 @@
                     "bold": false
                   },
                   {
-                    "text": "+6.85%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -16981,28 +16825,22 @@
                     "bold": false
                   },
                   {
-                    "text": "",
-                    "bold": false
-                  },
-                  {
                     "text": "+2.60%",
                     "tone": "up",
                     "bold": false
                   },
                   {
-                    "text": "+3.59%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "Data Converters",
-                    "bold": true
-                  },
-                  {
-                    "text": "+0.35%",
-                    "tone": "up",
                     "bold": true
                   },
                   {
@@ -17016,19 +16854,17 @@
                     "bold": true
                   },
                   {
-                    "text": "+10.48%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": true
+                  },
+                  {
+                    "text": "",
                     "bold": true
                   }
                 ],
                 [
                   {
                     "text": "  ADC"
-                  },
-                  {
-                    "text": "+0.48%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "+1.96%",
@@ -17041,19 +16877,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+11.82%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  DAC"
-                  },
-                  {
-                    "text": "+0.21%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "",
@@ -17065,18 +16899,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+9.14%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "Interface ICs",
-                    "bold": true
-                  },
-                  {
-                    "text": "",
                     "bold": true
                   },
                   {
@@ -17091,6 +16924,10 @@
                   {
                     "text": "",
                     "bold": true
+                  },
+                  {
+                    "text": "",
+                    "bold": true
                   }
                 ],
                 [
@@ -17102,12 +16939,12 @@
                     "bold": false
                   },
                   {
-                    "text": "",
+                    "text": "+6.79%",
+                    "tone": "up",
                     "bold": false
                   },
                   {
-                    "text": "+6.79%",
-                    "tone": "up",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -17124,12 +16961,12 @@
                     "bold": false
                   },
                   {
-                    "text": "",
+                    "text": "+0.96%",
+                    "tone": "up",
                     "bold": false
                   },
                   {
-                    "text": "+0.96%",
-                    "tone": "up",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -17146,12 +16983,12 @@
                     "bold": false
                   },
                   {
-                    "text": "",
+                    "text": "+0.37%",
+                    "tone": "up",
                     "bold": false
                   },
                   {
-                    "text": "+0.37%",
-                    "tone": "up",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -17162,10 +16999,6 @@
                 [
                   {
                     "text": "Isolation",
-                    "bold": true
-                  },
-                  {
-                    "text": "",
                     "bold": true
                   },
                   {
@@ -17180,15 +17013,15 @@
                   {
                     "text": "",
                     "bold": true
+                  },
+                  {
+                    "text": "",
+                    "bold": true
                   }
                 ],
                 [
                   {
                     "text": "  Digital Isolators"
-                  },
-                  {
-                    "text": "",
-                    "bold": false
                   },
                   {
                     "text": "",
@@ -17202,15 +17035,15 @@
                   {
                     "text": "",
                     "bold": false
+                  },
+                  {
+                    "text": "",
+                    "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  Reinforced Isolators"
-                  },
-                  {
-                    "text": "",
-                    "bold": false
                   },
                   {
                     "text": "",
@@ -17224,16 +17057,15 @@
                   {
                     "text": "",
                     "bold": false
+                  },
+                  {
+                    "text": "",
+                    "bold": false
                   }
                 ],
                 [
                   {
                     "text": "Microcontrollers",
-                    "bold": true
-                  },
-                  {
-                    "text": "+3.85%",
-                    "tone": "up",
                     "bold": true
                   },
                   {
@@ -17247,19 +17079,17 @@
                     "bold": true
                   },
                   {
-                    "text": "+13.13%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": true
+                  },
+                  {
+                    "text": "",
                     "bold": true
                   }
                 ],
                 [
                   {
                     "text": "  MSP430"
-                  },
-                  {
-                    "text": "+0.53%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "+5.14%",
@@ -17272,19 +17102,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+9.96%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  C2000 Real-Time"
-                  },
-                  {
-                    "text": "+4.68%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "+9.35%",
@@ -17297,19 +17125,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+15.50%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  MSPM0"
-                  },
-                  {
-                    "text": "+4.68%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "",
@@ -17321,19 +17147,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+15.50%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  SimpleLink"
-                  },
-                  {
-                    "text": "+4.68%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "+6.84%",
@@ -17346,19 +17170,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+15.50%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  Sitara MPU"
-                  },
-                  {
-                    "text": "+4.68%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "+10.29%",
@@ -17371,8 +17193,11 @@
                     "bold": false
                   },
                   {
-                    "text": "+9.19%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -17386,12 +17211,12 @@
                     "bold": true
                   },
                   {
-                    "text": "",
+                    "text": "+0.00%",
+                    "tone": "flat",
                     "bold": true
                   },
                   {
-                    "text": "+0.00%",
-                    "tone": "flat",
+                    "text": "",
                     "bold": true
                   },
                   {
@@ -17408,12 +17233,12 @@
                     "bold": false
                   },
                   {
-                    "text": "",
+                    "text": "+0.00%",
+                    "tone": "flat",
                     "bold": false
                   },
                   {
-                    "text": "+0.00%",
-                    "tone": "flat",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -17430,12 +17255,12 @@
                     "bold": false
                   },
                   {
-                    "text": "",
+                    "text": "+0.00%",
+                    "tone": "flat",
                     "bold": false
                   },
                   {
-                    "text": "+0.00%",
-                    "tone": "flat",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -17467,11 +17292,6 @@
                 [
                   {
                     "text": "Data Center Power",
-                    "bold": true
-                  },
-                  {
-                    "text": "+0.24%",
-                    "tone": "up",
                     "bold": true
                   },
                   {
@@ -17485,19 +17305,17 @@
                     "bold": true
                   },
                   {
-                    "text": "+7.60%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": true
+                  },
+                  {
+                    "text": "",
                     "bold": true
                   }
                 ],
                 [
                   {
                     "text": "  48V Bus Converters"
-                  },
-                  {
-                    "text": "+0.24%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "",
@@ -17509,19 +17327,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+7.60%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  Smart Power Stages"
-                  },
-                  {
-                    "text": "+0.24%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "",
@@ -17533,19 +17349,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+7.60%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  eFuses"
-                  },
-                  {
-                    "text": "+0.24%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "",
@@ -17557,19 +17371,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+7.60%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  Hot-Swap Controllers"
-                  },
-                  {
-                    "text": "+0.24%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "",
@@ -17581,19 +17393,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+7.60%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  TPS536xx (AI Power)"
-                  },
-                  {
-                    "text": "+0.24%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "+10.28%",
@@ -17606,22 +17416,25 @@
                     "bold": false
                   },
                   {
-                    "text": "+7.60%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ]
               ],
               "title": "UBS Compare — quarter-on-quarter price move",
-              "subtitle": "Each cell is that quarter’s % price move, by category and subcategory."
+              "subtitle": "Each cell is that quarter’s % price move, by category and subcategory. Q4-26 and Q1-27 QTD are blank: the source has had no new TI price capture since 4 Oct 2026, so there is no move to show yet."
             },
             {
               "headers": [
                 "Category / subcategory",
-                "Sep-26",
                 "Oct-26",
                 "Nov-26",
-                "Dec-26 MTD"
+                "Dec-26",
+                "Jan-27 MTD"
               ],
               "align": [
                 "left",
@@ -17634,11 +17447,6 @@
                 [
                   {
                     "text": "Power Management",
-                    "bold": true
-                  },
-                  {
-                    "text": "+0.08%",
-                    "tone": "up",
                     "bold": true
                   },
                   {
@@ -17652,19 +17460,17 @@
                     "bold": true
                   },
                   {
-                    "text": "+0.63%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": true
+                  },
+                  {
+                    "text": "",
                     "bold": true
                   }
                 ],
                 [
                   {
                     "text": "  LDO Regulators"
-                  },
-                  {
-                    "text": "+0.07%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "+2.93%",
@@ -17677,8 +17483,11 @@
                     "bold": false
                   },
                   {
-                    "text": "+0.60%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -17687,11 +17496,6 @@
                     "text": "  AC/DC Switching"
                   },
                   {
-                    "text": "+0.10%",
-                    "tone": "up",
-                    "bold": false
-                  },
-                  {
                     "text": "+2.61%",
                     "tone": "up",
                     "bold": false
@@ -17702,8 +17506,11 @@
                     "bold": false
                   },
                   {
-                    "text": "+0.58%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -17712,11 +17519,6 @@
                     "text": "  DC/DC Switching"
                   },
                   {
-                    "text": "+0.13%",
-                    "tone": "up",
-                    "bold": false
-                  },
-                  {
                     "text": "+2.61%",
                     "tone": "up",
                     "bold": false
@@ -17727,8 +17529,11 @@
                     "bold": false
                   },
                   {
-                    "text": "+0.58%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -17737,11 +17542,6 @@
                     "text": "  Supervisor & Reset"
                   },
                   {
-                    "text": "+0.03%",
-                    "tone": "up",
-                    "bold": false
-                  },
-                  {
                     "text": "+2.48%",
                     "tone": "up",
                     "bold": false
@@ -17752,8 +17552,11 @@
                     "bold": false
                   },
                   {
-                    "text": "+0.69%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -17762,11 +17565,6 @@
                     "text": "  Battery Mgmt"
                   },
                   {
-                    "text": "+0.08%",
-                    "tone": "up",
-                    "bold": false
-                  },
-                  {
                     "text": "+2.48%",
                     "tone": "up",
                     "bold": false
@@ -17777,19 +17575,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+0.69%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "Amplifiers",
-                    "bold": true
-                  },
-                  {
-                    "text": "+0.30%",
-                    "tone": "up",
                     "bold": true
                   },
                   {
@@ -17803,19 +17599,17 @@
                     "bold": true
                   },
                   {
-                    "text": "+0.46%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": true
+                  },
+                  {
+                    "text": "",
                     "bold": true
                   }
                 ],
                 [
                   {
                     "text": "  Op-Amps"
-                  },
-                  {
-                    "text": "+0.27%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "+2.51%",
@@ -17828,8 +17622,11 @@
                     "bold": false
                   },
                   {
-                    "text": "+0.62%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -17838,8 +17635,7 @@
                     "text": "  Instrumentation"
                   },
                   {
-                    "text": "+0.00%",
-                    "tone": "flat",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -17860,11 +17656,6 @@
                     "text": "  Audio Amps"
                   },
                   {
-                    "text": "+0.94%",
-                    "tone": "up",
-                    "bold": false
-                  },
-                  {
                     "text": "+2.29%",
                     "tone": "up",
                     "bold": false
@@ -17875,19 +17666,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+0.29%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  Comparators"
-                  },
-                  {
-                    "text": "-0.00%",
-                    "tone": "down",
-                    "bold": false
                   },
                   {
                     "text": "+1.68%",
@@ -17900,19 +17689,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+0.46%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "Data Converters",
-                    "bold": true
-                  },
-                  {
-                    "text": "+0.02%",
-                    "tone": "up",
                     "bold": true
                   },
                   {
@@ -17926,19 +17713,17 @@
                     "bold": true
                   },
                   {
-                    "text": "+0.92%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": true
+                  },
+                  {
+                    "text": "",
                     "bold": true
                   }
                 ],
                 [
                   {
                     "text": "  ADC"
-                  },
-                  {
-                    "text": "+0.03%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "+2.52%",
@@ -17951,19 +17736,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+1.00%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  DAC"
-                  },
-                  {
-                    "text": "+0.01%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "+3.27%",
@@ -17976,8 +17759,11 @@
                     "bold": false
                   },
                   {
-                    "text": "+0.84%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -17987,8 +17773,7 @@
                     "bold": true
                   },
                   {
-                    "text": "+1.14%",
-                    "tone": "up",
+                    "text": "",
                     "bold": true
                   },
                   {
@@ -18009,8 +17794,7 @@
                     "text": "  CAN Transceivers"
                   },
                   {
-                    "text": "+3.42%",
-                    "tone": "up",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -18031,8 +17815,7 @@
                     "text": "  LIN Transceivers"
                   },
                   {
-                    "text": "+0.00%",
-                    "tone": "flat",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -18053,8 +17836,7 @@
                     "text": "  Ethernet PHYs"
                   },
                   {
-                    "text": "+0.00%",
-                    "tone": "flat",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -18076,8 +17858,7 @@
                     "bold": true
                   },
                   {
-                    "text": "-0.41%",
-                    "tone": "down",
+                    "text": "",
                     "bold": true
                   },
                   {
@@ -18098,8 +17879,7 @@
                     "text": "  Digital Isolators"
                   },
                   {
-                    "text": "-0.71%",
-                    "tone": "down",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -18120,8 +17900,7 @@
                     "text": "  Reinforced Isolators"
                   },
                   {
-                    "text": "-0.12%",
-                    "tone": "down",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -18140,11 +17919,6 @@
                 [
                   {
                     "text": "Microcontrollers",
-                    "bold": true
-                  },
-                  {
-                    "text": "+0.01%",
-                    "tone": "up",
                     "bold": true
                   },
                   {
@@ -18158,19 +17932,17 @@
                     "bold": true
                   },
                   {
-                    "text": "+0.50%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": true
+                  },
+                  {
+                    "text": "",
                     "bold": true
                   }
                 ],
                 [
                   {
                     "text": "  MSP430"
-                  },
-                  {
-                    "text": "+0.04%",
-                    "tone": "up",
-                    "bold": false
                   },
                   {
                     "text": "+7.59%",
@@ -18183,8 +17955,11 @@
                     "bold": false
                   },
                   {
-                    "text": "+0.17%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -18193,11 +17968,6 @@
                     "text": "  C2000 Real-Time"
                   },
                   {
-                    "text": "-0.00%",
-                    "tone": "down",
-                    "bold": false
-                  },
-                  {
                     "text": "+8.20%",
                     "tone": "up",
                     "bold": false
@@ -18208,8 +17978,11 @@
                     "bold": false
                   },
                   {
-                    "text": "+0.73%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -18218,11 +17991,6 @@
                     "text": "  MSPM0"
                   },
                   {
-                    "text": "+0.00%",
-                    "tone": "flat",
-                    "bold": false
-                  },
-                  {
                     "text": "+8.20%",
                     "tone": "up",
                     "bold": false
@@ -18233,8 +18001,11 @@
                     "bold": false
                   },
                   {
-                    "text": "+0.73%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -18243,11 +18014,6 @@
                     "text": "  SimpleLink"
                   },
                   {
-                    "text": "+0.00%",
-                    "tone": "flat",
-                    "bold": false
-                  },
-                  {
                     "text": "+8.20%",
                     "tone": "up",
                     "bold": false
@@ -18258,19 +18024,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+0.73%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  Sitara MPU"
-                  },
-                  {
-                    "text": "-0.00%",
-                    "tone": "flat",
-                    "bold": false
                   },
                   {
                     "text": "+6.66%",
@@ -18283,8 +18047,11 @@
                     "bold": false
                   },
                   {
-                    "text": "+0.15%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -18294,8 +18061,7 @@
                     "bold": true
                   },
                   {
-                    "text": "+0.00%",
-                    "tone": "flat",
+                    "text": "",
                     "bold": true
                   },
                   {
@@ -18316,8 +18082,7 @@
                     "text": "  LMG342x (600V)"
                   },
                   {
-                    "text": "+0.00%",
-                    "tone": "flat",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -18338,8 +18103,7 @@
                     "text": "  LMG3650 (TOLL)"
                   },
                   {
-                    "text": "+0.00%",
-                    "tone": "flat",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -18382,11 +18146,6 @@
                     "bold": true
                   },
                   {
-                    "text": "-0.01%",
-                    "tone": "down",
-                    "bold": true
-                  },
-                  {
                     "text": "+2.48%",
                     "tone": "up",
                     "bold": true
@@ -18397,8 +18156,11 @@
                     "bold": true
                   },
                   {
-                    "text": "+0.69%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": true
+                  },
+                  {
+                    "text": "",
                     "bold": true
                   }
                 ],
@@ -18407,11 +18169,6 @@
                     "text": "  48V Bus Converters"
                   },
                   {
-                    "text": "+0.00%",
-                    "tone": "flat",
-                    "bold": false
-                  },
-                  {
                     "text": "+2.48%",
                     "tone": "up",
                     "bold": false
@@ -18422,8 +18179,11 @@
                     "bold": false
                   },
                   {
-                    "text": "+0.69%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -18432,11 +18192,6 @@
                     "text": "  Smart Power Stages"
                   },
                   {
-                    "text": "+0.00%",
-                    "tone": "flat",
-                    "bold": false
-                  },
-                  {
                     "text": "+2.48%",
                     "tone": "up",
                     "bold": false
@@ -18447,8 +18202,11 @@
                     "bold": false
                   },
                   {
-                    "text": "+0.69%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -18457,11 +18215,6 @@
                     "text": "  eFuses"
                   },
                   {
-                    "text": "-0.05%",
-                    "tone": "down",
-                    "bold": false
-                  },
-                  {
                     "text": "+2.48%",
                     "tone": "up",
                     "bold": false
@@ -18472,8 +18225,11 @@
                     "bold": false
                   },
                   {
-                    "text": "+0.69%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -18482,11 +18238,6 @@
                     "text": "  Hot-Swap Controllers"
                   },
                   {
-                    "text": "+0.00%",
-                    "tone": "flat",
-                    "bold": false
-                  },
-                  {
                     "text": "+2.48%",
                     "tone": "up",
                     "bold": false
@@ -18497,8 +18248,11 @@
                     "bold": false
                   },
                   {
-                    "text": "+0.69%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -18507,11 +18261,6 @@
                     "text": "  TPS536xx (AI Power)"
                   },
                   {
-                    "text": "+0.00%",
-                    "tone": "flat",
-                    "bold": false
-                  },
-                  {
                     "text": "+2.48%",
                     "tone": "up",
                     "bold": false
@@ -18522,14 +18271,17 @@
                     "bold": false
                   },
                   {
-                    "text": "+0.69%",
-                    "tone": "up",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ]
               ],
               "title": "UBS Compare — month-on-month price move",
-              "subtitle": "Each cell is that month’s % price move, by category and subcategory."
+              "subtitle": "Each cell is that month’s % price move, by category and subcategory. Dec-26 and Jan-27 MTD are blank: the source has had no new TI price capture since 4 Oct 2026, so there is no move to show yet."
             }
           ]
         },
@@ -18539,10 +18291,10 @@
             {
               "headers": [
                 "Category / subcategory",
-                "Q1-26",
                 "Q2-26",
                 "Q3-26",
-                "Q4-26 QTD"
+                "Q4-26",
+                "Q1-27 QTD"
               ],
               "align": [
                 "left",
@@ -18558,19 +18310,19 @@
                     "bold": true
                   },
                   {
-                    "text": "100.3",
+                    "text": "107.5",
                     "bold": true
                   },
                   {
-                    "text": "107.8",
+                    "text": "108.6",
                     "bold": true
                   },
                   {
-                    "text": "108.9",
+                    "text": "",
                     "bold": true
                   },
                   {
-                    "text": "117.1",
+                    "text": "",
                     "bold": true
                   }
                 ],
@@ -18579,19 +18331,19 @@
                     "text": "  LDO Regulators"
                   },
                   {
-                    "text": "100.3",
+                    "text": "109.2",
                     "bold": false
                   },
                   {
-                    "text": "109.6",
+                    "text": "110.5",
                     "bold": false
                   },
                   {
-                    "text": "110.8",
+                    "text": "",
                     "bold": false
                   },
                   {
-                    "text": "119.5",
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -18600,19 +18352,19 @@
                     "text": "  AC/DC Switching"
                   },
                   {
-                    "text": "100.2",
+                    "text": "105.2",
                     "bold": false
                   },
                   {
-                    "text": "105.4",
+                    "text": "107.8",
                     "bold": false
                   },
                   {
-                    "text": "108.0",
+                    "text": "",
                     "bold": false
                   },
                   {
-                    "text": "115.8",
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -18621,19 +18373,19 @@
                     "text": "  DC/DC Switching"
                   },
                   {
-                    "text": "100.2",
+                    "text": "107.8",
                     "bold": false
                   },
                   {
-                    "text": "108.0",
+                    "text": "108.4",
                     "bold": false
                   },
                   {
-                    "text": "108.6",
+                    "text": "",
                     "bold": false
                   },
                   {
-                    "text": "116.4",
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -18642,19 +18394,19 @@
                     "text": "  Supervisor & Reset"
                   },
                   {
-                    "text": "100.2",
+                    "text": "105.1",
                     "bold": false
                   },
                   {
-                    "text": "105.3",
+                    "text": "106.0",
                     "bold": false
                   },
                   {
-                    "text": "106.3",
+                    "text": "",
                     "bold": false
                   },
                   {
-                    "text": "114.4",
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -18663,19 +18415,19 @@
                     "text": "  Battery Mgmt"
                   },
                   {
-                    "text": "100.2",
+                    "text": "110.3",
                     "bold": false
                   },
                   {
-                    "text": "110.6",
+                    "text": "110.5",
                     "bold": false
                   },
                   {
-                    "text": "110.7",
+                    "text": "",
                     "bold": false
                   },
                   {
-                    "text": "119.1",
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -18685,19 +18437,19 @@
                     "bold": true
                   },
                   {
-                    "text": "96.7",
+                    "text": "100.3",
                     "bold": true
                   },
                   {
-                    "text": "97.0",
+                    "text": "102.2",
                     "bold": true
                   },
                   {
-                    "text": "98.8",
+                    "text": "",
                     "bold": true
                   },
                   {
-                    "text": "104.6",
+                    "text": "",
                     "bold": true
                   }
                 ],
@@ -18706,19 +18458,19 @@
                     "text": "  Op-Amps"
                   },
                   {
-                    "text": "93.4",
+                    "text": "100.3",
                     "bold": false
                   },
                   {
-                    "text": "93.8",
+                    "text": "102.5",
                     "bold": false
                   },
                   {
-                    "text": "95.8",
+                    "text": "",
                     "bold": false
                   },
                   {
-                    "text": "102.8",
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -18748,7 +18500,7 @@
                     "text": "  Audio Amps"
                   },
                   {
-                    "text": "99.9",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -18791,19 +18543,19 @@
                     "bold": true
                   },
                   {
-                    "text": "100.3",
+                    "text": "102.0",
                     "bold": true
                   },
                   {
-                    "text": "102.3",
+                    "text": "102.4",
                     "bold": true
                   },
                   {
-                    "text": "102.7",
+                    "text": "",
                     "bold": true
                   },
                   {
-                    "text": "113.5",
+                    "text": "",
                     "bold": true
                   }
                 ],
@@ -18812,19 +18564,19 @@
                     "text": "  ADC"
                   },
                   {
-                    "text": "100.5",
+                    "text": "102.0",
                     "bold": false
                   },
                   {
-                    "text": "102.4",
+                    "text": "102.6",
                     "bold": false
                   },
                   {
-                    "text": "103.1",
+                    "text": "",
                     "bold": false
                   },
                   {
-                    "text": "115.3",
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -18833,7 +18585,7 @@
                     "text": "  DAC"
                   },
                   {
-                    "text": "100.2",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -19004,19 +18756,19 @@
                     "bold": true
                   },
                   {
-                    "text": "103.8",
+                    "text": "107.9",
                     "bold": true
                   },
                   {
-                    "text": "112.1",
+                    "text": "109.6",
                     "bold": true
                   },
                   {
-                    "text": "113.9",
+                    "text": "",
                     "bold": true
                   },
                   {
-                    "text": "128.8",
+                    "text": "",
                     "bold": true
                   }
                 ],
@@ -19025,19 +18777,19 @@
                     "text": "  MSP430"
                   },
                   {
-                    "text": "100.5",
+                    "text": "105.1",
                     "bold": false
                   },
                   {
-                    "text": "105.7",
+                    "text": "105.6",
                     "bold": false
                   },
                   {
-                    "text": "106.1",
+                    "text": "",
                     "bold": false
                   },
                   {
-                    "text": "116.7",
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -19046,19 +18798,19 @@
                     "text": "  C2000 Real-Time"
                   },
                   {
-                    "text": "104.7",
+                    "text": "109.4",
                     "bold": false
                   },
                   {
-                    "text": "114.5",
+                    "text": "110.0",
                     "bold": false
                   },
                   {
-                    "text": "115.1",
+                    "text": "",
                     "bold": false
                   },
                   {
-                    "text": "133.0",
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -19067,7 +18819,7 @@
                     "text": "  MSPM0"
                   },
                   {
-                    "text": "104.7",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -19088,19 +18840,19 @@
                     "text": "  SimpleLink"
                   },
                   {
-                    "text": "104.7",
+                    "text": "106.8",
                     "bold": false
                   },
                   {
-                    "text": "111.8",
+                    "text": "107.6",
                     "bold": false
                   },
                   {
-                    "text": "112.6",
+                    "text": "",
                     "bold": false
                   },
                   {
-                    "text": "130.1",
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -19109,19 +18861,19 @@
                     "text": "  Sitara MPU"
                   },
                   {
-                    "text": "104.7",
+                    "text": "110.3",
                     "bold": false
                   },
                   {
-                    "text": "115.4",
+                    "text": "113.0",
                     "bold": false
                   },
                   {
-                    "text": "118.3",
+                    "text": "",
                     "bold": false
                   },
                   {
-                    "text": "129.2",
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -19216,19 +18968,19 @@
                     "bold": true
                   },
                   {
-                    "text": "100.2",
+                    "text": "110.3",
                     "bold": true
                   },
                   {
-                    "text": "110.5",
+                    "text": "111.1",
                     "bold": true
                   },
                   {
-                    "text": "111.4",
+                    "text": "",
                     "bold": true
                   },
                   {
-                    "text": "119.8",
+                    "text": "",
                     "bold": true
                   }
                 ],
@@ -19237,7 +18989,7 @@
                     "text": "  48V Bus Converters"
                   },
                   {
-                    "text": "100.2",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -19258,7 +19010,7 @@
                     "text": "  Smart Power Stages"
                   },
                   {
-                    "text": "100.2",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -19279,7 +19031,7 @@
                     "text": "  eFuses"
                   },
                   {
-                    "text": "100.2",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -19300,7 +19052,7 @@
                     "text": "  Hot-Swap Controllers"
                   },
                   {
-                    "text": "100.2",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -19321,33 +19073,33 @@
                     "text": "  TPS536xx (AI Power)"
                   },
                   {
-                    "text": "100.2",
+                    "text": "110.3",
                     "bold": false
                   },
                   {
-                    "text": "110.5",
+                    "text": "110.4",
                     "bold": false
                   },
                   {
-                    "text": "110.6",
+                    "text": "",
                     "bold": false
                   },
                   {
-                    "text": "119.1",
+                    "text": "",
                     "bold": false
                   }
                 ]
               ],
               "title": "Price — quarterly index level (base 100)",
-              "subtitle": "Like-for-like price index, rebased to 100 at the end of Q4-25 and chained from each quarter’s % move."
+              "subtitle": "Like-for-like price index, rebased to 100 at the end of Q1-26 and chained from each quarter’s % move. Q4-26 and Q1-27 QTD are blank: the source has had no new TI price capture since 4 Oct 2026, so there is no move to show yet."
             },
             {
               "headers": [
                 "Category / subcategory",
-                "Sep-26",
                 "Oct-26",
                 "Nov-26",
-                "Dec-26 MTD"
+                "Dec-26",
+                "Jan-27 MTD"
               ],
               "align": [
                 "left",
@@ -19363,19 +19115,19 @@
                     "bold": true
                   },
                   {
-                    "text": "100.1",
+                    "text": "102.6",
                     "bold": true
                   },
                   {
-                    "text": "102.7",
+                    "text": "106.8",
                     "bold": true
                   },
                   {
-                    "text": "106.9",
+                    "text": "",
                     "bold": true
                   },
                   {
-                    "text": "107.6",
+                    "text": "",
                     "bold": true
                   }
                 ],
@@ -19384,19 +19136,19 @@
                     "text": "  LDO Regulators"
                   },
                   {
-                    "text": "100.1",
+                    "text": "102.9",
                     "bold": false
                   },
                   {
-                    "text": "103.0",
+                    "text": "107.2",
                     "bold": false
                   },
                   {
-                    "text": "107.3",
+                    "text": "",
                     "bold": false
                   },
                   {
-                    "text": "107.9",
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -19405,19 +19157,19 @@
                     "text": "  AC/DC Switching"
                   },
                   {
-                    "text": "100.1",
+                    "text": "102.6",
                     "bold": false
                   },
                   {
-                    "text": "102.7",
+                    "text": "106.6",
                     "bold": false
                   },
                   {
-                    "text": "106.7",
+                    "text": "",
                     "bold": false
                   },
                   {
-                    "text": "107.3",
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -19426,29 +19178,25 @@
                     "text": "  DC/DC Switching"
                   },
                   {
-                    "text": "100.1",
+                    "text": "102.6",
                     "bold": false
                   },
                   {
-                    "text": "102.7",
+                    "text": "106.6",
                     "bold": false
                   },
                   {
-                    "text": "106.7",
+                    "text": "",
                     "bold": false
                   },
                   {
-                    "text": "107.3",
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  Supervisor & Reset"
-                  },
-                  {
-                    "text": "100.0",
-                    "bold": false
                   },
                   {
                     "text": "102.5",
@@ -19459,7 +19207,11 @@
                     "bold": false
                   },
                   {
-                    "text": "107.6",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -19468,11 +19220,7 @@
                     "text": "  Battery Mgmt"
                   },
                   {
-                    "text": "100.1",
-                    "bold": false
-                  },
-                  {
-                    "text": "102.6",
+                    "text": "102.5",
                     "bold": false
                   },
                   {
@@ -19480,7 +19228,11 @@
                     "bold": false
                   },
                   {
-                    "text": "107.7",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -19490,19 +19242,19 @@
                     "bold": true
                   },
                   {
-                    "text": "100.3",
+                    "text": "102.2",
                     "bold": true
                   },
                   {
-                    "text": "102.5",
+                    "text": "105.4",
                     "bold": true
                   },
                   {
-                    "text": "105.7",
+                    "text": "",
                     "bold": true
                   },
                   {
-                    "text": "106.2",
+                    "text": "",
                     "bold": true
                   }
                 ],
@@ -19511,19 +19263,19 @@
                     "text": "  Op-Amps"
                   },
                   {
-                    "text": "100.3",
+                    "text": "102.5",
                     "bold": false
                   },
                   {
-                    "text": "102.8",
+                    "text": "106.6",
                     "bold": false
                   },
                   {
-                    "text": "106.9",
+                    "text": "",
                     "bold": false
                   },
                   {
-                    "text": "107.6",
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -19532,7 +19284,7 @@
                     "text": "  Instrumentation"
                   },
                   {
-                    "text": "100.0",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -19553,29 +19305,25 @@
                     "text": "  Audio Amps"
                   },
                   {
-                    "text": "100.9",
+                    "text": "102.3",
                     "bold": false
                   },
                   {
-                    "text": "103.2",
+                    "text": "106.5",
                     "bold": false
                   },
                   {
-                    "text": "107.5",
+                    "text": "",
                     "bold": false
                   },
                   {
-                    "text": "107.9",
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  Comparators"
-                  },
-                  {
-                    "text": "100.0",
-                    "bold": false
                   },
                   {
                     "text": "101.7",
@@ -19586,17 +19334,17 @@
                     "bold": false
                   },
                   {
-                    "text": "103.6",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "Data Converters",
-                    "bold": true
-                  },
-                  {
-                    "text": "100.0",
                     "bold": true
                   },
                   {
@@ -19608,7 +19356,11 @@
                     "bold": true
                   },
                   {
-                    "text": "110.5",
+                    "text": "",
+                    "bold": true
+                  },
+                  {
+                    "text": "",
                     "bold": true
                   }
                 ],
@@ -19617,11 +19369,7 @@
                     "text": "  ADC"
                   },
                   {
-                    "text": "100.0",
-                    "bold": false
-                  },
-                  {
-                    "text": "102.6",
+                    "text": "102.5",
                     "bold": false
                   },
                   {
@@ -19629,17 +19377,17 @@
                     "bold": false
                   },
                   {
-                    "text": "111.9",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  DAC"
-                  },
-                  {
-                    "text": "100.0",
-                    "bold": false
                   },
                   {
                     "text": "103.3",
@@ -19650,7 +19398,11 @@
                     "bold": false
                   },
                   {
-                    "text": "109.1",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -19660,7 +19412,7 @@
                     "bold": true
                   },
                   {
-                    "text": "101.1",
+                    "text": "",
                     "bold": true
                   },
                   {
@@ -19681,7 +19433,7 @@
                     "text": "  CAN Transceivers"
                   },
                   {
-                    "text": "103.4",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -19702,7 +19454,7 @@
                     "text": "  LIN Transceivers"
                   },
                   {
-                    "text": "100.0",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -19723,7 +19475,7 @@
                     "text": "  Ethernet PHYs"
                   },
                   {
-                    "text": "100.0",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -19745,7 +19497,7 @@
                     "bold": true
                   },
                   {
-                    "text": "99.6",
+                    "text": "",
                     "bold": true
                   },
                   {
@@ -19766,7 +19518,7 @@
                     "text": "  Digital Isolators"
                   },
                   {
-                    "text": "99.3",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -19787,7 +19539,7 @@
                     "text": "  Reinforced Isolators"
                   },
                   {
-                    "text": "99.9",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -19809,29 +19561,25 @@
                     "bold": true
                   },
                   {
-                    "text": "100.0",
-                    "bold": true
-                  },
-                  {
                     "text": "107.8",
                     "bold": true
                   },
                   {
-                    "text": "112.6",
+                    "text": "112.5",
                     "bold": true
                   },
                   {
-                    "text": "113.1",
+                    "text": "",
+                    "bold": true
+                  },
+                  {
+                    "text": "",
                     "bold": true
                   }
                 ],
                 [
                   {
                     "text": "  MSP430"
-                  },
-                  {
-                    "text": "100.0",
-                    "bold": false
                   },
                   {
                     "text": "107.6",
@@ -19842,7 +19590,11 @@
                     "bold": false
                   },
                   {
-                    "text": "110.0",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -19851,10 +19603,6 @@
                     "text": "  C2000 Real-Time"
                   },
                   {
-                    "text": "100.0",
-                    "bold": false
-                  },
-                  {
                     "text": "108.2",
                     "bold": false
                   },
@@ -19863,7 +19611,11 @@
                     "bold": false
                   },
                   {
-                    "text": "115.5",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -19872,10 +19624,6 @@
                     "text": "  MSPM0"
                   },
                   {
-                    "text": "100.0",
-                    "bold": false
-                  },
-                  {
                     "text": "108.2",
                     "bold": false
                   },
@@ -19884,7 +19632,11 @@
                     "bold": false
                   },
                   {
-                    "text": "115.5",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -19893,10 +19645,6 @@
                     "text": "  SimpleLink"
                   },
                   {
-                    "text": "100.0",
-                    "bold": false
-                  },
-                  {
                     "text": "108.2",
                     "bold": false
                   },
@@ -19905,17 +19653,17 @@
                     "bold": false
                   },
                   {
-                    "text": "115.5",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
                 [
                   {
                     "text": "  Sitara MPU"
-                  },
-                  {
-                    "text": "100.0",
-                    "bold": false
                   },
                   {
                     "text": "106.7",
@@ -19926,7 +19674,11 @@
                     "bold": false
                   },
                   {
-                    "text": "109.2",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -19936,7 +19688,7 @@
                     "bold": true
                   },
                   {
-                    "text": "100.0",
+                    "text": "",
                     "bold": true
                   },
                   {
@@ -19957,7 +19709,7 @@
                     "text": "  LMG342x (600V)"
                   },
                   {
-                    "text": "100.0",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -19978,7 +19730,7 @@
                     "text": "  LMG3650 (TOLL)"
                   },
                   {
-                    "text": "100.0",
+                    "text": "",
                     "bold": false
                   },
                   {
@@ -20021,10 +19773,6 @@
                     "bold": true
                   },
                   {
-                    "text": "100.0",
-                    "bold": true
-                  },
-                  {
                     "text": "102.5",
                     "bold": true
                   },
@@ -20033,7 +19781,11 @@
                     "bold": true
                   },
                   {
-                    "text": "107.6",
+                    "text": "",
+                    "bold": true
+                  },
+                  {
+                    "text": "",
                     "bold": true
                   }
                 ],
@@ -20042,10 +19794,6 @@
                     "text": "  48V Bus Converters"
                   },
                   {
-                    "text": "100.0",
-                    "bold": false
-                  },
-                  {
                     "text": "102.5",
                     "bold": false
                   },
@@ -20054,7 +19802,11 @@
                     "bold": false
                   },
                   {
-                    "text": "107.6",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -20063,10 +19815,6 @@
                     "text": "  Smart Power Stages"
                   },
                   {
-                    "text": "100.0",
-                    "bold": false
-                  },
-                  {
                     "text": "102.5",
                     "bold": false
                   },
@@ -20075,7 +19823,11 @@
                     "bold": false
                   },
                   {
-                    "text": "107.6",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -20084,19 +19836,19 @@
                     "text": "  eFuses"
                   },
                   {
-                    "text": "100.0",
+                    "text": "102.5",
                     "bold": false
                   },
                   {
-                    "text": "102.4",
+                    "text": "106.9",
                     "bold": false
                   },
                   {
-                    "text": "106.8",
+                    "text": "",
                     "bold": false
                   },
                   {
-                    "text": "107.5",
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -20105,10 +19857,6 @@
                     "text": "  Hot-Swap Controllers"
                   },
                   {
-                    "text": "100.0",
-                    "bold": false
-                  },
-                  {
                     "text": "102.5",
                     "bold": false
                   },
@@ -20117,7 +19865,11 @@
                     "bold": false
                   },
                   {
-                    "text": "107.6",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ],
@@ -20126,10 +19878,6 @@
                     "text": "  TPS536xx (AI Power)"
                   },
                   {
-                    "text": "100.0",
-                    "bold": false
-                  },
-                  {
                     "text": "102.5",
                     "bold": false
                   },
@@ -20138,20 +19886,21 @@
                     "bold": false
                   },
                   {
-                    "text": "107.6",
+                    "text": "",
+                    "bold": false
+                  },
+                  {
+                    "text": "",
                     "bold": false
                   }
                 ]
               ],
               "title": "Price — monthly index level (base 100)",
-              "subtitle": "Like-for-like price index, rebased to 100 at the end of Aug-26 and chained from each month’s % move. A blank month breaks the chain, so later months stay blank too."
+              "subtitle": "Like-for-like price index, rebased to 100 at the end of Sep-26 and chained from each month’s % move. A blank month breaks the chain, so later months stay blank too. Dec-26 and Jan-27 MTD are blank: the source has had no new TI price capture since 4 Oct 2026, so there is no move to show yet."
             }
           ]
         }
-      ],
-      "prevValue": null,
-      "prevChangePct": null,
-      "prevChangeAbs": null
+      ]
     },
     {
       "systemId": "gpu-cloud-pricing",
